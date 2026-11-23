@@ -1,0 +1,512 @@
+[
+  {
+    "optionId": 404079,
+    "instituteId": 103,
+    "courseId": 46,
+    "quotaId": 63,
+    "instituteCode": "",
+    "instituteName": "Rajendra Institute of Medical Sciences, Ranchi",
+    "programRaw": "M.D. (General Medicine)",
+    "totalSeats": 4,
+    "categorySeats": {
+      "1": 4
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Jharkhand Govt Quota",
+    "source": "Jharkhand State Counselling"
+  },
+  {
+    "optionId": 404115,
+    "instituteId": 103,
+    "courseId": 69,
+    "quotaId": 63,
+    "instituteCode": "",
+    "instituteName": "Rajendra Institute of Medical Sciences, Ranchi",
+    "programRaw": "M.S. (General Surgery)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Jharkhand Govt Quota",
+    "source": "Jharkhand State Counselling"
+  },
+  {
+    "optionId": 404125,
+    "instituteId": 103,
+    "courseId": 71,
+    "quotaId": 63,
+    "instituteCode": "",
+    "instituteName": "Rajendra Institute of Medical Sciences, Ranchi",
+    "programRaw": "M.S. (Ophthalmology)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Jharkhand Govt Quota",
+    "source": "Jharkhand State Counselling"
+  },
+  {
+    "optionId": 404110,
+    "instituteId": 103,
+    "courseId": 68,
+    "quotaId": 63,
+    "instituteCode": "",
+    "instituteName": "Rajendra Institute of Medical Sciences, Ranchi",
+    "programRaw": "M.S. (ENT)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Jharkhand Govt Quota",
+    "source": "Jharkhand State Counselling"
+  },
+  {
+    "optionId": 404069,
+    "instituteId": 103,
+    "courseId": 42,
+    "quotaId": 63,
+    "instituteCode": "",
+    "instituteName": "Rajendra Institute of Medical Sciences, Ranchi",
+    "programRaw": "M.D. (Derm., Ven. & Leprosy)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Jharkhand Govt Quota",
+    "source": "Jharkhand State Counselling"
+  },
+  {
+    "optionId": 404064,
+    "instituteId": 103,
+    "courseId": 32,
+    "quotaId": 63,
+    "instituteCode": "",
+    "instituteName": "Rajendra Institute of Medical Sciences, Ranchi",
+    "programRaw": "M.D. (Anesthesiology)",
+    "totalSeats": 5,
+    "categorySeats": {
+      "1": 5
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Jharkhand Govt Quota",
+    "source": "Jharkhand State Counselling"
+  },
+  {
+    "optionId": 404105,
+    "instituteId": 103,
+    "courseId": 63,
+    "quotaId": 63,
+    "instituteCode": "",
+    "instituteName": "Rajendra Institute of Medical Sciences, Ranchi",
+    "programRaw": "M.D. (Community Medicine)",
+    "totalSeats": 3,
+    "categorySeats": {
+      "1": 3
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Jharkhand Govt Quota",
+    "source": "Jharkhand State Counselling"
+  },
+  {
+    "optionId": 404065,
+    "instituteId": 103,
+    "courseId": 34,
+    "quotaId": 63,
+    "instituteCode": "",
+    "instituteName": "Rajendra Institute of Medical Sciences, Ranchi",
+    "programRaw": "M.D./ M.S. (Anatomy)",
+    "totalSeats": 5,
+    "categorySeats": {
+      "1": 5
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Jharkhand Govt Quota",
+    "source": "Jharkhand State Counselling"
+  },
+  {
+    "optionId": 404099,
+    "instituteId": 103,
+    "courseId": 59,
+    "quotaId": 63,
+    "instituteCode": "",
+    "instituteName": "Rajendra Institute of Medical Sciences, Ranchi",
+    "programRaw": "M.D. (Physiology)",
+    "totalSeats": 5,
+    "categorySeats": {
+      "1": 5
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Jharkhand Govt Quota",
+    "source": "Jharkhand State Counselling"
+  },
+  {
+    "optionId": 404094,
+    "instituteId": 103,
+    "courseId": 55,
+    "quotaId": 63,
+    "instituteCode": "",
+    "instituteName": "Rajendra Institute of Medical Sciences, Ranchi",
+    "programRaw": "M.D. (Pathology)",
+    "totalSeats": 3,
+    "categorySeats": {
+      "1": 3
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Jharkhand Govt Quota",
+    "source": "Jharkhand State Counselling"
+  },
+  {
+    "optionId": 404083,
+    "instituteId": 103,
+    "courseId": 51,
+    "quotaId": 63,
+    "instituteCode": "",
+    "instituteName": "Rajendra Institute of Medical Sciences, Ranchi",
+    "programRaw": "M.D. (Microbiology)",
+    "totalSeats": 3,
+    "categorySeats": {
+      "1": 3
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Jharkhand Govt Quota",
+    "source": "Jharkhand State Counselling"
+  },
+  {
+    "optionId": 404097,
+    "instituteId": 103,
+    "courseId": 57,
+    "quotaId": 63,
+    "instituteCode": "",
+    "instituteName": "Rajendra Institute of Medical Sciences, Ranchi",
+    "programRaw": "M.D. (Pharmacology)",
+    "totalSeats": 6,
+    "categorySeats": {
+      "1": 6
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Jharkhand Govt Quota",
+    "source": "Jharkhand State Counselling"
+  },
+  {
+    "optionId": 404073,
+    "instituteId": 103,
+    "courseId": 45,
+    "quotaId": 63,
+    "instituteCode": "",
+    "instituteName": "Rajendra Institute of Medical Sciences, Ranchi",
+    "programRaw": "M.D. (Forensic Medicine)",
+    "totalSeats": 3,
+    "categorySeats": {
+      "1": 3
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Jharkhand Govt Quota",
+    "source": "Jharkhand State Counselling"
+  },
+  {
+    "optionId": 883474,
+    "instituteId": 102,
+    "courseId": 34,
+    "quotaId": 63,
+    "instituteCode": "",
+    "instituteName": "Mahatma Gandhi Memorial Medical College, Jamshedpur",
+    "programRaw": "M.D./ M.S. (Anatomy)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Jharkhand Govt Quota",
+    "source": "Jharkhand State Counselling"
+  },
+  {
+    "optionId": 883475,
+    "instituteId": 102,
+    "courseId": 59,
+    "quotaId": 63,
+    "instituteCode": "",
+    "instituteName": "Mahatma Gandhi Memorial Medical College, Jamshedpur",
+    "programRaw": "M.D. (Physiology)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Jharkhand Govt Quota",
+    "source": "Jharkhand State Counselling"
+  },
+  {
+    "optionId": 404044,
+    "instituteId": 102,
+    "courseId": 55,
+    "quotaId": 63,
+    "instituteCode": "",
+    "instituteName": "Mahatma Gandhi Memorial Medical College, Jamshedpur",
+    "programRaw": "M.D. (Pathology)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Jharkhand Govt Quota",
+    "source": "Jharkhand State Counselling"
+  },
+  {
+    "optionId": 404038,
+    "instituteId": 102,
+    "courseId": 46,
+    "quotaId": 63,
+    "instituteCode": "",
+    "instituteName": "Mahatma Gandhi Memorial Medical College, Jamshedpur",
+    "programRaw": "M.D. (General Medicine)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Jharkhand Govt Quota",
+    "source": "Jharkhand State Counselling"
+  },
+  {
+    "optionId": 404055,
+    "instituteId": 102,
+    "courseId": 69,
+    "quotaId": 63,
+    "instituteCode": "",
+    "instituteName": "Mahatma Gandhi Memorial Medical College, Jamshedpur",
+    "programRaw": "M.S. (General Surgery)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Jharkhand Govt Quota",
+    "source": "Jharkhand State Counselling"
+  },
+  {
+    "optionId": 430880,
+    "instituteId": 102,
+    "courseId": 32,
+    "quotaId": 63,
+    "instituteCode": "",
+    "instituteName": "Mahatma Gandhi Memorial Medical College, Jamshedpur",
+    "programRaw": "M.D. (Anesthesiology)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Jharkhand Govt Quota",
+    "source": "Jharkhand State Counselling"
+  },
+  {
+    "optionId": 404058,
+    "instituteId": 102,
+    "courseId": 71,
+    "quotaId": 63,
+    "instituteCode": "",
+    "instituteName": "Mahatma Gandhi Memorial Medical College, Jamshedpur",
+    "programRaw": "M.S. (Ophthalmology)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Jharkhand Govt Quota",
+    "source": "Jharkhand State Counselling"
+  },
+  {
+    "optionId": 404050,
+    "instituteId": 102,
+    "courseId": 68,
+    "quotaId": 63,
+    "instituteCode": "",
+    "instituteName": "Mahatma Gandhi Memorial Medical College, Jamshedpur",
+    "programRaw": "M.S. (Otorhinolaryngology)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Jharkhand Govt Quota",
+    "source": "Jharkhand State Counselling"
+  },
+  {
+    "optionId": 883476,
+    "instituteId": 102,
+    "courseId": 45,
+    "quotaId": 63,
+    "instituteCode": "",
+    "instituteName": "Mahatma Gandhi Memorial Medical College, Jamshedpur",
+    "programRaw": "M.D. (Forensic Medicine)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Jharkhand Govt Quota",
+    "source": "Jharkhand State Counselling"
+  },
+  {
+    "optionId": 499743,
+    "instituteId": 5328,
+    "courseId": 72,
+    "quotaId": 63,
+    "instituteCode": "",
+    "instituteName": "SNMMCH Dhanbad",
+    "programRaw": "M.S. (Orthopedics)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Jharkhand Govt Quota",
+    "source": "Jharkhand State Counselling"
+  },
+  {
+    "optionId": 883477,
+    "instituteId": 5328,
+    "courseId": 70,
+    "quotaId": 63,
+    "instituteCode": "",
+    "instituteName": "SNMMCH Dhanbad",
+    "programRaw": "M.D./ M.S. (Obs. & Gynae.)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Jharkhand Govt Quota",
+    "source": "Jharkhand State Counselling"
+  },
+  {
+    "optionId": 525139,
+    "instituteId": 5328,
+    "courseId": 37,
+    "quotaId": 63,
+    "instituteCode": "",
+    "instituteName": "SNMMCH Dhanbad",
+    "programRaw": "M.D. (Biochemistry)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Jharkhand Govt Quota",
+    "source": "Jharkhand State Counselling"
+  },
+  {
+    "optionId": 521312,
+    "instituteId": 5328,
+    "courseId": 69,
+    "quotaId": 63,
+    "instituteCode": "",
+    "instituteName": "SNMMCH Dhanbad",
+    "programRaw": "M.S. (General Surgery)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Jharkhand Govt Quota",
+    "source": "Jharkhand State Counselling"
+  },
+  {
+    "optionId": 883478,
+    "instituteId": 5328,
+    "courseId": 32,
+    "quotaId": 63,
+    "instituteCode": "",
+    "instituteName": "SNMMCH Dhanbad",
+    "programRaw": "M.D. (Anesthesiology)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Jharkhand Govt Quota",
+    "source": "Jharkhand State Counselling"
+  },
+  {
+    "optionId": 883479,
+    "instituteId": 5328,
+    "courseId": 53,
+    "quotaId": 63,
+    "instituteCode": "",
+    "instituteName": "SNMMCH Dhanbad",
+    "programRaw": "M.D. (Paediatrics)",
+    "totalSeats": 3,
+    "categorySeats": {
+      "1": 3
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Jharkhand Govt Quota",
+    "source": "Jharkhand State Counselling"
+  },
+  {
+    "optionId": 883480,
+    "instituteId": 5328,
+    "courseId": 55,
+    "quotaId": 63,
+    "instituteCode": "",
+    "instituteName": "SNMMCH Dhanbad",
+    "programRaw": "M.D. (Pathology)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Jharkhand Govt Quota",
+    "source": "Jharkhand State Counselling"
+  },
+  {
+    "optionId": 883481,
+    "instituteId": 5328,
+    "courseId": 71,
+    "quotaId": 63,
+    "instituteCode": "",
+    "instituteName": "SNMMCH Dhanbad",
+    "programRaw": "M.S. (Ophthalmology)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Jharkhand Govt Quota",
+    "source": "Jharkhand State Counselling"
+  }
+]

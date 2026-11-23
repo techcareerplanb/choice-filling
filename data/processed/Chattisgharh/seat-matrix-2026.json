@@ -1,0 +1,3997 @@
+[
+  {
+    "optionId": 494644,
+    "instituteId": 46,
+    "courseId": 34,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "PT.JAWAHAR LAL NEHRU MEMORIAL MEDICAL COLLEGE, RAIPUR",
+    "programRaw": "MD/MS (Anatomy)",
+    "totalSeats": 3,
+    "categorySeats": {
+      "1": 1,
+      "5": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494346,
+    "instituteId": 46,
+    "courseId": 32,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "PT.JAWAHAR LAL NEHRU MEMORIAL MEDICAL COLLEGE, RAIPUR",
+    "programRaw": "M.D. (ANAESTHESIOLOGY)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494523,
+    "instituteId": 46,
+    "courseId": 37,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "PT.JAWAHAR LAL NEHRU MEMORIAL MEDICAL COLLEGE, RAIPUR",
+    "programRaw": "M.D. (BIOCHEMISTRY)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "7": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 503331,
+    "instituteId": 46,
+    "courseId": 42,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "PT.JAWAHAR LAL NEHRU MEMORIAL MEDICAL COLLEGE, RAIPUR",
+    "programRaw": "M.D. (DERM.,VENE. and LEPROSY)/ (DERMATOLOGY)/(SKIN and VENEREAL DISEASES)/(VENEREOLOGY)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "5": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 522538,
+    "instituteId": 46,
+    "courseId": 68,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "PT.JAWAHAR LAL NEHRU MEMORIAL MEDICAL COLLEGE, RAIPUR",
+    "programRaw": "M.S. (E.N.T.)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "3": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 495463,
+    "instituteId": 46,
+    "courseId": 45,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "PT.JAWAHAR LAL NEHRU MEMORIAL MEDICAL COLLEGE, RAIPUR",
+    "programRaw": "M.D. (FORENSIC MEDICINE)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494354,
+    "instituteId": 46,
+    "courseId": 46,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "PT.JAWAHAR LAL NEHRU MEMORIAL MEDICAL COLLEGE, RAIPUR",
+    "programRaw": "M.D. (GENERAL MEDICINE)",
+    "totalSeats": 3,
+    "categorySeats": {
+      "1": 2,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494394,
+    "instituteId": 46,
+    "courseId": 69,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "PT.JAWAHAR LAL NEHRU MEMORIAL MEDICAL COLLEGE, RAIPUR",
+    "programRaw": "M.S. (GENERAL SURGERY)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "3": 1,
+      "5": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494357,
+    "instituteId": 46,
+    "courseId": 51,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "PT.JAWAHAR LAL NEHRU MEMORIAL MEDICAL COLLEGE, RAIPUR",
+    "programRaw": "M.D. (MICROBIOLOGY)",
+    "totalSeats": 3,
+    "categorySeats": {
+      "7": 1,
+      "1": 1,
+      "10": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494396,
+    "instituteId": 46,
+    "courseId": 70,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "PT.JAWAHAR LAL NEHRU MEMORIAL MEDICAL COLLEGE, RAIPUR",
+    "programRaw": "M.D. (Obst. and Gynae)/MS (Obstetrics and Gynaecology)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "5": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494401,
+    "instituteId": 46,
+    "courseId": 71,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "PT.JAWAHAR LAL NEHRU MEMORIAL MEDICAL COLLEGE, RAIPUR",
+    "programRaw": "M.S. (OPHTHALMOLOGY)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "3": 1,
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494551,
+    "instituteId": 46,
+    "courseId": 72,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "PT.JAWAHAR LAL NEHRU MEMORIAL MEDICAL COLLEGE, RAIPUR",
+    "programRaw": "M.S. (ORTHOPAEDICS)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494382,
+    "instituteId": 46,
+    "courseId": 63,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "PT.JAWAHAR LAL NEHRU MEMORIAL MEDICAL COLLEGE, RAIPUR",
+    "programRaw": "M.D. (PREVENTIVE and SOCIAL MEDICINE)/ COMMUNITY MEDICINE",
+    "totalSeats": 1,
+    "categorySeats": {
+      "7": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494362,
+    "instituteId": 46,
+    "courseId": 53,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "PT.JAWAHAR LAL NEHRU MEMORIAL MEDICAL COLLEGE, RAIPUR",
+    "programRaw": "M.D. (PAEDIATRICS)",
+    "totalSeats": 3,
+    "categorySeats": {
+      "3": 1,
+      "1": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883210,
+    "instituteId": 46,
+    "courseId": 54,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "PT.JAWAHAR LAL NEHRU MEMORIAL MEDICAL COLLEGE, RAIPUR",
+    "programRaw": "MD Palliative Medicine",
+    "totalSeats": 2,
+    "categorySeats": {
+      "7": 1,
+      "10": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494364,
+    "instituteId": 46,
+    "courseId": 55,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "PT.JAWAHAR LAL NEHRU MEMORIAL MEDICAL COLLEGE, RAIPUR",
+    "programRaw": "M.D. (PATHOLOGY)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "5": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494367,
+    "instituteId": 46,
+    "courseId": 57,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "PT.JAWAHAR LAL NEHRU MEMORIAL MEDICAL COLLEGE, RAIPUR",
+    "programRaw": "M.D. (PHARMACOLOGY)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 523348,
+    "instituteId": 46,
+    "courseId": 59,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "PT.JAWAHAR LAL NEHRU MEMORIAL MEDICAL COLLEGE, RAIPUR",
+    "programRaw": "M.D. (PHYSIOLOGY)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494535,
+    "instituteId": 46,
+    "courseId": 60,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "PT.JAWAHAR LAL NEHRU MEMORIAL MEDICAL COLLEGE, RAIPUR",
+    "programRaw": "M.D. (PSYCHIATRY)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "11": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494378,
+    "instituteId": 46,
+    "courseId": 62,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "PT.JAWAHAR LAL NEHRU MEMORIAL MEDICAL COLLEGE, RAIPUR",
+    "programRaw": "M.D. (RADIO-DIAGNOSIS)",
+    "totalSeats": 4,
+    "categorySeats": {
+      "3": 1,
+      "1": 1,
+      "5": 1,
+      "12": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494656,
+    "instituteId": 46,
+    "courseId": 61,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "PT.JAWAHAR LAL NEHRU MEMORIAL MEDICAL COLLEGE, RAIPUR",
+    "programRaw": "M.D. (Radiotherapy/ Radiation Oncology)",
+    "totalSeats": 3,
+    "categorySeats": {
+      "1": 2,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494540,
+    "instituteId": 46,
+    "courseId": 67,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "PT.JAWAHAR LAL NEHRU MEMORIAL MEDICAL COLLEGE, RAIPUR",
+    "programRaw": "M.D. (Tuberculosis and Respiratory diseases)/Pulmonary Medicine /M.D. (Respiratory Medicine)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883219,
+    "instituteId": 47,
+    "courseId": 34,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "CHHATTISGARH INSTITUTE OF MEDICAL SCIENCES, BILASPUR",
+    "programRaw": "MD/MS (Anatomy)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494405,
+    "instituteId": 47,
+    "courseId": 32,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "CHHATTISGARH INSTITUTE OF MEDICAL SCIENCES, BILASPUR",
+    "programRaw": "M.D. (ANAESTHESIOLOGY)",
+    "totalSeats": 4,
+    "categorySeats": {
+      "1": 2,
+      "5": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494553,
+    "instituteId": 47,
+    "courseId": 37,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "CHHATTISGARH INSTITUTE OF MEDICAL SCIENCES, BILASPUR",
+    "programRaw": "M.D. (BIOCHEMISTRY)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "3": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494410,
+    "instituteId": 47,
+    "courseId": 45,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "CHHATTISGARH INSTITUTE OF MEDICAL SCIENCES, BILASPUR",
+    "programRaw": "M.D. (FORENSIC MEDICINE)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "5": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494665,
+    "instituteId": 47,
+    "courseId": 46,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "CHHATTISGARH INSTITUTE OF MEDICAL SCIENCES, BILASPUR",
+    "programRaw": "M.D. (GENERAL MEDICINE)",
+    "totalSeats": 4,
+    "categorySeats": {
+      "3": 1,
+      "1": 1,
+      "9": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494412,
+    "instituteId": 47,
+    "courseId": 51,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "CHHATTISGARH INSTITUTE OF MEDICAL SCIENCES, BILASPUR",
+    "programRaw": "M.D. (MICROBIOLOGY)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 521718,
+    "instituteId": 47,
+    "courseId": 70,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "CHHATTISGARH INSTITUTE OF MEDICAL SCIENCES, BILASPUR",
+    "programRaw": "M.D. (Obst. and Gynae)/MS (Obstetrics and Gynaecology)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "3": 1,
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494676,
+    "instituteId": 47,
+    "courseId": 71,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "CHHATTISGARH INSTITUTE OF MEDICAL SCIENCES, BILASPUR",
+    "programRaw": "M.S. (OPHTHALMOLOGY)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 498499,
+    "instituteId": 47,
+    "courseId": 72,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "CHHATTISGARH INSTITUTE OF MEDICAL SCIENCES, BILASPUR",
+    "programRaw": "M.S. (ORTHOPAEDICS)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 523351,
+    "instituteId": 47,
+    "courseId": 63,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "CHHATTISGARH INSTITUTE OF MEDICAL SCIENCES, BILASPUR",
+    "programRaw": "M.D. (PREVENTIVE and SOCIAL MEDICINE)/ COMMUNITY MEDICINE",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494414,
+    "instituteId": 47,
+    "courseId": 53,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "CHHATTISGARH INSTITUTE OF MEDICAL SCIENCES, BILASPUR",
+    "programRaw": "M.D. (PAEDIATRICS)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494671,
+    "instituteId": 47,
+    "courseId": 55,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "CHHATTISGARH INSTITUTE OF MEDICAL SCIENCES, BILASPUR",
+    "programRaw": "M.D. (PATHOLOGY)",
+    "totalSeats": 3,
+    "categorySeats": {
+      "7": 1,
+      "9": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494417,
+    "instituteId": 47,
+    "courseId": 57,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "CHHATTISGARH INSTITUTE OF MEDICAL SCIENCES, BILASPUR",
+    "programRaw": "M.D. (PHARMACOLOGY)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "3": 1,
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883226,
+    "instituteId": 47,
+    "courseId": 59,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "CHHATTISGARH INSTITUTE OF MEDICAL SCIENCES, BILASPUR",
+    "programRaw": "M.D. (PHYSIOLOGY)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494672,
+    "instituteId": 47,
+    "courseId": 60,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "CHHATTISGARH INSTITUTE OF MEDICAL SCIENCES, BILASPUR",
+    "programRaw": "M.D. (PSYCHIATRY)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "3": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 521713,
+    "instituteId": 47,
+    "courseId": 62,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "CHHATTISGARH INSTITUTE OF MEDICAL SCIENCES, BILASPUR",
+    "programRaw": "M.D. (RADIO-DIAGNOSIS)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "10": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 525292,
+    "instituteId": 47,
+    "courseId": 67,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "CHHATTISGARH INSTITUTE OF MEDICAL SCIENCES, BILASPUR",
+    "programRaw": "M.D. (Tuberculosis and Respiratory diseases)/Pulmonary Medicine /M.D. (Respiratory Medicine)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883230,
+    "instituteId": 49,
+    "courseId": 34,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "LATE BALIRAM KASHYAP SMRITI. MEDICAL COLLEGE, JAGDALPUR",
+    "programRaw": "MD/MS (Anatomy)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883231,
+    "instituteId": 49,
+    "courseId": 37,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "LATE BALIRAM KASHYAP SMRITI. MEDICAL COLLEGE, JAGDALPUR",
+    "programRaw": "M.D. (BIOCHEMISTRY)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "5": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494590,
+    "instituteId": 49,
+    "courseId": 45,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "LATE BALIRAM KASHYAP SMRITI. MEDICAL COLLEGE, JAGDALPUR",
+    "programRaw": "M.D. (FORENSIC MEDICINE)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "3": 1,
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 522557,
+    "instituteId": 49,
+    "courseId": 71,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "LATE BALIRAM KASHYAP SMRITI. MEDICAL COLLEGE, JAGDALPUR",
+    "programRaw": "M.S. (OPHTHALMOLOGY)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "5": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494477,
+    "instituteId": 49,
+    "courseId": 63,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "LATE BALIRAM KASHYAP SMRITI. MEDICAL COLLEGE, JAGDALPUR",
+    "programRaw": "M.D. (PREVENTIVE and SOCIAL MEDICINE)/ COMMUNITY MEDICINE",
+    "totalSeats": 2,
+    "categorySeats": {
+      "3": 1,
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883233,
+    "instituteId": 49,
+    "courseId": 59,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "LATE BALIRAM KASHYAP SMRITI. MEDICAL COLLEGE, JAGDALPUR",
+    "programRaw": "M.D. (PHYSIOLOGY)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 521749,
+    "instituteId": 49,
+    "courseId": 67,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "LATE BALIRAM KASHYAP SMRITI. MEDICAL COLLEGE, JAGDALPUR",
+    "programRaw": "M.D. (Tuberculosis and Respiratory diseases)/Pulmonary Medicine /M.D. (Respiratory Medicine)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494482,
+    "instituteId": 1327,
+    "courseId": 32,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "BHARAT RATNA LATE SHRI ATAL BIHARI VAJPAYEE MEMORIAL MEDICAL COLLEGE, RAJNANDGAON",
+    "programRaw": "M.D. (ANAESTHESIOLOGY)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 522568,
+    "instituteId": 1327,
+    "courseId": 68,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "BHARAT RATNA LATE SHRI ATAL BIHARI VAJPAYEE MEMORIAL MEDICAL COLLEGE, RAJNANDGAON",
+    "programRaw": "M.S. (E.N.T.)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "3": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 521769,
+    "instituteId": 1327,
+    "courseId": 51,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "BHARAT RATNA LATE SHRI ATAL BIHARI VAJPAYEE MEMORIAL MEDICAL COLLEGE, RAJNANDGAON",
+    "programRaw": "M.D. (MICROBIOLOGY)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494487,
+    "instituteId": 1327,
+    "courseId": 71,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "BHARAT RATNA LATE SHRI ATAL BIHARI VAJPAYEE MEMORIAL MEDICAL COLLEGE, RAJNANDGAON",
+    "programRaw": "M.S. (OPHTHALMOLOGY)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494484,
+    "instituteId": 1327,
+    "courseId": 63,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "BHARAT RATNA LATE SHRI ATAL BIHARI VAJPAYEE MEMORIAL MEDICAL COLLEGE, RAJNANDGAON",
+    "programRaw": "M.D. (PREVENTIVE and SOCIAL MEDICINE)/ COMMUNITY MEDICINE",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "5": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 522567,
+    "instituteId": 1327,
+    "courseId": 55,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "BHARAT RATNA LATE SHRI ATAL BIHARI VAJPAYEE MEMORIAL MEDICAL COLLEGE, RAJNANDGAON",
+    "programRaw": "M.D. (PATHOLOGY)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883236,
+    "instituteId": 3025,
+    "courseId": 34,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "RAJMATA SMT. DEVENDRA KUMARI SINGHDEO GOVERNMENT MEDICAL COLLEGE , AMBIKAPUR",
+    "programRaw": "MD/MS (Anatomy)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "3": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494621,
+    "instituteId": 3025,
+    "courseId": 32,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "RAJMATA SMT. DEVENDRA KUMARI SINGHDEO GOVERNMENT MEDICAL COLLEGE , AMBIKAPUR",
+    "programRaw": "M.D. (ANAESTHESIOLOGY)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 498531,
+    "instituteId": 3025,
+    "courseId": 68,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "RAJMATA SMT. DEVENDRA KUMARI SINGHDEO GOVERNMENT MEDICAL COLLEGE , AMBIKAPUR",
+    "programRaw": "M.S. (E.N.T.)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "5": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494764,
+    "instituteId": 3025,
+    "courseId": 69,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "RAJMATA SMT. DEVENDRA KUMARI SINGHDEO GOVERNMENT MEDICAL COLLEGE , AMBIKAPUR",
+    "programRaw": "M.S. (GENERAL SURGERY)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494638,
+    "instituteId": 3025,
+    "courseId": 71,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "RAJMATA SMT. DEVENDRA KUMARI SINGHDEO GOVERNMENT MEDICAL COLLEGE , AMBIKAPUR",
+    "programRaw": "M.S. (OPHTHALMOLOGY)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494767,
+    "instituteId": 3025,
+    "courseId": 72,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "RAJMATA SMT. DEVENDRA KUMARI SINGHDEO GOVERNMENT MEDICAL COLLEGE , AMBIKAPUR",
+    "programRaw": "M.S. (ORTHOPAEDICS)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494630,
+    "instituteId": 3025,
+    "courseId": 63,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "RAJMATA SMT. DEVENDRA KUMARI SINGHDEO GOVERNMENT MEDICAL COLLEGE , AMBIKAPUR",
+    "programRaw": "M.D. (PREVENTIVE and SOCIAL MEDICINE)/ COMMUNITY MEDICINE",
+    "totalSeats": 1,
+    "categorySeats": {
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494627,
+    "instituteId": 3025,
+    "courseId": 55,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "RAJMATA SMT. DEVENDRA KUMARI SINGHDEO GOVERNMENT MEDICAL COLLEGE , AMBIKAPUR",
+    "programRaw": "M.D. (PATHOLOGY)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "3": 1,
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494759,
+    "instituteId": 3025,
+    "courseId": 59,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "RAJMATA SMT. DEVENDRA KUMARI SINGHDEO GOVERNMENT MEDICAL COLLEGE , AMBIKAPUR",
+    "programRaw": "M.D. (PHYSIOLOGY)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883240,
+    "instituteId": 48,
+    "courseId": 34,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "SHRI SHANKARACHARYA INSTITUTE OF MEDICAL SCIENCE BHILAI",
+    "programRaw": "MD/MS (Anatomy)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "3": 1,
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883242,
+    "instituteId": 48,
+    "courseId": 34,
+    "quotaId": 493,
+    "instituteCode": "",
+    "instituteName": "SHRI SHANKARACHARYA INSTITUTE OF MEDICAL SCIENCE BHILAI",
+    "programRaw": "MD/MS (Anatomy)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494425,
+    "instituteId": 48,
+    "courseId": 32,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "SHRI SHANKARACHARYA INSTITUTE OF MEDICAL SCIENCE BHILAI",
+    "programRaw": "M.D. (ANAESTHESIOLOGY)",
+    "totalSeats": 3,
+    "categorySeats": {
+      "1": 1,
+      "5": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883245,
+    "instituteId": 48,
+    "courseId": 32,
+    "quotaId": 493,
+    "instituteCode": "",
+    "instituteName": "SHRI SHANKARACHARYA INSTITUTE OF MEDICAL SCIENCE BHILAI",
+    "programRaw": "M.D. (ANAESTHESIOLOGY)",
+    "totalSeats": 4,
+    "categorySeats": {
+      "1": 1,
+      "5": 2,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883248,
+    "instituteId": 48,
+    "courseId": 37,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "SHRI SHANKARACHARYA INSTITUTE OF MEDICAL SCIENCE BHILAI",
+    "programRaw": "M.D. (BIOCHEMISTRY)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "10": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883250,
+    "instituteId": 48,
+    "courseId": 37,
+    "quotaId": 493,
+    "instituteCode": "",
+    "instituteName": "SHRI SHANKARACHARYA INSTITUTE OF MEDICAL SCIENCE BHILAI",
+    "programRaw": "M.D. (BIOCHEMISTRY)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "3": 1,
+      "10": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 521726,
+    "instituteId": 48,
+    "courseId": 42,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "SHRI SHANKARACHARYA INSTITUTE OF MEDICAL SCIENCE BHILAI",
+    "programRaw": "M.D. (DERM.,VENE. and LEPROSY)/ (DERMATOLOGY)/(SKIN and VENEREAL DISEASES)/(VENEREOLOGY)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883253,
+    "instituteId": 48,
+    "courseId": 42,
+    "quotaId": 493,
+    "instituteCode": "",
+    "instituteName": "SHRI SHANKARACHARYA INSTITUTE OF MEDICAL SCIENCE BHILAI",
+    "programRaw": "M.D. (DERM.,VENE. and LEPROSY)/ (DERMATOLOGY)/(SKIN and VENEREAL DISEASES)/(VENEREOLOGY)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883254,
+    "instituteId": 48,
+    "courseId": 42,
+    "quotaId": 495,
+    "instituteCode": "",
+    "instituteName": "SHRI SHANKARACHARYA INSTITUTE OF MEDICAL SCIENCE BHILAI",
+    "programRaw": "M.D. (DERM.,VENE. and LEPROSY)/ (DERMATOLOGY)/(SKIN and VENEREAL DISEASES)/(VENEREOLOGY)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice - NRI",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 503339,
+    "instituteId": 48,
+    "courseId": 42,
+    "quotaId": 496,
+    "instituteCode": "",
+    "instituteName": "SHRI SHANKARACHARYA INSTITUTE OF MEDICAL SCIENCE BHILAI",
+    "programRaw": "M.D. (DERM.,VENE. and LEPROSY)/ (DERMATOLOGY)/(SKIN and VENEREAL DISEASES)/(VENEREOLOGY)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile - NRI",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494701,
+    "instituteId": 48,
+    "courseId": 68,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "SHRI SHANKARACHARYA INSTITUTE OF MEDICAL SCIENCE BHILAI",
+    "programRaw": "M.S. (E.N.T.)",
+    "totalSeats": 3,
+    "categorySeats": {
+      "1": 2,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883258,
+    "instituteId": 48,
+    "courseId": 68,
+    "quotaId": 493,
+    "instituteCode": "",
+    "instituteName": "SHRI SHANKARACHARYA INSTITUTE OF MEDICAL SCIENCE BHILAI",
+    "programRaw": "M.S. (E.N.T.)",
+    "totalSeats": 3,
+    "categorySeats": {
+      "1": 1,
+      "5": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883261,
+    "instituteId": 48,
+    "courseId": 45,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "SHRI SHANKARACHARYA INSTITUTE OF MEDICAL SCIENCE BHILAI",
+    "programRaw": "M.D. (FORENSIC MEDICINE)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883262,
+    "instituteId": 48,
+    "courseId": 45,
+    "quotaId": 493,
+    "instituteCode": "",
+    "instituteName": "SHRI SHANKARACHARYA INSTITUTE OF MEDICAL SCIENCE BHILAI",
+    "programRaw": "M.D. (FORENSIC MEDICINE)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494431,
+    "instituteId": 48,
+    "courseId": 46,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "SHRI SHANKARACHARYA INSTITUTE OF MEDICAL SCIENCE BHILAI",
+    "programRaw": "M.D. (GENERAL MEDICINE)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "11": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883264,
+    "instituteId": 48,
+    "courseId": 46,
+    "quotaId": 493,
+    "instituteCode": "",
+    "instituteName": "SHRI SHANKARACHARYA INSTITUTE OF MEDICAL SCIENCE BHILAI",
+    "programRaw": "M.D. (GENERAL MEDICINE)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "11": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494769,
+    "instituteId": 48,
+    "courseId": 46,
+    "quotaId": 495,
+    "instituteCode": "",
+    "instituteName": "SHRI SHANKARACHARYA INSTITUTE OF MEDICAL SCIENCE BHILAI",
+    "programRaw": "M.D. (GENERAL MEDICINE)",
+    "totalSeats": 3,
+    "categorySeats": {
+      "3": 1,
+      "1": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice - NRI",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494784,
+    "instituteId": 48,
+    "courseId": 46,
+    "quotaId": 496,
+    "instituteCode": "",
+    "instituteName": "SHRI SHANKARACHARYA INSTITUTE OF MEDICAL SCIENCE BHILAI",
+    "programRaw": "M.D. (GENERAL MEDICINE)",
+    "totalSeats": 3,
+    "categorySeats": {
+      "3": 1,
+      "1": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile - NRI",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494457,
+    "instituteId": 48,
+    "courseId": 69,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "SHRI SHANKARACHARYA INSTITUTE OF MEDICAL SCIENCE BHILAI",
+    "programRaw": "M.S. (GENERAL SURGERY)",
+    "totalSeats": 3,
+    "categorySeats": {
+      "1": 1,
+      "9": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883269,
+    "instituteId": 48,
+    "courseId": 69,
+    "quotaId": 493,
+    "instituteCode": "",
+    "instituteName": "SHRI SHANKARACHARYA INSTITUTE OF MEDICAL SCIENCE BHILAI",
+    "programRaw": "M.S. (GENERAL SURGERY)",
+    "totalSeats": 4,
+    "categorySeats": {
+      "1": 2,
+      "5": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494772,
+    "instituteId": 48,
+    "courseId": 69,
+    "quotaId": 495,
+    "instituteCode": "",
+    "instituteName": "SHRI SHANKARACHARYA INSTITUTE OF MEDICAL SCIENCE BHILAI",
+    "programRaw": "M.S. (GENERAL SURGERY)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice - NRI",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883272,
+    "instituteId": 48,
+    "courseId": 51,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "SHRI SHANKARACHARYA INSTITUTE OF MEDICAL SCIENCE BHILAI",
+    "programRaw": "M.D. (MICROBIOLOGY)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883273,
+    "instituteId": 48,
+    "courseId": 51,
+    "quotaId": 493,
+    "instituteCode": "",
+    "instituteName": "SHRI SHANKARACHARYA INSTITUTE OF MEDICAL SCIENCE BHILAI",
+    "programRaw": "M.D. (MICROBIOLOGY)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 498502,
+    "instituteId": 48,
+    "courseId": 70,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "SHRI SHANKARACHARYA INSTITUTE OF MEDICAL SCIENCE BHILAI",
+    "programRaw": "M.D. (Obst. and Gynae)/MS (Obstetrics and Gynaecology)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "3": 1,
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883277,
+    "instituteId": 48,
+    "courseId": 70,
+    "quotaId": 493,
+    "instituteCode": "",
+    "instituteName": "SHRI SHANKARACHARYA INSTITUTE OF MEDICAL SCIENCE BHILAI",
+    "programRaw": "M.D. (Obst. and Gynae)/MS (Obstetrics and Gynaecology)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "3": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883278,
+    "instituteId": 48,
+    "courseId": 70,
+    "quotaId": 496,
+    "instituteCode": "",
+    "instituteName": "SHRI SHANKARACHARYA INSTITUTE OF MEDICAL SCIENCE BHILAI",
+    "programRaw": "M.D. (Obst. and Gynae)/MS (Obstetrics and Gynaecology)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile - NRI",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 505230,
+    "instituteId": 48,
+    "courseId": 71,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "SHRI SHANKARACHARYA INSTITUTE OF MEDICAL SCIENCE BHILAI",
+    "programRaw": "M.S. (OPHTHALMOLOGY)",
+    "totalSeats": 4,
+    "categorySeats": {
+      "1": 1,
+      "5": 1,
+      "9": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494705,
+    "instituteId": 48,
+    "courseId": 71,
+    "quotaId": 493,
+    "instituteCode": "",
+    "instituteName": "SHRI SHANKARACHARYA INSTITUTE OF MEDICAL SCIENCE BHILAI",
+    "programRaw": "M.S. (OPHTHALMOLOGY)",
+    "totalSeats": 4,
+    "categorySeats": {
+      "1": 2,
+      "9": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494589,
+    "instituteId": 48,
+    "courseId": 72,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "SHRI SHANKARACHARYA INSTITUTE OF MEDICAL SCIENCE BHILAI",
+    "programRaw": "M.S. (ORTHOPAEDICS)",
+    "totalSeats": 3,
+    "categorySeats": {
+      "5": 1,
+      "9": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883284,
+    "instituteId": 48,
+    "courseId": 72,
+    "quotaId": 493,
+    "instituteCode": "",
+    "instituteName": "SHRI SHANKARACHARYA INSTITUTE OF MEDICAL SCIENCE BHILAI",
+    "programRaw": "M.S. (ORTHOPAEDICS)",
+    "totalSeats": 4,
+    "categorySeats": {
+      "1": 2,
+      "9": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883286,
+    "instituteId": 48,
+    "courseId": 72,
+    "quotaId": 495,
+    "instituteCode": "",
+    "instituteName": "SHRI SHANKARACHARYA INSTITUTE OF MEDICAL SCIENCE BHILAI",
+    "programRaw": "M.S. (ORTHOPAEDICS)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice - NRI",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883287,
+    "instituteId": 48,
+    "courseId": 72,
+    "quotaId": 496,
+    "instituteCode": "",
+    "instituteName": "SHRI SHANKARACHARYA INSTITUTE OF MEDICAL SCIENCE BHILAI",
+    "programRaw": "M.S. (ORTHOPAEDICS)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "5": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile - NRI",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494450,
+    "instituteId": 48,
+    "courseId": 63,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "SHRI SHANKARACHARYA INSTITUTE OF MEDICAL SCIENCE BHILAI",
+    "programRaw": "M.D. (PREVENTIVE and SOCIAL MEDICINE)/ COMMUNITY MEDICINE",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494451,
+    "instituteId": 48,
+    "courseId": 63,
+    "quotaId": 493,
+    "instituteCode": "",
+    "instituteName": "SHRI SHANKARACHARYA INSTITUTE OF MEDICAL SCIENCE BHILAI",
+    "programRaw": "M.D. (PREVENTIVE and SOCIAL MEDICINE)/ COMMUNITY MEDICINE",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 521730,
+    "instituteId": 48,
+    "courseId": 53,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "SHRI SHANKARACHARYA INSTITUTE OF MEDICAL SCIENCE BHILAI",
+    "programRaw": "M.D. (PAEDIATRICS)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "3": 1,
+      "10": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883291,
+    "instituteId": 48,
+    "courseId": 53,
+    "quotaId": 493,
+    "instituteCode": "",
+    "instituteName": "SHRI SHANKARACHARYA INSTITUTE OF MEDICAL SCIENCE BHILAI",
+    "programRaw": "M.D. (PAEDIATRICS)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "3": 1,
+      "10": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883293,
+    "instituteId": 48,
+    "courseId": 53,
+    "quotaId": 495,
+    "instituteCode": "",
+    "instituteName": "SHRI SHANKARACHARYA INSTITUTE OF MEDICAL SCIENCE BHILAI",
+    "programRaw": "M.D. (PAEDIATRICS)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "5": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice - NRI",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494440,
+    "instituteId": 48,
+    "courseId": 55,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "SHRI SHANKARACHARYA INSTITUTE OF MEDICAL SCIENCE BHILAI",
+    "programRaw": "M.D. (PATHOLOGY)",
+    "totalSeats": 5,
+    "categorySeats": {
+      "1": 2,
+      "5": 1,
+      "9": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 503340,
+    "instituteId": 48,
+    "courseId": 55,
+    "quotaId": 493,
+    "instituteCode": "",
+    "instituteName": "SHRI SHANKARACHARYA INSTITUTE OF MEDICAL SCIENCE BHILAI",
+    "programRaw": "M.D. (PATHOLOGY)",
+    "totalSeats": 6,
+    "categorySeats": {
+      "1": 4,
+      "5": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 495466,
+    "instituteId": 48,
+    "courseId": 57,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "SHRI SHANKARACHARYA INSTITUTE OF MEDICAL SCIENCE BHILAI",
+    "programRaw": "M.D. (PHARMACOLOGY)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "3": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494692,
+    "instituteId": 48,
+    "courseId": 57,
+    "quotaId": 493,
+    "instituteCode": "",
+    "instituteName": "SHRI SHANKARACHARYA INSTITUTE OF MEDICAL SCIENCE BHILAI",
+    "programRaw": "M.D. (PHARMACOLOGY)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "3": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883302,
+    "instituteId": 48,
+    "courseId": 59,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "SHRI SHANKARACHARYA INSTITUTE OF MEDICAL SCIENCE BHILAI",
+    "programRaw": "M.D. (PHYSIOLOGY)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494694,
+    "instituteId": 48,
+    "courseId": 59,
+    "quotaId": 493,
+    "instituteCode": "",
+    "instituteName": "SHRI SHANKARACHARYA INSTITUTE OF MEDICAL SCIENCE BHILAI",
+    "programRaw": "M.D. (PHYSIOLOGY)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494445,
+    "instituteId": 48,
+    "courseId": 60,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "SHRI SHANKARACHARYA INSTITUTE OF MEDICAL SCIENCE BHILAI",
+    "programRaw": "M.D. (PSYCHIATRY)",
+    "totalSeats": 4,
+    "categorySeats": {
+      "3": 1,
+      "5": 1,
+      "9": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883305,
+    "instituteId": 48,
+    "courseId": 60,
+    "quotaId": 493,
+    "instituteCode": "",
+    "instituteName": "SHRI SHANKARACHARYA INSTITUTE OF MEDICAL SCIENCE BHILAI",
+    "programRaw": "M.D. (PSYCHIATRY)",
+    "totalSeats": 4,
+    "categorySeats": {
+      "3": 1,
+      "1": 1,
+      "9": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494577,
+    "instituteId": 48,
+    "courseId": 62,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "SHRI SHANKARACHARYA INSTITUTE OF MEDICAL SCIENCE BHILAI",
+    "programRaw": "M.D. (RADIO-DIAGNOSIS)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883309,
+    "instituteId": 48,
+    "courseId": 62,
+    "quotaId": 493,
+    "instituteCode": "",
+    "instituteName": "SHRI SHANKARACHARYA INSTITUTE OF MEDICAL SCIENCE BHILAI",
+    "programRaw": "M.D. (RADIO-DIAGNOSIS)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 522551,
+    "instituteId": 48,
+    "courseId": 62,
+    "quotaId": 495,
+    "instituteCode": "",
+    "instituteName": "SHRI SHANKARACHARYA INSTITUTE OF MEDICAL SCIENCE BHILAI",
+    "programRaw": "M.D. (RADIO-DIAGNOSIS)",
+    "totalSeats": 3,
+    "categorySeats": {
+      "1": 2,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice - NRI",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494771,
+    "instituteId": 48,
+    "courseId": 62,
+    "quotaId": 496,
+    "instituteCode": "",
+    "instituteName": "SHRI SHANKARACHARYA INSTITUTE OF MEDICAL SCIENCE BHILAI",
+    "programRaw": "M.D. (RADIO-DIAGNOSIS)",
+    "totalSeats": 3,
+    "categorySeats": {
+      "3": 1,
+      "1": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile - NRI",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494452,
+    "instituteId": 48,
+    "courseId": 67,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "SHRI SHANKARACHARYA INSTITUTE OF MEDICAL SCIENCE BHILAI",
+    "programRaw": "M.D. (Tuberculosis and Respiratory diseases)/Pulmonary Medicine /M.D. (Respiratory Medicine)",
+    "totalSeats": 4,
+    "categorySeats": {
+      "5": 1,
+      "9": 3
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883315,
+    "instituteId": 48,
+    "courseId": 67,
+    "quotaId": 493,
+    "instituteCode": "",
+    "instituteName": "SHRI SHANKARACHARYA INSTITUTE OF MEDICAL SCIENCE BHILAI",
+    "programRaw": "M.D. (Tuberculosis and Respiratory diseases)/Pulmonary Medicine /M.D. (Respiratory Medicine)",
+    "totalSeats": 4,
+    "categorySeats": {
+      "5": 1,
+      "9": 3
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883317,
+    "instituteId": 1328,
+    "courseId": 34,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "RAIPUR INSTITUTE OF MEDICAL SCIENCES,RAIPUR",
+    "programRaw": "MD/MS (Anatomy)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883319,
+    "instituteId": 1328,
+    "courseId": 34,
+    "quotaId": 493,
+    "instituteCode": "",
+    "instituteName": "RAIPUR INSTITUTE OF MEDICAL SCIENCES,RAIPUR",
+    "programRaw": "MD/MS (Anatomy)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "5": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494600,
+    "instituteId": 1328,
+    "courseId": 32,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "RAIPUR INSTITUTE OF MEDICAL SCIENCES,RAIPUR",
+    "programRaw": "M.D. (ANAESTHESIOLOGY)",
+    "totalSeats": 5,
+    "categorySeats": {
+      "1": 2,
+      "5": 2,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883321,
+    "instituteId": 1328,
+    "courseId": 32,
+    "quotaId": 493,
+    "instituteCode": "",
+    "instituteName": "RAIPUR INSTITUTE OF MEDICAL SCIENCES,RAIPUR",
+    "programRaw": "M.D. (ANAESTHESIOLOGY)",
+    "totalSeats": 3,
+    "categorySeats": {
+      "1": 1,
+      "5": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883324,
+    "instituteId": 1328,
+    "courseId": 37,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "RAIPUR INSTITUTE OF MEDICAL SCIENCES,RAIPUR",
+    "programRaw": "M.D. (BIOCHEMISTRY)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883325,
+    "instituteId": 1328,
+    "courseId": 37,
+    "quotaId": 493,
+    "instituteCode": "",
+    "instituteName": "RAIPUR INSTITUTE OF MEDICAL SCIENCES,RAIPUR",
+    "programRaw": "M.D. (BIOCHEMISTRY)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883327,
+    "instituteId": 1328,
+    "courseId": 42,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "RAIPUR INSTITUTE OF MEDICAL SCIENCES,RAIPUR",
+    "programRaw": "M.D. (DERM.,VENE. and LEPROSY)/ (DERMATOLOGY)/(SKIN and VENEREAL DISEASES)/(VENEREOLOGY)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883328,
+    "instituteId": 1328,
+    "courseId": 42,
+    "quotaId": 493,
+    "instituteCode": "",
+    "instituteName": "RAIPUR INSTITUTE OF MEDICAL SCIENCES,RAIPUR",
+    "programRaw": "M.D. (DERM.,VENE. and LEPROSY)/ (DERMATOLOGY)/(SKIN and VENEREAL DISEASES)/(VENEREOLOGY)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883329,
+    "instituteId": 1328,
+    "courseId": 42,
+    "quotaId": 496,
+    "instituteCode": "",
+    "instituteName": "RAIPUR INSTITUTE OF MEDICAL SCIENCES,RAIPUR",
+    "programRaw": "M.D. (DERM.,VENE. and LEPROSY)/ (DERMATOLOGY)/(SKIN and VENEREAL DISEASES)/(VENEREOLOGY)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "3": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile - NRI",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 505239,
+    "instituteId": 1328,
+    "courseId": 68,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "RAIPUR INSTITUTE OF MEDICAL SCIENCES,RAIPUR",
+    "programRaw": "M.S. (E.N.T.)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883331,
+    "instituteId": 1328,
+    "courseId": 68,
+    "quotaId": 493,
+    "instituteCode": "",
+    "instituteName": "RAIPUR INSTITUTE OF MEDICAL SCIENCES,RAIPUR",
+    "programRaw": "M.S. (E.N.T.)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494494,
+    "instituteId": 1328,
+    "courseId": 46,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "RAIPUR INSTITUTE OF MEDICAL SCIENCES,RAIPUR",
+    "programRaw": "M.D. (GENERAL MEDICINE)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "3": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883334,
+    "instituteId": 1328,
+    "courseId": 46,
+    "quotaId": 493,
+    "instituteCode": "",
+    "instituteName": "RAIPUR INSTITUTE OF MEDICAL SCIENCES,RAIPUR",
+    "programRaw": "M.D. (GENERAL MEDICINE)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "3": 1,
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883336,
+    "instituteId": 1328,
+    "courseId": 46,
+    "quotaId": 495,
+    "instituteCode": "",
+    "instituteName": "RAIPUR INSTITUTE OF MEDICAL SCIENCES,RAIPUR",
+    "programRaw": "M.D. (GENERAL MEDICINE)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "3": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice - NRI",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494799,
+    "instituteId": 1328,
+    "courseId": 46,
+    "quotaId": 496,
+    "instituteCode": "",
+    "instituteName": "RAIPUR INSTITUTE OF MEDICAL SCIENCES,RAIPUR",
+    "programRaw": "M.D. (GENERAL MEDICINE)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "5": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile - NRI",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494614,
+    "instituteId": 1328,
+    "courseId": 69,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "RAIPUR INSTITUTE OF MEDICAL SCIENCES,RAIPUR",
+    "programRaw": "M.S. (GENERAL SURGERY)",
+    "totalSeats": 4,
+    "categorySeats": {
+      "1": 1,
+      "9": 3
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494616,
+    "instituteId": 1328,
+    "courseId": 69,
+    "quotaId": 493,
+    "instituteCode": "",
+    "instituteName": "RAIPUR INSTITUTE OF MEDICAL SCIENCES,RAIPUR",
+    "programRaw": "M.S. (GENERAL SURGERY)",
+    "totalSeats": 6,
+    "categorySeats": {
+      "3": 1,
+      "1": 3,
+      "9": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883343,
+    "instituteId": 1328,
+    "courseId": 69,
+    "quotaId": 495,
+    "instituteCode": "",
+    "instituteName": "RAIPUR INSTITUTE OF MEDICAL SCIENCES,RAIPUR",
+    "programRaw": "M.S. (GENERAL SURGERY)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "5": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice - NRI",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883344,
+    "instituteId": 1328,
+    "courseId": 51,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "RAIPUR INSTITUTE OF MEDICAL SCIENCES,RAIPUR",
+    "programRaw": "M.D. (MICROBIOLOGY)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "5": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494734,
+    "instituteId": 1328,
+    "courseId": 51,
+    "quotaId": 493,
+    "instituteCode": "",
+    "instituteName": "RAIPUR INSTITUTE OF MEDICAL SCIENCES,RAIPUR",
+    "programRaw": "M.D. (MICROBIOLOGY)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "5": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494747,
+    "instituteId": 1328,
+    "courseId": 70,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "RAIPUR INSTITUTE OF MEDICAL SCIENCES,RAIPUR",
+    "programRaw": "M.D. (Obst. and Gynae)/MS (Obstetrics and Gynaecology)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "5": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883349,
+    "instituteId": 1328,
+    "courseId": 70,
+    "quotaId": 493,
+    "instituteCode": "",
+    "instituteName": "RAIPUR INSTITUTE OF MEDICAL SCIENCES,RAIPUR",
+    "programRaw": "M.D. (Obst. and Gynae)/MS (Obstetrics and Gynaecology)",
+    "totalSeats": 3,
+    "categorySeats": {
+      "5": 1,
+      "9": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494779,
+    "instituteId": 1328,
+    "courseId": 70,
+    "quotaId": 495,
+    "instituteCode": "",
+    "instituteName": "RAIPUR INSTITUTE OF MEDICAL SCIENCES,RAIPUR",
+    "programRaw": "M.D. (Obst. and Gynae)/MS (Obstetrics and Gynaecology)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice - NRI",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494793,
+    "instituteId": 1328,
+    "courseId": 70,
+    "quotaId": 496,
+    "instituteCode": "",
+    "instituteName": "RAIPUR INSTITUTE OF MEDICAL SCIENCES,RAIPUR",
+    "programRaw": "M.D. (Obst. and Gynae)/MS (Obstetrics and Gynaecology)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile - NRI",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494620,
+    "instituteId": 1328,
+    "courseId": 71,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "RAIPUR INSTITUTE OF MEDICAL SCIENCES,RAIPUR",
+    "programRaw": "M.S. (OPHTHALMOLOGY)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883351,
+    "instituteId": 1328,
+    "courseId": 71,
+    "quotaId": 493,
+    "instituteCode": "",
+    "instituteName": "RAIPUR INSTITUTE OF MEDICAL SCIENCES,RAIPUR",
+    "programRaw": "M.S. (OPHTHALMOLOGY)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494518,
+    "instituteId": 1328,
+    "courseId": 72,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "RAIPUR INSTITUTE OF MEDICAL SCIENCES,RAIPUR",
+    "programRaw": "M.S. (ORTHOPAEDICS)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883352,
+    "instituteId": 1328,
+    "courseId": 72,
+    "quotaId": 493,
+    "instituteCode": "",
+    "instituteName": "RAIPUR INSTITUTE OF MEDICAL SCIENCES,RAIPUR",
+    "programRaw": "M.S. (ORTHOPAEDICS)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883354,
+    "instituteId": 1328,
+    "courseId": 72,
+    "quotaId": 495,
+    "instituteCode": "",
+    "instituteName": "RAIPUR INSTITUTE OF MEDICAL SCIENCES,RAIPUR",
+    "programRaw": "M.S. (ORTHOPAEDICS)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice - NRI",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494502,
+    "instituteId": 1328,
+    "courseId": 63,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "RAIPUR INSTITUTE OF MEDICAL SCIENCES,RAIPUR",
+    "programRaw": "M.D. (PREVENTIVE and SOCIAL MEDICINE)/ COMMUNITY MEDICINE",
+    "totalSeats": 3,
+    "categorySeats": {
+      "1": 2,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494611,
+    "instituteId": 1328,
+    "courseId": 63,
+    "quotaId": 493,
+    "instituteCode": "",
+    "instituteName": "RAIPUR INSTITUTE OF MEDICAL SCIENCES,RAIPUR",
+    "programRaw": "M.D. (PREVENTIVE and SOCIAL MEDICINE)/ COMMUNITY MEDICINE",
+    "totalSeats": 3,
+    "categorySeats": {
+      "1": 2,
+      "10": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494736,
+    "instituteId": 1328,
+    "courseId": 53,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "RAIPUR INSTITUTE OF MEDICAL SCIENCES,RAIPUR",
+    "programRaw": "M.D. (PAEDIATRICS)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883358,
+    "instituteId": 1328,
+    "courseId": 53,
+    "quotaId": 495,
+    "instituteCode": "",
+    "instituteName": "RAIPUR INSTITUTE OF MEDICAL SCIENCES,RAIPUR",
+    "programRaw": "M.D. (PAEDIATRICS)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice - NRI",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883359,
+    "instituteId": 1328,
+    "courseId": 53,
+    "quotaId": 496,
+    "instituteCode": "",
+    "instituteName": "RAIPUR INSTITUTE OF MEDICAL SCIENCES,RAIPUR",
+    "programRaw": "M.D. (PAEDIATRICS)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile - NRI",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494739,
+    "instituteId": 1328,
+    "courseId": 55,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "RAIPUR INSTITUTE OF MEDICAL SCIENCES,RAIPUR",
+    "programRaw": "M.D. (PATHOLOGY)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "5": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883361,
+    "instituteId": 1328,
+    "courseId": 55,
+    "quotaId": 493,
+    "instituteCode": "",
+    "instituteName": "RAIPUR INSTITUTE OF MEDICAL SCIENCES,RAIPUR",
+    "programRaw": "M.D. (PATHOLOGY)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "5": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494610,
+    "instituteId": 1328,
+    "courseId": 57,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "RAIPUR INSTITUTE OF MEDICAL SCIENCES,RAIPUR",
+    "programRaw": "M.D. (PHARMACOLOGY)",
+    "totalSeats": 3,
+    "categorySeats": {
+      "3": 1,
+      "1": 1,
+      "10": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494741,
+    "instituteId": 1328,
+    "courseId": 57,
+    "quotaId": 493,
+    "instituteCode": "",
+    "instituteName": "RAIPUR INSTITUTE OF MEDICAL SCIENCES,RAIPUR",
+    "programRaw": "M.D. (PHARMACOLOGY)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "3": 1,
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883366,
+    "instituteId": 1328,
+    "courseId": 59,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "RAIPUR INSTITUTE OF MEDICAL SCIENCES,RAIPUR",
+    "programRaw": "M.D. (PHYSIOLOGY)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883368,
+    "instituteId": 1328,
+    "courseId": 59,
+    "quotaId": 493,
+    "instituteCode": "",
+    "instituteName": "RAIPUR INSTITUTE OF MEDICAL SCIENCES,RAIPUR",
+    "programRaw": "M.D. (PHYSIOLOGY)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "3": 1,
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 505236,
+    "instituteId": 1328,
+    "courseId": 60,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "RAIPUR INSTITUTE OF MEDICAL SCIENCES,RAIPUR",
+    "programRaw": "M.D. (PSYCHIATRY)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "3": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883370,
+    "instituteId": 1328,
+    "courseId": 60,
+    "quotaId": 493,
+    "instituteCode": "",
+    "instituteName": "RAIPUR INSTITUTE OF MEDICAL SCIENCES,RAIPUR",
+    "programRaw": "M.D. (PSYCHIATRY)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "3": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494743,
+    "instituteId": 1328,
+    "courseId": 62,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "RAIPUR INSTITUTE OF MEDICAL SCIENCES,RAIPUR",
+    "programRaw": "M.D. (RADIO-DIAGNOSIS)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "5": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883373,
+    "instituteId": 1328,
+    "courseId": 62,
+    "quotaId": 493,
+    "instituteCode": "",
+    "instituteName": "RAIPUR INSTITUTE OF MEDICAL SCIENCES,RAIPUR",
+    "programRaw": "M.D. (RADIO-DIAGNOSIS)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883374,
+    "instituteId": 1328,
+    "courseId": 62,
+    "quotaId": 495,
+    "instituteCode": "",
+    "instituteName": "RAIPUR INSTITUTE OF MEDICAL SCIENCES,RAIPUR",
+    "programRaw": "M.D. (RADIO-DIAGNOSIS)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice - NRI",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 505237,
+    "instituteId": 1328,
+    "courseId": 62,
+    "quotaId": 496,
+    "instituteCode": "",
+    "instituteName": "RAIPUR INSTITUTE OF MEDICAL SCIENCES,RAIPUR",
+    "programRaw": "M.D. (RADIO-DIAGNOSIS)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile - NRI",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883377,
+    "instituteId": 50,
+    "courseId": 34,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "LATE SHRI LAKHIRAM AGRAWAL MEMORIAL MEDICAL COLLEGE, RAIGARH",
+    "programRaw": "MD/MS (Anatomy)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "10": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494593,
+    "instituteId": 50,
+    "courseId": 37,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "LATE SHRI LAKHIRAM AGRAWAL MEMORIAL MEDICAL COLLEGE, RAIGARH",
+    "programRaw": "M.D. (BIOCHEMISTRY)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 498511,
+    "instituteId": 50,
+    "courseId": 68,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "LATE SHRI LAKHIRAM AGRAWAL MEMORIAL MEDICAL COLLEGE, RAIGARH",
+    "programRaw": "M.S. (E.N.T.)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 494594,
+    "instituteId": 50,
+    "courseId": 45,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "LATE SHRI LAKHIRAM AGRAWAL MEMORIAL MEDICAL COLLEGE, RAIGARH",
+    "programRaw": "M.D. (FORENSIC MEDICINE)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "3": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 522564,
+    "instituteId": 50,
+    "courseId": 69,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "LATE SHRI LAKHIRAM AGRAWAL MEMORIAL MEDICAL COLLEGE, RAIGARH",
+    "programRaw": "M.S. (GENERAL SURGERY)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "5": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 498513,
+    "instituteId": 50,
+    "courseId": 72,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "LATE SHRI LAKHIRAM AGRAWAL MEMORIAL MEDICAL COLLEGE, RAIGARH",
+    "programRaw": "M.S. (ORTHOPAEDICS)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 498509,
+    "instituteId": 50,
+    "courseId": 63,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "LATE SHRI LAKHIRAM AGRAWAL MEMORIAL MEDICAL COLLEGE, RAIGARH",
+    "programRaw": "M.D. (PREVENTIVE and SOCIAL MEDICINE)/ COMMUNITY MEDICINE",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 522561,
+    "instituteId": 50,
+    "courseId": 53,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "LATE SHRI LAKHIRAM AGRAWAL MEMORIAL MEDICAL COLLEGE, RAIGARH",
+    "programRaw": "M.D. (PAEDIATRICS)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883381,
+    "instituteId": 50,
+    "courseId": 59,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "LATE SHRI LAKHIRAM AGRAWAL MEMORIAL MEDICAL COLLEGE, RAIGARH",
+    "programRaw": "M.D. (PHYSIOLOGY)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883382,
+    "instituteId": 5341,
+    "courseId": 34,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "Shri Balaji Institute Of Medical Science,Raipur",
+    "programRaw": "MD/MS (Anatomy)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883383,
+    "instituteId": 5341,
+    "courseId": 34,
+    "quotaId": 493,
+    "instituteCode": "",
+    "instituteName": "Shri Balaji Institute Of Medical Science,Raipur",
+    "programRaw": "MD/MS (Anatomy)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "3": 1,
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 498536,
+    "instituteId": 5341,
+    "courseId": 32,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "Shri Balaji Institute Of Medical Science,Raipur",
+    "programRaw": "M.D. (ANAESTHESIOLOGY)",
+    "totalSeats": 4,
+    "categorySeats": {
+      "1": 1,
+      "9": 3
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 505242,
+    "instituteId": 5341,
+    "courseId": 32,
+    "quotaId": 493,
+    "instituteCode": "",
+    "instituteName": "Shri Balaji Institute Of Medical Science,Raipur",
+    "programRaw": "M.D. (ANAESTHESIOLOGY)",
+    "totalSeats": 3,
+    "categorySeats": {
+      "1": 1,
+      "9": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883388,
+    "instituteId": 5341,
+    "courseId": 37,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "Shri Balaji Institute Of Medical Science,Raipur",
+    "programRaw": "M.D. (BIOCHEMISTRY)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "3": 1,
+      "10": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883390,
+    "instituteId": 5341,
+    "courseId": 37,
+    "quotaId": 493,
+    "instituteCode": "",
+    "instituteName": "Shri Balaji Institute Of Medical Science,Raipur",
+    "programRaw": "M.D. (BIOCHEMISTRY)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "10": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 498538,
+    "instituteId": 5341,
+    "courseId": 42,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "Shri Balaji Institute Of Medical Science,Raipur",
+    "programRaw": "M.D. (DERM.,VENE. and LEPROSY)/ (DERMATOLOGY)/(SKIN and VENEREAL DISEASES)/(VENEREOLOGY)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "5": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883393,
+    "instituteId": 5341,
+    "courseId": 42,
+    "quotaId": 493,
+    "instituteCode": "",
+    "instituteName": "Shri Balaji Institute Of Medical Science,Raipur",
+    "programRaw": "M.D. (DERM.,VENE. and LEPROSY)/ (DERMATOLOGY)/(SKIN and VENEREAL DISEASES)/(VENEREOLOGY)",
+    "totalSeats": 3,
+    "categorySeats": {
+      "1": 1,
+      "5": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883396,
+    "instituteId": 5341,
+    "courseId": 42,
+    "quotaId": 495,
+    "instituteCode": "",
+    "instituteName": "Shri Balaji Institute Of Medical Science,Raipur",
+    "programRaw": "M.D. (DERM.,VENE. and LEPROSY)/ (DERMATOLOGY)/(SKIN and VENEREAL DISEASES)/(VENEREOLOGY)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice - NRI",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 506267,
+    "instituteId": 5341,
+    "courseId": 42,
+    "quotaId": 496,
+    "instituteCode": "",
+    "instituteName": "Shri Balaji Institute Of Medical Science,Raipur",
+    "programRaw": "M.D. (DERM.,VENE. and LEPROSY)/ (DERMATOLOGY)/(SKIN and VENEREAL DISEASES)/(VENEREOLOGY)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile - NRI",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 521806,
+    "instituteId": 5341,
+    "courseId": 68,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "Shri Balaji Institute Of Medical Science,Raipur",
+    "programRaw": "M.S. (E.N.T.)",
+    "totalSeats": 4,
+    "categorySeats": {
+      "3": 1,
+      "5": 1,
+      "9": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883399,
+    "instituteId": 5341,
+    "courseId": 68,
+    "quotaId": 493,
+    "instituteCode": "",
+    "instituteName": "Shri Balaji Institute Of Medical Science,Raipur",
+    "programRaw": "M.S. (E.N.T.)",
+    "totalSeats": 3,
+    "categorySeats": {
+      "3": 1,
+      "5": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883402,
+    "instituteId": 5341,
+    "courseId": 45,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "Shri Balaji Institute Of Medical Science,Raipur",
+    "programRaw": "M.D. (FORENSIC MEDICINE)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "3": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883404,
+    "instituteId": 5341,
+    "courseId": 45,
+    "quotaId": 493,
+    "instituteCode": "",
+    "instituteName": "Shri Balaji Institute Of Medical Science,Raipur",
+    "programRaw": "M.D. (FORENSIC MEDICINE)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "3": 1,
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 498544,
+    "instituteId": 5341,
+    "courseId": 46,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "Shri Balaji Institute Of Medical Science,Raipur",
+    "programRaw": "M.D. (GENERAL MEDICINE)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "3": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883406,
+    "instituteId": 5341,
+    "courseId": 46,
+    "quotaId": 493,
+    "instituteCode": "",
+    "instituteName": "Shri Balaji Institute Of Medical Science,Raipur",
+    "programRaw": "M.D. (GENERAL MEDICINE)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 506268,
+    "instituteId": 5341,
+    "courseId": 46,
+    "quotaId": 495,
+    "instituteCode": "",
+    "instituteName": "Shri Balaji Institute Of Medical Science,Raipur",
+    "programRaw": "M.D. (GENERAL MEDICINE)",
+    "totalSeats": 4,
+    "categorySeats": {
+      "3": 1,
+      "1": 3
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice - NRI",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 505245,
+    "instituteId": 5341,
+    "courseId": 46,
+    "quotaId": 496,
+    "instituteCode": "",
+    "instituteName": "Shri Balaji Institute Of Medical Science,Raipur",
+    "programRaw": "M.D. (GENERAL MEDICINE)",
+    "totalSeats": 4,
+    "categorySeats": {
+      "3": 1,
+      "1": 1,
+      "9": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile - NRI",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 498550,
+    "instituteId": 5341,
+    "courseId": 69,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "Shri Balaji Institute Of Medical Science,Raipur",
+    "programRaw": "M.S. (GENERAL SURGERY)",
+    "totalSeats": 4,
+    "categorySeats": {
+      "1": 1,
+      "9": 3
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 505249,
+    "instituteId": 5341,
+    "courseId": 69,
+    "quotaId": 493,
+    "instituteCode": "",
+    "instituteName": "Shri Balaji Institute Of Medical Science,Raipur",
+    "programRaw": "M.S. (GENERAL SURGERY)",
+    "totalSeats": 3,
+    "categorySeats": {
+      "9": 3
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883411,
+    "instituteId": 5341,
+    "courseId": 69,
+    "quotaId": 495,
+    "instituteCode": "",
+    "instituteName": "Shri Balaji Institute Of Medical Science,Raipur",
+    "programRaw": "M.S. (GENERAL SURGERY)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice - NRI",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883412,
+    "instituteId": 5341,
+    "courseId": 49,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "Shri Balaji Institute Of Medical Science,Raipur",
+    "programRaw": "MD Immuno Haematology and Blood Transfusion",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883414,
+    "instituteId": 5341,
+    "courseId": 49,
+    "quotaId": 493,
+    "instituteCode": "",
+    "instituteName": "Shri Balaji Institute Of Medical Science,Raipur",
+    "programRaw": "MD Immuno Haematology and Blood Transfusion",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 498540,
+    "instituteId": 5341,
+    "courseId": 43,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "Shri Balaji Institute Of Medical Science,Raipur",
+    "programRaw": "MD (Emergency Medicine)",
+    "totalSeats": 3,
+    "categorySeats": {
+      "1": 1,
+      "11": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883418,
+    "instituteId": 5341,
+    "courseId": 43,
+    "quotaId": 493,
+    "instituteCode": "",
+    "instituteName": "Shri Balaji Institute Of Medical Science,Raipur",
+    "programRaw": "MD (Emergency Medicine)",
+    "totalSeats": 3,
+    "categorySeats": {
+      "3": 1,
+      "11": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883421,
+    "instituteId": 5341,
+    "courseId": 51,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "Shri Balaji Institute Of Medical Science,Raipur",
+    "programRaw": "M.D. (MICROBIOLOGY)",
+    "totalSeats": 4,
+    "categorySeats": {
+      "1": 2,
+      "5": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 506191,
+    "instituteId": 5341,
+    "courseId": 51,
+    "quotaId": 493,
+    "instituteCode": "",
+    "instituteName": "Shri Balaji Institute Of Medical Science,Raipur",
+    "programRaw": "M.D. (MICROBIOLOGY)",
+    "totalSeats": 4,
+    "categorySeats": {
+      "1": 2,
+      "5": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883425,
+    "instituteId": 5341,
+    "courseId": 58,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "Shri Balaji Institute Of Medical Science,Raipur",
+    "programRaw": "M.D. (PMR)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883426,
+    "instituteId": 5341,
+    "courseId": 58,
+    "quotaId": 493,
+    "instituteCode": "",
+    "instituteName": "Shri Balaji Institute Of Medical Science,Raipur",
+    "programRaw": "M.D. (PMR)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 498554,
+    "instituteId": 5341,
+    "courseId": 70,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "Shri Balaji Institute Of Medical Science,Raipur",
+    "programRaw": "M.D. (Obst. and Gynae)/MS (Obstetrics and Gynaecology)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "3": 1,
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883429,
+    "instituteId": 5341,
+    "courseId": 70,
+    "quotaId": 493,
+    "instituteCode": "",
+    "instituteName": "Shri Balaji Institute Of Medical Science,Raipur",
+    "programRaw": "M.D. (Obst. and Gynae)/MS (Obstetrics and Gynaecology)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "3": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 505250,
+    "instituteId": 5341,
+    "courseId": 70,
+    "quotaId": 495,
+    "instituteCode": "",
+    "instituteName": "Shri Balaji Institute Of Medical Science,Raipur",
+    "programRaw": "M.D. (Obst. and Gynae)/MS (Obstetrics and Gynaecology)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice - NRI",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 506193,
+    "instituteId": 5341,
+    "courseId": 70,
+    "quotaId": 496,
+    "instituteCode": "",
+    "instituteName": "Shri Balaji Institute Of Medical Science,Raipur",
+    "programRaw": "M.D. (Obst. and Gynae)/MS (Obstetrics and Gynaecology)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "5": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile - NRI",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 498556,
+    "instituteId": 5341,
+    "courseId": 71,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "Shri Balaji Institute Of Medical Science,Raipur",
+    "programRaw": "M.S. (OPHTHALMOLOGY)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "10": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883434,
+    "instituteId": 5341,
+    "courseId": 71,
+    "quotaId": 493,
+    "instituteCode": "",
+    "instituteName": "Shri Balaji Institute Of Medical Science,Raipur",
+    "programRaw": "M.S. (OPHTHALMOLOGY)",
+    "totalSeats": 3,
+    "categorySeats": {
+      "1": 1,
+      "10": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 498557,
+    "instituteId": 5341,
+    "courseId": 72,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "Shri Balaji Institute Of Medical Science,Raipur",
+    "programRaw": "M.S. (ORTHOPAEDICS)",
+    "totalSeats": 3,
+    "categorySeats": {
+      "1": 3
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883437,
+    "instituteId": 5341,
+    "courseId": 72,
+    "quotaId": 493,
+    "instituteCode": "",
+    "instituteName": "Shri Balaji Institute Of Medical Science,Raipur",
+    "programRaw": "M.S. (ORTHOPAEDICS)",
+    "totalSeats": 3,
+    "categorySeats": {
+      "3": 1,
+      "1": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883440,
+    "instituteId": 5341,
+    "courseId": 72,
+    "quotaId": 496,
+    "instituteCode": "",
+    "instituteName": "Shri Balaji Institute Of Medical Science,Raipur",
+    "programRaw": "M.S. (ORTHOPAEDICS)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "3": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile - NRI",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 505247,
+    "instituteId": 5341,
+    "courseId": 63,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "Shri Balaji Institute Of Medical Science,Raipur",
+    "programRaw": "M.D. (PREVENTIVE and SOCIAL MEDICINE)/ COMMUNITY MEDICINE",
+    "totalSeats": 4,
+    "categorySeats": {
+      "1": 2,
+      "9": 1,
+      "12": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 505248,
+    "instituteId": 5341,
+    "courseId": 63,
+    "quotaId": 493,
+    "instituteCode": "",
+    "instituteName": "Shri Balaji Institute Of Medical Science,Raipur",
+    "programRaw": "M.D. (PREVENTIVE and SOCIAL MEDICINE)/ COMMUNITY MEDICINE",
+    "totalSeats": 5,
+    "categorySeats": {
+      "3": 1,
+      "1": 2,
+      "9": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 523379,
+    "instituteId": 5341,
+    "courseId": 53,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "Shri Balaji Institute Of Medical Science,Raipur",
+    "programRaw": "M.D. (PAEDIATRICS)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883447,
+    "instituteId": 5341,
+    "courseId": 53,
+    "quotaId": 493,
+    "instituteCode": "",
+    "instituteName": "Shri Balaji Institute Of Medical Science,Raipur",
+    "programRaw": "M.D. (PAEDIATRICS)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883449,
+    "instituteId": 5341,
+    "courseId": 53,
+    "quotaId": 495,
+    "instituteCode": "",
+    "instituteName": "Shri Balaji Institute Of Medical Science,Raipur",
+    "programRaw": "M.D. (PAEDIATRICS)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "5": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice - NRI",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883450,
+    "instituteId": 5341,
+    "courseId": 53,
+    "quotaId": 496,
+    "instituteCode": "",
+    "instituteName": "Shri Balaji Institute Of Medical Science,Raipur",
+    "programRaw": "M.D. (PAEDIATRICS)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile - NRI",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883451,
+    "instituteId": 5341,
+    "courseId": 55,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "Shri Balaji Institute Of Medical Science,Raipur",
+    "programRaw": "M.D. (PATHOLOGY)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "5": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883453,
+    "instituteId": 5341,
+    "courseId": 55,
+    "quotaId": 493,
+    "instituteCode": "",
+    "instituteName": "Shri Balaji Institute Of Medical Science,Raipur",
+    "programRaw": "M.D. (PATHOLOGY)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "5": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883455,
+    "instituteId": 5341,
+    "courseId": 57,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "Shri Balaji Institute Of Medical Science,Raipur",
+    "programRaw": "M.D. (PHARMACOLOGY)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "3": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883457,
+    "instituteId": 5341,
+    "courseId": 57,
+    "quotaId": 493,
+    "instituteCode": "",
+    "instituteName": "Shri Balaji Institute Of Medical Science,Raipur",
+    "programRaw": "M.D. (PHARMACOLOGY)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "3": 1,
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883459,
+    "instituteId": 5341,
+    "courseId": 59,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "Shri Balaji Institute Of Medical Science,Raipur",
+    "programRaw": "M.D. (PHYSIOLOGY)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "5": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883461,
+    "instituteId": 5341,
+    "courseId": 59,
+    "quotaId": 493,
+    "instituteCode": "",
+    "instituteName": "Shri Balaji Institute Of Medical Science,Raipur",
+    "programRaw": "M.D. (PHYSIOLOGY)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "5": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883463,
+    "instituteId": 5341,
+    "courseId": 60,
+    "quotaId": 493,
+    "instituteCode": "",
+    "instituteName": "Shri Balaji Institute Of Medical Science,Raipur",
+    "programRaw": "M.D. (PSYCHIATRY)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "3": 1,
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 522574,
+    "instituteId": 5341,
+    "courseId": 62,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "Shri Balaji Institute Of Medical Science,Raipur",
+    "programRaw": "M.D. (RADIO-DIAGNOSIS)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "3": 1,
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883466,
+    "instituteId": 5341,
+    "courseId": 62,
+    "quotaId": 493,
+    "instituteCode": "",
+    "instituteName": "Shri Balaji Institute Of Medical Science,Raipur",
+    "programRaw": "M.D. (RADIO-DIAGNOSIS)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 506192,
+    "instituteId": 5341,
+    "courseId": 62,
+    "quotaId": 495,
+    "instituteCode": "",
+    "instituteName": "Shri Balaji Institute Of Medical Science,Raipur",
+    "programRaw": "M.D. (RADIO-DIAGNOSIS)",
+    "totalSeats": 3,
+    "categorySeats": {
+      "3": 1,
+      "1": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice - NRI",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 498546,
+    "instituteId": 5341,
+    "courseId": 62,
+    "quotaId": 496,
+    "instituteCode": "",
+    "instituteName": "Shri Balaji Institute Of Medical Science,Raipur",
+    "programRaw": "M.D. (RADIO-DIAGNOSIS)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile - NRI",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883470,
+    "instituteId": 5341,
+    "courseId": 67,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "Shri Balaji Institute Of Medical Science,Raipur",
+    "programRaw": "M.D. (Tuberculosis and Respiratory diseases)/Pulmonary Medicine /M.D. (Respiratory Medicine)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 883472,
+    "instituteId": 5341,
+    "courseId": 67,
+    "quotaId": 493,
+    "instituteCode": "",
+    "instituteName": "Shri Balaji Institute Of Medical Science,Raipur",
+    "programRaw": "M.D. (Tuberculosis and Respiratory diseases)/Pulmonary Medicine /M.D. (Respiratory Medicine)",
+    "totalSeats": 2,
+    "categorySeats": {
+      "5": 1,
+      "12": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh Domicile",
+    "source": "Chhattisgarh State Counselling"
+  },
+  {
+    "optionId": 522581,
+    "instituteId": 6112,
+    "courseId": 69,
+    "quotaId": 492,
+    "instituteCode": "",
+    "instituteName": "Late Bisahu Das Mahant Memorial Medical College, Korba",
+    "programRaw": "M.S. (GENERAL SURGERY)",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Chhattisgarh MBBS or Inservice",
+    "source": "Chhattisgarh State Counselling"
+  }
+]

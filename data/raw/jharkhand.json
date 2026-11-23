@@ -9165,5 +9165,301 @@
     "bond_penalty": "₹30,00,000*",
     "beds": "1754",
     "choice_list_count": 0
+  },
+  {
+    "id": 883474,
+    "state": "Jharkhand",
+    "institute": {
+      "id": 102,
+      "name": "MGM Medical College, Jamshedpur",
+      "short_name": "MGM Med Coll, Jamshedpur",
+      "logo_url": "",
+      "district": null
+    },
+    "course": {
+      "id": 34,
+      "name": "MD Anatomy",
+      "short_name": "ANATOMY"
+    },
+    "quota": {
+      "id": 63,
+      "name": "Jharkhand Govt Quota",
+      "short_name": "JH Govt-All",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Jharkhand Govt Quota"
+    },
+    "category": "UR",
+    "counselling": {
+      "id": 16,
+      "name": "Jharkhand - PG Medical",
+      "short_name": "JH PG"
+    },
+    "fee_id": 1092916,
+    "fee": "₹1,500*",
+    "stipend_year_1": "₹54,500",
+    "bond_years": "3*",
+    "bond_penalty": "₹30,00,000*",
+    "beds": "540",
+    "choice_list_count": 0
+  },
+  {
+    "id": 883475,
+    "state": "Jharkhand",
+    "institute": {
+      "id": 102,
+      "name": "MGM Medical College, Jamshedpur",
+      "short_name": "MGM Med Coll, Jamshedpur",
+      "logo_url": "",
+      "district": null
+    },
+    "course": {
+      "id": 59,
+      "name": "MD Physiology",
+      "short_name": "PHYSIOLOGY"
+    },
+    "quota": {
+      "id": 63,
+      "name": "Jharkhand Govt Quota",
+      "short_name": "JH Govt-All",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Jharkhand Govt Quota"
+    },
+    "category": "UR",
+    "counselling": {
+      "id": 16,
+      "name": "Jharkhand - PG Medical",
+      "short_name": "JH PG"
+    },
+    "fee_id": 1092916,
+    "fee": "₹1,500*",
+    "stipend_year_1": "₹54,500",
+    "bond_years": "3*",
+    "bond_penalty": "₹30,00,000*",
+    "beds": "540",
+    "choice_list_count": 0
+  },
+  {
+    "id": 883476,
+    "state": "Jharkhand",
+    "institute": {
+      "id": 102,
+      "name": "MGM Medical College, Jamshedpur",
+      "short_name": "MGM Med Coll, Jamshedpur",
+      "logo_url": "",
+      "district": null
+    },
+    "course": {
+      "id": 45,
+      "name": "MD Forensic Medicine",
+      "short_name": "FORENSIC MEDICINE"
+    },
+    "quota": {
+      "id": 63,
+      "name": "Jharkhand Govt Quota",
+      "short_name": "JH Govt-All",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Jharkhand Govt Quota"
+    },
+    "category": "UR",
+    "counselling": {
+      "id": 16,
+      "name": "Jharkhand - PG Medical",
+      "short_name": "JH PG"
+    },
+    "fee_id": 1092916,
+    "fee": "₹1,500*",
+    "stipend_year_1": "₹54,500",
+    "bond_years": "3*",
+    "bond_penalty": "₹30,00,000*",
+    "beds": "540",
+    "choice_list_count": 0
+  },
+  {
+    "id": 883477,
+    "state": "Jharkhand",
+    "institute": {
+      "id": 5328,
+      "name": "Shaheed Nirmal Mahto Medical College & Hospital, Dhanbad (Prev. Patliputra Medical College, Dhanbad)",
+      "short_name": "Shaheed Nirmal Mahto, Dhanbad",
+      "logo_url": "",
+      "district": null
+    },
+    "course": {
+      "id": 70,
+      "name": "MS Obstetrics & Gynaecology",
+      "short_name": "OBG"
+    },
+    "quota": {
+      "id": 63,
+      "name": "Jharkhand Govt Quota",
+      "short_name": "JH Govt-All",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Jharkhand Govt Quota"
+    },
+    "category": "UR",
+    "counselling": {
+      "id": 16,
+      "name": "Jharkhand - PG Medical",
+      "short_name": "JH PG"
+    },
+    "fee_id": 1092918,
+    "fee": "₹1,550*",
+    "stipend_year_1": "₹54,500",
+    "bond_years": "3*",
+    "bond_penalty": "₹30,00,000*",
+    "beds": "560",
+    "choice_list_count": 0
+  },
+  {
+    "id": 883478,
+    "state": "Jharkhand",
+    "institute": {
+      "id": 5328,
+      "name": "Shaheed Nirmal Mahto Medical College & Hospital, Dhanbad (Prev. Patliputra Medical College, Dhanbad)",
+      "short_name": "Shaheed Nirmal Mahto, Dhanbad",
+      "logo_url": "",
+      "district": null
+    },
+    "course": {
+      "id": 32,
+      "name": "MD Anaesthesiology",
+      "short_name": "ANAESTHESIOLOGY"
+    },
+    "quota": {
+      "id": 63,
+      "name": "Jharkhand Govt Quota",
+      "short_name": "JH Govt-All",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Jharkhand Govt Quota"
+    },
+    "category": "UR",
+    "counselling": {
+      "id": 16,
+      "name": "Jharkhand - PG Medical",
+      "short_name": "JH PG"
+    },
+    "fee_id": 1092918,
+    "fee": "₹1,550*",
+    "stipend_year_1": "₹54,500",
+    "bond_years": "3*",
+    "bond_penalty": "₹30,00,000*",
+    "beds": "560",
+    "choice_list_count": 0
+  },
+  {
+    "id": 883479,
+    "state": "Jharkhand",
+    "institute": {
+      "id": 5328,
+      "name": "Shaheed Nirmal Mahto Medical College & Hospital, Dhanbad (Prev. Patliputra Medical College, Dhanbad)",
+      "short_name": "Shaheed Nirmal Mahto, Dhanbad",
+      "logo_url": "",
+      "district": null
+    },
+    "course": {
+      "id": 53,
+      "name": "MD Paediatrics",
+      "short_name": "PAEDIATRICS"
+    },
+    "quota": {
+      "id": 63,
+      "name": "Jharkhand Govt Quota",
+      "short_name": "JH Govt-All",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Jharkhand Govt Quota"
+    },
+    "category": "UR",
+    "counselling": {
+      "id": 16,
+      "name": "Jharkhand - PG Medical",
+      "short_name": "JH PG"
+    },
+    "fee_id": 1092918,
+    "fee": "₹1,550*",
+    "stipend_year_1": "₹54,500",
+    "bond_years": "3*",
+    "bond_penalty": "₹30,00,000*",
+    "beds": "560",
+    "choice_list_count": 0
+  },
+  {
+    "id": 883480,
+    "state": "Jharkhand",
+    "institute": {
+      "id": 5328,
+      "name": "Shaheed Nirmal Mahto Medical College & Hospital, Dhanbad (Prev. Patliputra Medical College, Dhanbad)",
+      "short_name": "Shaheed Nirmal Mahto, Dhanbad",
+      "logo_url": "",
+      "district": null
+    },
+    "course": {
+      "id": 55,
+      "name": "MD Pathology",
+      "short_name": "PATHOLOGY"
+    },
+    "quota": {
+      "id": 63,
+      "name": "Jharkhand Govt Quota",
+      "short_name": "JH Govt-All",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Jharkhand Govt Quota"
+    },
+    "category": "UR",
+    "counselling": {
+      "id": 16,
+      "name": "Jharkhand - PG Medical",
+      "short_name": "JH PG"
+    },
+    "fee_id": 1092918,
+    "fee": "₹1,550*",
+    "stipend_year_1": "₹54,500",
+    "bond_years": "3*",
+    "bond_penalty": "₹30,00,000*",
+    "beds": "560",
+    "choice_list_count": 0
+  },
+  {
+    "id": 883481,
+    "state": "Jharkhand",
+    "institute": {
+      "id": 5328,
+      "name": "Shaheed Nirmal Mahto Medical College & Hospital, Dhanbad (Prev. Patliputra Medical College, Dhanbad)",
+      "short_name": "Shaheed Nirmal Mahto, Dhanbad",
+      "logo_url": "",
+      "district": null
+    },
+    "course": {
+      "id": 71,
+      "name": "MS Ophthalmology",
+      "short_name": "OPHTHALMOLOGY"
+    },
+    "quota": {
+      "id": 63,
+      "name": "Jharkhand Govt Quota",
+      "short_name": "JH Govt-All",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Jharkhand Govt Quota"
+    },
+    "category": "UR",
+    "counselling": {
+      "id": 16,
+      "name": "Jharkhand - PG Medical",
+      "short_name": "JH PG"
+    },
+    "fee_id": 1092918,
+    "fee": "₹1,550*",
+    "stipend_year_1": "₹54,500",
+    "bond_years": "3*",
+    "bond_penalty": "₹30,00,000*",
+    "beds": "560",
+    "choice_list_count": 0
   }
 ]

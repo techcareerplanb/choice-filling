@@ -1,0 +1,1328 @@
+state,college,course_code,category,course,vacant_seats,seats
+Karnataka,"Bangalore Medical College and Research Institute, Bangalore",M01GA1,GM,M.D. Anatomy,1,1
+Karnataka,"Bangalore Medical College and Research Institute, Bangalore",M01GA3,GM,M.D. Biochemistry,1,1
+Karnataka,"Bangalore Medical College and Research Institute, Bangalore",M01GB1,3AG,M.D. Pharmacology,1,1
+Karnataka,"Bangalore Medical College and Research Institute, Bangalore",M01GB1,GM,M.D. Pharmacology,1,1
+Karnataka,"Bangalore Medical College and Research Institute, Bangalore",M01GB2,2BG,M.D. Pathology,1,1
+Karnataka,"Bangalore Medical College and Research Institute, Bangalore",M01GB3,GM,M.D. Microbiology,1,1
+Karnataka,"Bangalore Medical College and Research Institute, Bangalore",M01GC1,STG,M.D. Dermatology,1,1
+Karnataka,"Bangalore Medical College and Research Institute, Bangalore",M01GC2,GM,M.D. Radio Therapy,1,1
+Karnataka,"Bangalore Medical College and Research Institute, Bangalore",M01GC3,1G,M.D. Paediatrics,1,1
+Karnataka,"Bangalore Medical College and Research Institute, Bangalore",M01GC3,2AG,M.D. Paediatrics,1,1
+Karnataka,"Bangalore Medical College and Research Institute, Bangalore",M01GC3,GM,M.D. Paediatrics,1,1
+Karnataka,"Bangalore Medical College and Research Institute, Bangalore",M01GC4,2AG,M.D. General Medicine,1,1
+Karnataka,"Bangalore Medical College and Research Institute, Bangalore",M01GC4,S3G,M.D. General Medicine,1,1
+Karnataka,"Bangalore Medical College and Research Institute, Bangalore",M01GC5,PGMH,M.D. Radio Diagnosis,1,1
+Karnataka,"Bangalore Medical College and Research Institute, Bangalore",M01GC5,STG,M.D. Radio Diagnosis,1,1
+Karnataka,"Bangalore Medical College and Research Institute, Bangalore",M01GC7,STG,M.D. Respiratory Medicine,1,1
+Karnataka,"Bangalore Medical College and Research Institute, Bangalore",M01GD1,2AG,M.S. Opthalamology,1,1
+Karnataka,"Bangalore Medical College and Research Institute, Bangalore",M01GD1,GM,M.S. Opthalamology,3,3
+Karnataka,"Bangalore Medical College and Research Institute, Bangalore",M01GD1,S1G,M.S. Opthalamology,1,1
+Karnataka,"Bangalore Medical College and Research Institute, Bangalore",M01GD2,3BG,M.S. ENT,1,1
+Karnataka,"Bangalore Medical College and Research Institute, Bangalore",M01GD2,S1G,M.S. ENT,1,1
+Karnataka,"Bangalore Medical College and Research Institute, Bangalore",M01GD4,1G,M.D. Anaesthesia,1,1
+Karnataka,"Bangalore Medical College and Research Institute, Bangalore",M01GD4,2AG,M.D. Anaesthesia,1,1
+Karnataka,"Bangalore Medical College and Research Institute, Bangalore",M01GD4,2AH,M.D. Anaesthesia,1,1
+Karnataka,"Bangalore Medical College and Research Institute, Bangalore",M01GD4,GM,M.D. Anaesthesia,1,1
+Karnataka,"Bangalore Medical College and Research Institute, Bangalore",M01GD4,GMH,M.D. Anaesthesia,1,1
+Karnataka,"Bangalore Medical College and Research Institute, Bangalore",M01GD4,STG,M.D. Anaesthesia,1,1
+Karnataka,"Bangalore Medical College and Research Institute, Bangalore",M01GD5,2AG,M.S. General Surgery,1,1
+Karnataka,"Bangalore Medical College and Research Institute, Bangalore",M01GD5,3AG,M.S. General Surgery,1,1
+Karnataka,"Bangalore Medical College and Research Institute, Bangalore",M01GD5,GM,M.S. General Surgery,2,2
+Karnataka,"Bangalore Medical College and Research Institute, Bangalore",M01GD5,GMH,M.S. General Surgery,1,1
+Karnataka,"Bangalore Medical College and Research Institute, Bangalore",M01GD6,2AG,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Bangalore Medical College and Research Institute, Bangalore",M01GD6,2BG,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Bangalore Medical College and Research Institute, Bangalore",M01GD6,GM,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Bangalore Medical College and Research Institute, Bangalore",M01GD6,S3G,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Mysore Medical College and Research Instt. (Prev.name Government Medical College), Mysore",M02GC3,2BG,M.D. Paediatrics,1,1
+Karnataka,"Mysore Medical College and Research Instt. (Prev.name Government Medical College), Mysore",M02GC3,GM,M.D. Paediatrics,1,1
+Karnataka,"Mysore Medical College and Research Instt. (Prev.name Government Medical College), Mysore",M02GC4,GM,M.D. General Medicine,3,3
+Karnataka,"Mysore Medical College and Research Instt. (Prev.name Government Medical College), Mysore",M02GC4,S1G,M.D. General Medicine,1,1
+Karnataka,"Mysore Medical College and Research Instt. (Prev.name Government Medical College), Mysore",M02GC5,2AG,M.D. Radio Diagnosis,1,1
+Karnataka,"Mysore Medical College and Research Instt. (Prev.name Government Medical College), Mysore",M02GC5,2BG,M.D. Radio Diagnosis,1,1
+Karnataka,"Mysore Medical College and Research Instt. (Prev.name Government Medical College), Mysore",M02GC5,GM,M.D. Radio Diagnosis,2,2
+Karnataka,"Mysore Medical College and Research Instt. (Prev.name Government Medical College), Mysore",M02GD1,3BG,M.S. Opthalamology,1,1
+Karnataka,"Mysore Medical College and Research Instt. (Prev.name Government Medical College), Mysore",M02GD1,GM,M.S. Opthalamology,1,1
+Karnataka,"Mysore Medical College and Research Instt. (Prev.name Government Medical College), Mysore",M02GD1,S1G,M.S. Opthalamology,1,1
+Karnataka,"Mysore Medical College and Research Instt. (Prev.name Government Medical College), Mysore",M02GD2,GM,M.S. ENT,1,1
+Karnataka,"Mysore Medical College and Research Instt. (Prev.name Government Medical College), Mysore",M02GD3,GM,M.S. Orthopedics,1,1
+Karnataka,"Mysore Medical College and Research Instt. (Prev.name Government Medical College), Mysore",M02GD4,GM,M.D. Anaesthesia,1,1
+Karnataka,"Mysore Medical College and Research Instt. (Prev.name Government Medical College), Mysore",M02GD5,2BG,M.S. General Surgery,1,1
+Karnataka,"Mysore Medical College and Research Instt. (Prev.name Government Medical College), Mysore",M02GD5,S2G,M.S. General Surgery,1,1
+Karnataka,"Mysore Medical College and Research Instt. (Prev.name Government Medical College), Mysore",M02GD6,GM,M.S. Obstetrics and Gynecology,2,2
+Karnataka,"Mysore Medical College and Research Instt. (Prev.name Government Medical College), Mysore",M02GD6,S4G,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Karnataka Medical College and Research Institute, Hubballi, Karnataka",M03GA3,S2G,M.D. Biochemistry,1,1
+Karnataka,"Karnataka Medical College and Research Institute, Hubballi, Karnataka",M03GB2,S1G,M.D. Pathology,1,1
+Karnataka,"Karnataka Medical College and Research Institute, Hubballi, Karnataka",M03GC3,1G,M.D. Paediatrics,1,1
+Karnataka,"Karnataka Medical College and Research Institute, Hubballi, Karnataka",M03GC3,GM,M.D. Paediatrics,2,2
+Karnataka,"Karnataka Medical College and Research Institute, Hubballi, Karnataka",M03GC4,1G,M.D. General Medicine,1,1
+Karnataka,"Karnataka Medical College and Research Institute, Hubballi, Karnataka",M03GC4,2AG,M.D. General Medicine,1,1
+Karnataka,"Karnataka Medical College and Research Institute, Hubballi, Karnataka",M03GC4,3AG,M.D. General Medicine,1,1
+Karnataka,"Karnataka Medical College and Research Institute, Hubballi, Karnataka",M03GC4,GM,M.D. General Medicine,3,3
+Karnataka,"Karnataka Medical College and Research Institute, Hubballi, Karnataka",M03GC4,S1G,M.D. General Medicine,1,1
+Karnataka,"Karnataka Medical College and Research Institute, Hubballi, Karnataka",M03GD2,GMH,M.S. ENT,1,1
+Karnataka,"Karnataka Medical College and Research Institute, Hubballi, Karnataka",M03GD3,1G,M.S. Orthopedics,1,1
+Karnataka,"Karnataka Medical College and Research Institute, Hubballi, Karnataka",M03GD3,GMH,M.S. Orthopedics,1,1
+Karnataka,"Karnataka Medical College and Research Institute, Hubballi, Karnataka",M03GD4,1G,M.D. Anaesthesia,1,1
+Karnataka,"Karnataka Medical College and Research Institute, Hubballi, Karnataka",M03GD4,GM,M.D. Anaesthesia,1,1
+Karnataka,"Karnataka Medical College and Research Institute, Hubballi, Karnataka",M03GD4,S3G,M.D. Anaesthesia,1,1
+Karnataka,"Karnataka Medical College and Research Institute, Hubballi, Karnataka",M03GD5,GM,M.S. General Surgery,2,2
+Karnataka,"Karnataka Medical College and Research Institute, Hubballi, Karnataka",M03GD6,1H,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Karnataka Medical College and Research Institute, Hubballi, Karnataka",M03GD6,2BG,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Vijaynagar Institute of Medical Sciences, Bellary",M04GB4,2AH,M.D. Community Medicine,1,1
+Karnataka,"Vijaynagar Institute of Medical Sciences, Bellary",M04GC1,2AH,M.D. Dermatology,1,1
+Karnataka,"Vijaynagar Institute of Medical Sciences, Bellary",M04GC3,1H,M.D. Paediatrics,1,1
+Karnataka,"Vijaynagar Institute of Medical Sciences, Bellary",M04GC3,2AG,M.D. Paediatrics,1,1
+Karnataka,"Vijaynagar Institute of Medical Sciences, Bellary",M04GC3,2AH,M.D. Paediatrics,1,1
+Karnataka,"Vijaynagar Institute of Medical Sciences, Bellary",M04GC3,GM,M.D. Paediatrics,1,1
+Karnataka,"Vijaynagar Institute of Medical Sciences, Bellary",M04GC3,GMH,M.D. Paediatrics,2,2
+Karnataka,"Vijaynagar Institute of Medical Sciences, Bellary",M04GD1,GMH,M.S. Opthalamology,1,1
+Karnataka,"Vijaynagar Institute of Medical Sciences, Bellary",M04GD1,S2H,M.S. Opthalamology,1,1
+Karnataka,"Vijaynagar Institute of Medical Sciences, Bellary",M04GD2,3BH,M.S. ENT,1,1
+Karnataka,"Vijaynagar Institute of Medical Sciences, Bellary",M04GD2,GMH,M.S. ENT,1,1
+Karnataka,"Vijaynagar Institute of Medical Sciences, Bellary",M04GD3,GM,M.S. Orthopedics,1,1
+Karnataka,"Vijaynagar Institute of Medical Sciences, Bellary",M04GD3,GMH,M.S. Orthopedics,1,1
+Karnataka,"Vijaynagar Institute of Medical Sciences, Bellary",M04GD4,1H,M.D. Anaesthesia,1,1
+Karnataka,"Vijaynagar Institute of Medical Sciences, Bellary",M04GD4,2AH,M.D. Anaesthesia,1,1
+Karnataka,"Vijaynagar Institute of Medical Sciences, Bellary",M04GD6,2AH,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Vijaynagar Institute of Medical Sciences, Bellary",M04GD6,2BH,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Vijaynagar Institute of Medical Sciences, Bellary",M04GD6,GM,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Vijaynagar Institute of Medical Sciences, Bellary",M04GD6,GMH,M.S. Obstetrics and Gynecology,3,3
+Karnataka,"Vijaynagar Institute of Medical Sciences, Bellary",M04GD6,S1G,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Mandya Institute of Medical Sciences, Mandya",M05GA3,2AH,M.D. Biochemistry,1,1
+Karnataka,"Mandya Institute of Medical Sciences, Mandya",M05GB1,3BG,M.D. Pharmacology,1,1
+Karnataka,"Mandya Institute of Medical Sciences, Mandya",M05GB2,GM,M.D. Pathology,1,1
+Karnataka,"Mandya Institute of Medical Sciences, Mandya",M05GC1,2AG,M.D. Dermatology,1,1
+Karnataka,"Mandya Institute of Medical Sciences, Mandya",M05GC3,GM,M.D. Paediatrics,1,1
+Karnataka,"Mandya Institute of Medical Sciences, Mandya",M05GC4,GM,M.D. General Medicine,2,2
+Karnataka,"Mandya Institute of Medical Sciences, Mandya",M05GD3,3BG,M.S. Orthopedics,1,1
+Karnataka,"Mandya Institute of Medical Sciences, Mandya",M05GD4,STG,M.D. Anaesthesia,1,1
+Karnataka,"Mandya Institute of Medical Sciences, Mandya",M05GD5,GM,M.S. General Surgery,1,1
+Karnataka,"Mandya Institute of Medical Sciences, Mandya",M05GD6,GM,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Mandya Institute of Medical Sciences, Mandya",M05GD6,GMH,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Mandya Institute of Medical Sciences, Mandya",M05GD6,S2G,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Belagavi Institute of Medical Sciences, Belagavi",M06GB2,S1G,M.D. Pathology,1,1
+Karnataka,"Belagavi Institute of Medical Sciences, Belagavi",M06GB4,1G,M.D. Community Medicine,1,1
+Karnataka,"Belagavi Institute of Medical Sciences, Belagavi",M06GC3,S1G,M.D. Paediatrics,1,1
+Karnataka,"Belagavi Institute of Medical Sciences, Belagavi",M06GC6,GM,M.D. Psychiatry,1,1
+Karnataka,"Belagavi Institute of Medical Sciences, Belagavi",M06GC7,3AG,M.D. Respiratory Medicine,1,1
+Karnataka,"Belagavi Institute of Medical Sciences, Belagavi",M06GD1,GM,M.S. Opthalamology,1,1
+Karnataka,"Belagavi Institute of Medical Sciences, Belagavi",M06GD2,2AG,M.S. ENT,1,1
+Karnataka,"Belagavi Institute of Medical Sciences, Belagavi",M06GD3,2AG,M.S. Orthopedics,1,1
+Karnataka,"Belagavi Institute of Medical Sciences, Belagavi",M06GD3,3AG,M.S. Orthopedics,1,1
+Karnataka,"Belagavi Institute of Medical Sciences, Belagavi",M06GD3,3AH,M.S. Orthopedics,1,1
+Karnataka,"Belagavi Institute of Medical Sciences, Belagavi",M06GD4,S4G,M.D. Anaesthesia,1,1
+Karnataka,"Belagavi Institute of Medical Sciences, Belagavi",M06GD5,GM,M.S. General Surgery,1,1
+Karnataka,"Belagavi Institute of Medical Sciences, Belagavi",M06GD5,S2H,M.S. General Surgery,1,1
+Karnataka,"Belagavi Institute of Medical Sciences, Belagavi",M06GD6,2AH,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Belagavi Institute of Medical Sciences, Belagavi",M06GD6,3AG,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Belagavi Institute of Medical Sciences, Belagavi",M06GD6,GM,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Hassan Institute of Medical Sciences, Hassan",M07GB2,GM,M.D. Pathology,1,1
+Karnataka,"Hassan Institute of Medical Sciences, Hassan",M07GB3,3AG,M.D. Microbiology,1,1
+Karnataka,"Hassan Institute of Medical Sciences, Hassan",M07GB3,GMH,M.D. Microbiology,1,1
+Karnataka,"Hassan Institute of Medical Sciences, Hassan",M07GB5,S1G,M.D. Forensic Medicine,1,1
+Karnataka,"Hassan Institute of Medical Sciences, Hassan",M07GC1,1G,M.D. Dermatology,1,1
+Karnataka,"Hassan Institute of Medical Sciences, Hassan",M07GC1,GM,M.D. Dermatology,1,1
+Karnataka,"Hassan Institute of Medical Sciences, Hassan",M07GC3,3BG,M.D. Paediatrics,1,1
+Karnataka,"Hassan Institute of Medical Sciences, Hassan",M07GC3,GM,M.D. Paediatrics,1,1
+Karnataka,"Hassan Institute of Medical Sciences, Hassan",M07GC4,GM,M.D. General Medicine,1,1
+Karnataka,"Hassan Institute of Medical Sciences, Hassan",M07GC5,2AG,M.D. Radio Diagnosis,1,1
+Karnataka,"Hassan Institute of Medical Sciences, Hassan",M07GD1,S3G,M.S. Opthalamology,1,1
+Karnataka,"Hassan Institute of Medical Sciences, Hassan",M07GD2,2BG,M.S. ENT,1,1
+Karnataka,"Hassan Institute of Medical Sciences, Hassan",M07GD2,GM,M.S. ENT,1,1
+Karnataka,"Hassan Institute of Medical Sciences, Hassan",M07GD3,S1G,M.S. Orthopedics,1,1
+Karnataka,"Hassan Institute of Medical Sciences, Hassan",M07GD4,S1G,M.D. Anaesthesia,1,1
+Karnataka,"Hassan Institute of Medical Sciences, Hassan",M07GD5,2BG,M.S. General Surgery,1,1
+Karnataka,"Hassan Institute of Medical Sciences, Hassan",M07GD5,GM,M.S. General Surgery,1,1
+Karnataka,"Hassan Institute of Medical Sciences, Hassan",M07GD5,S2G,M.S. General Surgery,1,1
+Karnataka,"Hassan Institute of Medical Sciences, Hassan",M07GD6,1G,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Shimoga Institute of Medical Sciences, Shimoga",M08GA2,GMH,M.D. Physiology,1,1
+Karnataka,"Shimoga Institute of Medical Sciences, Shimoga",M08GB2,GM,M.D. Pathology,1,1
+Karnataka,"Shimoga Institute of Medical Sciences, Shimoga",M08GB4,3AG,M.D. Community Medicine,1,1
+Karnataka,"Shimoga Institute of Medical Sciences, Shimoga",M08GC1,GM,M.D. Dermatology,1,1
+Karnataka,"Shimoga Institute of Medical Sciences, Shimoga",M08GC1,S4G,M.D. Dermatology,1,1
+Karnataka,"Shimoga Institute of Medical Sciences, Shimoga",M08GC3,2AG,M.D. Paediatrics,1,1
+Karnataka,"Shimoga Institute of Medical Sciences, Shimoga",M08GC3,GM,M.D. Paediatrics,1,1
+Karnataka,"Shimoga Institute of Medical Sciences, Shimoga",M08GC4,2AG,M.D. General Medicine,1,1
+Karnataka,"Shimoga Institute of Medical Sciences, Shimoga",M08GC4,3BG,M.D. General Medicine,1,1
+Karnataka,"Shimoga Institute of Medical Sciences, Shimoga",M08GC4,GM,M.D. General Medicine,2,2
+Karnataka,"Shimoga Institute of Medical Sciences, Shimoga",M08GD1,2AG,M.S. Opthalamology,1,1
+Karnataka,"Shimoga Institute of Medical Sciences, Shimoga",M08GD2,3BH,M.S. ENT,1,1
+Karnataka,"Shimoga Institute of Medical Sciences, Shimoga",M08GD2,S1G,M.S. ENT,1,1
+Karnataka,"Shimoga Institute of Medical Sciences, Shimoga",M08GD3,2AG,M.S. Orthopedics,1,1
+Karnataka,"Shimoga Institute of Medical Sciences, Shimoga",M08GD3,GM,M.S. Orthopedics,1,1
+Karnataka,"Shimoga Institute of Medical Sciences, Shimoga",M08GD4,S1H,M.D. Anaesthesia,1,1
+Karnataka,"Shimoga Institute of Medical Sciences, Shimoga",M08GD5,3BG,M.S. General Surgery,1,1
+Karnataka,"Shimoga Institute of Medical Sciences, Shimoga",M08GD5,GM,M.S. General Surgery,1,1
+Karnataka,"Shimoga Institute of Medical Sciences, Shimoga",M08GD6,S1G,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Raichur Institute of Medical Sciences, Raichur",M09GB2,1G,M.D. Pathology,1,1
+Karnataka,"Raichur Institute of Medical Sciences, Raichur",M09GB2,GMH,M.D. Pathology,1,1
+Karnataka,"Raichur Institute of Medical Sciences, Raichur",M09GC1,GMH,M.D. Dermatology,1,1
+Karnataka,"Raichur Institute of Medical Sciences, Raichur",M09GC3,GM,M.D. Paediatrics,1,1
+Karnataka,"Raichur Institute of Medical Sciences, Raichur",M09GC3,S3H,M.D. Paediatrics,1,1
+Karnataka,"Raichur Institute of Medical Sciences, Raichur",M09GC4,2AH,M.D. General Medicine,1,1
+Karnataka,"Raichur Institute of Medical Sciences, Raichur",M09GC4,GMH,M.D. General Medicine,1,1
+Karnataka,"Raichur Institute of Medical Sciences, Raichur",M09GC4,S1G,M.D. General Medicine,1,1
+Karnataka,"Raichur Institute of Medical Sciences, Raichur",M09GC5,1G,M.D. Radio Diagnosis,1,1
+Karnataka,"Raichur Institute of Medical Sciences, Raichur",M09GC5,GMH,M.D. Radio Diagnosis,1,1
+Karnataka,"Raichur Institute of Medical Sciences, Raichur",M09GD1,GMH,M.S. Opthalamology,1,1
+Karnataka,"Raichur Institute of Medical Sciences, Raichur",M09GD2,GMH,M.S. ENT,1,1
+Karnataka,"Raichur Institute of Medical Sciences, Raichur",M09GD2,STG,M.S. ENT,1,1
+Karnataka,"Raichur Institute of Medical Sciences, Raichur",M09GD3,GM,M.S. Orthopedics,1,1
+Karnataka,"Raichur Institute of Medical Sciences, Raichur",M09GD3,S2H,M.S. Orthopedics,1,1
+Karnataka,"Raichur Institute of Medical Sciences, Raichur",M09GD5,GMH,M.S. General Surgery,1,1
+Karnataka,"Raichur Institute of Medical Sciences, Raichur",M09GD6,S2H,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Bidar Institute of Medical Sciences, Bidar",M10GA2,GMH,M.D. Physiology,1,1
+Karnataka,"Bidar Institute of Medical Sciences, Bidar",M10GB1,GMH,M.D. Pharmacology,1,1
+Karnataka,"Bidar Institute of Medical Sciences, Bidar",M10GB2,STG,M.D. Pathology,1,1
+Karnataka,"Bidar Institute of Medical Sciences, Bidar",M10GB3,GMH,M.D. Microbiology,1,1
+Karnataka,"Bidar Institute of Medical Sciences, Bidar",M10GC1,GMH,M.D. Dermatology,1,1
+Karnataka,"Bidar Institute of Medical Sciences, Bidar",M10GC3,GMH,M.D. Paediatrics,1,1
+Karnataka,"Bidar Institute of Medical Sciences, Bidar",M10GC3,S2H,M.D. Paediatrics,1,1
+Karnataka,"Bidar Institute of Medical Sciences, Bidar",M10GC4,2AH,M.D. General Medicine,1,1
+Karnataka,"Bidar Institute of Medical Sciences, Bidar",M10GD3,GM,M.S. Orthopedics,1,1
+Karnataka,"Bidar Institute of Medical Sciences, Bidar",M10GD6,2AH,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Bidar Institute of Medical Sciences, Bidar",M10GD6,GMH,M.S. Obstetrics and Gynecology,2,2
+Karnataka,"Kidwai Memorial Institute of Oncology, Bangalore",M11GC2,3BG,M.D. Radio Therapy,1,1
+Karnataka,"Kidwai Memorial Institute of Oncology, Bangalore",M11GC5,GM,M.D. Radio Diagnosis,1,1
+Karnataka,"Kidwai Memorial Institute of Oncology, Bangalore",M11GD4,2AG,M.D. Anaesthesia,1,1
+Karnataka,"Kidwai Memorial Institute of Oncology, Bangalore",M11GD4,GM,M.D. Anaesthesia,1,1
+Karnataka,"Kidwai Memorial Institute of Oncology, Bangalore",M11GD4,S1G,M.D. Anaesthesia,1,1
+Karnataka,"Indira Gandhi Institute of Child Health, Bangalore",M12GC3,S2G,M.D. Paediatrics,1,1
+Karnataka,"Employees State Insurance Corporation Medical College, Gulbarga",M13GA1,2BH,M.D. Anatomy,1,1
+Karnataka,"Employees State Insurance Corporation Medical College, Gulbarga",M13GA3,S1H,M.D. Biochemistry,1,1
+Karnataka,"Employees State Insurance Corporation Medical College, Gulbarga",M13GB1,2AH,M.D. Pharmacology,1,1
+Karnataka,"Employees State Insurance Corporation Medical College, Gulbarga",M13GB3,2AH,M.D. Microbiology,1,1
+Karnataka,"Employees State Insurance Corporation Medical College, Gulbarga",M13GC3,PGM,M.D. Paediatrics,1,1
+Karnataka,"Employees State Insurance Corporation Medical College, Gulbarga",M13GC4,GMH,M.D. General Medicine,1,1
+Karnataka,"Employees State Insurance Corporation Medical College, Gulbarga",M13GD1,2AH,M.S. Opthalamology,1,1
+Karnataka,"Employees State Insurance Corporation Medical College, Gulbarga",M13GD3,1H,M.S. Orthopedics,1,1
+Karnataka,"Employees State Insurance Corporation Medical College, Gulbarga",M13GD3,GMH,M.S. Orthopedics,1,1
+Karnataka,"Employees State Insurance Corporation Medical College, Gulbarga",M13GD4,S1G,M.D. Anaesthesia,1,1
+Karnataka,"Employees State Insurance Corporation Medical College, Gulbarga",M13GD5,STH,M.S. General Surgery,1,1
+Karnataka,"Employees State Insurance Corporation Medical College, Gulbarga",M13GD6,2AG,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Employees State Insurance Corporation Medical College, Gulbarga",M13GD6,S1H,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"JJM Medical College, Davangere",M14GB1,GM,M.D. Pharmacology,1,1
+Karnataka,"JJM Medical College, Davangere",M14GB2,2AG,M.D. Pathology,1,1
+Karnataka,"JJM Medical College, Davangere",M14GB2,GM,M.D. Pathology,2,2
+Karnataka,"JJM Medical College, Davangere",M14GC1,2AG,M.D. Dermatology,1,1
+Karnataka,"JJM Medical College, Davangere",M14GC1,GM,M.D. Dermatology,1,1
+Karnataka,"JJM Medical College, Davangere",M14GC3,GM,M.D. Paediatrics,2,2
+Karnataka,"JJM Medical College, Davangere",M14GC3,S1G,M.D. Paediatrics,1,1
+Karnataka,"JJM Medical College, Davangere",M14GC3,S1H,M.D. Paediatrics,1,1
+Karnataka,"JJM Medical College, Davangere",M14GC4,3BH,M.D. General Medicine,1,1
+Karnataka,"JJM Medical College, Davangere",M14GC4,GM,M.D. General Medicine,2,2
+Karnataka,"JJM Medical College, Davangere",M14GC4,S1G,M.D. General Medicine,1,1
+Karnataka,"JJM Medical College, Davangere",M14GC5,1G,M.D. Radio Diagnosis,1,1
+Karnataka,"JJM Medical College, Davangere",M14GC5,GM,M.D. Radio Diagnosis,1,1
+Karnataka,"JJM Medical College, Davangere",M14GC7,GM,M.D. Respiratory Medicine,1,1
+Karnataka,"JJM Medical College, Davangere",M14GC9,S2G,M.D Emergency Medicine,1,1
+Karnataka,"JJM Medical College, Davangere",M14GD1,1G,M.S. Opthalamology,1,1
+Karnataka,"JJM Medical College, Davangere",M14GD1,S1G,M.S. Opthalamology,1,1
+Karnataka,"JJM Medical College, Davangere",M14GD2,3AG,M.S. ENT,1,1
+Karnataka,"JJM Medical College, Davangere",M14GD2,GM,M.S. ENT,1,1
+Karnataka,"JJM Medical College, Davangere",M14GD4,2AG,M.D. Anaesthesia,1,1
+Karnataka,"JJM Medical College, Davangere",M14GD4,2BH,M.D. Anaesthesia,1,1
+Karnataka,"JJM Medical College, Davangere",M14GD4,GM,M.D. Anaesthesia,2,2
+Karnataka,"JJM Medical College, Davangere",M14GD5,3BG,M.S. General Surgery,1,1
+Karnataka,"JJM Medical College, Davangere",M14GD5,GM,M.S. General Surgery,2,2
+Karnataka,"JJM Medical College, Davangere",M14GD6,1G,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"JJM Medical College, Davangere",M14GD6,GM,M.S. Obstetrics and Gynecology,2,2
+Karnataka,"JJM Medical College, Davangere",M14GD6,GMH,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"JJM Medical College, Davangere",M14GD6,S1G,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"JJM Medical College, Davangere",M14PB1,GMP,M.D. Pharmacology,1,1
+Karnataka,"JJM Medical College, Davangere",M14PB1,OPN,M.D. Pharmacology,1,1
+Karnataka,"JJM Medical College, Davangere",M14PB2,GMP,M.D. Pathology,3,3
+Karnataka,"JJM Medical College, Davangere",M14PB2,OPN,M.D. Pathology,4,4
+Karnataka,"JJM Medical College, Davangere",M14PB3,GMP,M.D. Microbiology,1,1
+Karnataka,"JJM Medical College, Davangere",M14PC1,GMP,M.D. Dermatology,1,1
+Karnataka,"JJM Medical College, Davangere",M14PC3,GMP,M.D. Paediatrics,2,2
+Karnataka,"JJM Medical College, Davangere",M14PC3,GMPH,M.D. Paediatrics,1,1
+Karnataka,"JJM Medical College, Davangere",M14PC3,OPN,M.D. Paediatrics,3,3
+Karnataka,"JJM Medical College, Davangere",M14PC4,GMP,M.D. General Medicine,4,4
+Karnataka,"JJM Medical College, Davangere",M14PC4,GMPH,M.D. General Medicine,1,1
+Karnataka,"JJM Medical College, Davangere",M14PC4,OPN,M.D. General Medicine,5,5
+Karnataka,"JJM Medical College, Davangere",M14PC5,GMP,M.D. Radio Diagnosis,3,3
+Karnataka,"JJM Medical College, Davangere",M14PC5,OPN,M.D. Radio Diagnosis,1,1
+Karnataka,"JJM Medical College, Davangere",M14PC6,OPN,M.D. Psychiatry,1,1
+Karnataka,"JJM Medical College, Davangere",M14PC9,OPN,M.D Emergency Medicine,1,1
+Karnataka,"JJM Medical College, Davangere",M14PD1,GMP,M.S. Opthalamology,2,2
+Karnataka,"JJM Medical College, Davangere",M14PD1,GMPH,M.S. Opthalamology,1,1
+Karnataka,"JJM Medical College, Davangere",M14PD1,OPN,M.S. Opthalamology,1,1
+Karnataka,"JJM Medical College, Davangere",M14PD2,GMP,M.S. ENT,1,1
+Karnataka,"JJM Medical College, Davangere",M14PD2,OPN,M.S. ENT,2,2
+Karnataka,"JJM Medical College, Davangere",M14PD3,GMP,M.S. Orthopedics,2,2
+Karnataka,"JJM Medical College, Davangere",M14PD3,OPN,M.S. Orthopedics,2,2
+Karnataka,"JJM Medical College, Davangere",M14PD4,GMP,M.D. Anaesthesia,4,4
+Karnataka,"JJM Medical College, Davangere",M14PD4,OPN,M.D. Anaesthesia,2,2
+Karnataka,"JJM Medical College, Davangere",M14PD5,GMP,M.S. General Surgery,3,3
+Karnataka,"JJM Medical College, Davangere",M14PD5,GMPH,M.S. General Surgery,1,1
+Karnataka,"JJM Medical College, Davangere",M14PD5,OPN,M.S. General Surgery,1,1
+Karnataka,"JJM Medical College, Davangere",M14PD6,GMP,M.S. Obstetrics and Gynecology,3,3
+Karnataka,"JJM Medical College, Davangere",M14PD6,OPN,M.S. Obstetrics and Gynecology,4,4
+Karnataka,"JJM Medical College, Davangere",M14QC1,MNG,M.D. Dermatology,2,2
+Karnataka,"JJM Medical College, Davangere",M14QC4,MNG,M.D. General Medicine,2,2
+Karnataka,"JJM Medical College, Davangere",M14QC5,MNG,M.D. Radio Diagnosis,2,2
+Karnataka,"JJM Medical College, Davangere",M14QD2,MNG,M.S. ENT,1,1
+Karnataka,"JJM Medical College, Davangere",M14QD3,MNG,M.S. Orthopedics,1,1
+Karnataka,"JJM Medical College, Davangere",M14QD6,MNG,M.S. Obstetrics and Gynecology,2,2
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15GB1,GMH,M.D. Pharmacology,1,1
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15GB2,2AG,M.D. Pathology,1,1
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15GB2,GM,M.D. Pathology,1,1
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15GB3,S3G,M.D. Microbiology,1,1
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15GB5,GM,M.D. Forensic Medicine,1,1
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15GC2,GM,M.D. Radio Therapy,1,1
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15GC3,2AG,M.D. Paediatrics,1,1
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15GC3,2BG,M.D. Paediatrics,1,1
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15GC3,GM,M.D. Paediatrics,2,2
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15GC3,STG,M.D. Paediatrics,1,1
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15GC4,2AG,M.D. General Medicine,1,1
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15GC4,GM,M.D. General Medicine,1,1
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15GC4,S1G,M.D. General Medicine,1,1
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15GC5,2AG,M.D. Radio Diagnosis,1,1
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15GC5,GM,M.D. Radio Diagnosis,1,1
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15GC6,1H,M.D. Psychiatry,1,1
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15GC7,3AG,M.D. Respiratory Medicine,1,1
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15GC9,3AG,M.D Emergency Medicine,1,1
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15GC9,S4G,M.D Emergency Medicine,1,1
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15GD2,2AG,M.S. ENT,1,1
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15GD2,2AH,M.S. ENT,1,1
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15GD3,2AG,M.S. Orthopedics,1,1
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15GD3,GM,M.S. Orthopedics,2,2
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15GD3,S1G,M.S. Orthopedics,1,1
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15GD4,2AG,M.D. Anaesthesia,1,1
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15GD4,GM,M.D. Anaesthesia,1,1
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15GD4,GMH,M.D. Anaesthesia,1,1
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15GD4,S1G,M.D. Anaesthesia,1,1
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15GD4,S2G,M.D. Anaesthesia,1,1
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15GD5,2AG,M.S. General Surgery,1,1
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15GD5,S3H,M.S. General Surgery,1,1
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15GD6,3AG,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15GD6,GM,M.S. Obstetrics and Gynecology,2,2
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15PA1,OPN,M.D. Anatomy,1,1
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15PA3,GMP,M.D. Biochemistry,1,1
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15PA3,OPN,M.D. Biochemistry,1,1
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15PB1,GMP,M.D. Pharmacology,1,1
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15PB1,OPN,M.D. Pharmacology,1,1
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15PB2,GMP,M.D. Pathology,1,1
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15PB2,OPN,M.D. Pathology,2,2
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15PB3,GMP,M.D. Microbiology,1,1
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15PB4,GMPH,M.D. Community Medicine,1,1
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15PC1,GMPH,M.D. Dermatology,1,1
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15PC1,OPN,M.D. Dermatology,1,1
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15PC2,GMP,M.D. Radio Therapy,1,1
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15PC3,OPN,M.D. Paediatrics,2,2
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15PC4,GMP,M.D. General Medicine,3,3
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15PC4,OPN,M.D. General Medicine,2,2
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15PC5,GMP,M.D. Radio Diagnosis,2,2
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15PC5,OPN,M.D. Radio Diagnosis,1,1
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15PC6,OPN,M.D. Psychiatry,1,1
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15PC8,GMP,M.D Hospital Administration,1,1
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15PC9,GMPH,M.D Emergency Medicine,1,1
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15PD1,OPN,M.S. Opthalamology,2,2
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15PD2,OPN,M.S. ENT,1,1
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15PD3,GMP,M.S. Orthopedics,2,2
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15PD3,OPN,M.S. Orthopedics,1,1
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15PD4,GMP,M.D. Anaesthesia,2,2
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15PD4,GMPH,M.D. Anaesthesia,1,1
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15PD4,OPN,M.D. Anaesthesia,1,1
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15PD5,GMP,M.S. General Surgery,2,2
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15PD5,OPN,M.S. General Surgery,2,2
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15PD6,GMP,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15QB2,MNG,M.D. Pathology,1,1
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15QC1,MNG,M.D. Dermatology,1,1
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15QC3,MNG,M.D. Paediatrics,1,1
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15QC4,MNG,M.D. General Medicine,2,2
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15QC5,MNG,M.D. Radio Diagnosis,2,2
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15QD1,MNG,M.S. Opthalamology,1,1
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15QD5,MNG,M.S. General Surgery,1,1
+Karnataka,"M S Ramaiah Medical College, Bangalore",M15QD6,MNG,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Kempegowda Institute of Medical Sciences, Bangalore",M16GB2,GM,M.D. Pathology,1,1
+Karnataka,"Kempegowda Institute of Medical Sciences, Bangalore",M16GB4,2BG,M.D. Community Medicine,1,1
+Karnataka,"Kempegowda Institute of Medical Sciences, Bangalore",M16GC1,1G,M.D. Dermatology,1,1
+Karnataka,"Kempegowda Institute of Medical Sciences, Bangalore",M16GC3,2AG,M.D. Paediatrics,1,1
+Karnataka,"Kempegowda Institute of Medical Sciences, Bangalore",M16GC3,GM,M.D. Paediatrics,2,2
+Karnataka,"Kempegowda Institute of Medical Sciences, Bangalore",M16GC3,GMH,M.D. Paediatrics,1,1
+Karnataka,"Kempegowda Institute of Medical Sciences, Bangalore",M16GC3,S2G,M.D. Paediatrics,1,1
+Karnataka,"Kempegowda Institute of Medical Sciences, Bangalore",M16GC4,2BG,M.D. General Medicine,1,1
+Karnataka,"Kempegowda Institute of Medical Sciences, Bangalore",M16GC4,GMH,M.D. General Medicine,1,1
+Karnataka,"Kempegowda Institute of Medical Sciences, Bangalore",M16GC4,S2G,M.D. General Medicine,1,1
+Karnataka,"Kempegowda Institute of Medical Sciences, Bangalore",M16GC5,2BG,M.D. Radio Diagnosis,1,1
+Karnataka,"Kempegowda Institute of Medical Sciences, Bangalore",M16GC5,GM,M.D. Radio Diagnosis,1,1
+Karnataka,"Kempegowda Institute of Medical Sciences, Bangalore",M16GC5,GMH,M.D. Radio Diagnosis,1,1
+Karnataka,"Kempegowda Institute of Medical Sciences, Bangalore",M16GC5,S1G,M.D. Radio Diagnosis,1,1
+Karnataka,"Kempegowda Institute of Medical Sciences, Bangalore",M16GC7,2AG,M.D. Respiratory Medicine,1,1
+Karnataka,"Kempegowda Institute of Medical Sciences, Bangalore",M16GC7,GM,M.D. Respiratory Medicine,1,1
+Karnataka,"Kempegowda Institute of Medical Sciences, Bangalore",M16GD1,GM,M.S. Opthalamology,1,1
+Karnataka,"Kempegowda Institute of Medical Sciences, Bangalore",M16GD3,3BG,M.S. Orthopedics,1,1
+Karnataka,"Kempegowda Institute of Medical Sciences, Bangalore",M16GD4,2AG,M.D. Anaesthesia,1,1
+Karnataka,"Kempegowda Institute of Medical Sciences, Bangalore",M16GD4,3AG,M.D. Anaesthesia,1,1
+Karnataka,"Kempegowda Institute of Medical Sciences, Bangalore",M16GD5,3AH,M.S. General Surgery,1,1
+Karnataka,"Kempegowda Institute of Medical Sciences, Bangalore",M16GD5,GM,M.S. General Surgery,2,2
+Karnataka,"Kempegowda Institute of Medical Sciences, Bangalore",M16GD5,S2G,M.S. General Surgery,1,1
+Karnataka,"Kempegowda Institute of Medical Sciences, Bangalore",M16PB1,GMP,M.D. Pharmacology,1,1
+Karnataka,"Kempegowda Institute of Medical Sciences, Bangalore",M16PB2,GMP,M.D. Pathology,1,1
+Karnataka,"Kempegowda Institute of Medical Sciences, Bangalore",M16PB2,OPN,M.D. Pathology,1,1
+Karnataka,"Kempegowda Institute of Medical Sciences, Bangalore",M16PB3,OPN,M.D. Microbiology,1,1
+Karnataka,"Kempegowda Institute of Medical Sciences, Bangalore",M16PB4,GMP,M.D. Community Medicine,1,1
+Karnataka,"Kempegowda Institute of Medical Sciences, Bangalore",M16PB4,GMPH,M.D. Community Medicine,1,1
+Karnataka,"Kempegowda Institute of Medical Sciences, Bangalore",M16PB4,OPN,M.D. Community Medicine,1,1
+Karnataka,"Kempegowda Institute of Medical Sciences, Bangalore",M16PB5,OPN,M.D. Forensic Medicine,1,1
+Karnataka,"Kempegowda Institute of Medical Sciences, Bangalore",M16PC1,GMP,M.D. Dermatology,2,2
+Karnataka,"Kempegowda Institute of Medical Sciences, Bangalore",M16PC1,OPN,M.D. Dermatology,1,1
+Karnataka,"Kempegowda Institute of Medical Sciences, Bangalore",M16PC3,GMP,M.D. Paediatrics,3,3
+Karnataka,"Kempegowda Institute of Medical Sciences, Bangalore",M16PC3,OPN,M.D. Paediatrics,2,2
+Karnataka,"Kempegowda Institute of Medical Sciences, Bangalore",M16PC4,GMP,M.D. General Medicine,4,4
+Karnataka,"Kempegowda Institute of Medical Sciences, Bangalore",M16PC4,OPN,M.D. General Medicine,2,2
+Karnataka,"Kempegowda Institute of Medical Sciences, Bangalore",M16PC5,GMP,M.D. Radio Diagnosis,2,2
+Karnataka,"Kempegowda Institute of Medical Sciences, Bangalore",M16PC5,GMPH,M.D. Radio Diagnosis,1,1
+Karnataka,"Kempegowda Institute of Medical Sciences, Bangalore",M16PC5,OPN,M.D. Radio Diagnosis,1,1
+Karnataka,"Kempegowda Institute of Medical Sciences, Bangalore",M16PC9,GMP,M.D Emergency Medicine,1,1
+Karnataka,"Kempegowda Institute of Medical Sciences, Bangalore",M16PC9,OPN,M.D Emergency Medicine,1,1
+Karnataka,"Kempegowda Institute of Medical Sciences, Bangalore",M16PD1,GMP,M.S. Opthalamology,1,1
+Karnataka,"Kempegowda Institute of Medical Sciences, Bangalore",M16PD2,GMP,M.S. ENT,1,1
+Karnataka,"Kempegowda Institute of Medical Sciences, Bangalore",M16PD3,GMP,M.S. Orthopedics,2,2
+Karnataka,"Kempegowda Institute of Medical Sciences, Bangalore",M16PD4,GMP,M.D. Anaesthesia,2,2
+Karnataka,"Kempegowda Institute of Medical Sciences, Bangalore",M16PD4,GMPH,M.D. Anaesthesia,1,1
+Karnataka,"Kempegowda Institute of Medical Sciences, Bangalore",M16PD4,OPN,M.D. Anaesthesia,1,1
+Karnataka,"Kempegowda Institute of Medical Sciences, Bangalore",M16PD5,GMP,M.S. General Surgery,4,4
+Karnataka,"Kempegowda Institute of Medical Sciences, Bangalore",M16PD6,GMP,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Kempegowda Institute of Medical Sciences, Bangalore",M16QB1,MNG,M.D. Pharmacology,1,1
+Karnataka,"Kempegowda Institute of Medical Sciences, Bangalore",M16QB3,MNG,M.D. Microbiology,1,1
+Karnataka,"Kempegowda Institute of Medical Sciences, Bangalore",M16QC3,MNG,M.D. Paediatrics,1,1
+Karnataka,"Kempegowda Institute of Medical Sciences, Bangalore",M16QD4,MNG,M.D. Anaesthesia,1,1
+Karnataka,"Kempegowda Institute of Medical Sciences, Bangalore",M16QD5,MNG,M.S. General Surgery,2,2
+Karnataka,"Mahadevappa Rampure Medical College, Kalaburagi, Gulbarga",M17GB1,2AH,M.D. Pharmacology,1,1
+Karnataka,"Mahadevappa Rampure Medical College, Kalaburagi, Gulbarga",M17GB2,2AG,M.D. Pathology,1,1
+Karnataka,"Mahadevappa Rampure Medical College, Kalaburagi, Gulbarga",M17GB2,2AH,M.D. Pathology,1,1
+Karnataka,"Mahadevappa Rampure Medical College, Kalaburagi, Gulbarga",M17GC1,3AG,M.D. Dermatology,1,1
+Karnataka,"Mahadevappa Rampure Medical College, Kalaburagi, Gulbarga",M17GC3,2BH,M.D. Paediatrics,1,1
+Karnataka,"Mahadevappa Rampure Medical College, Kalaburagi, Gulbarga",M17GC3,S2G,M.D. Paediatrics,1,1
+Karnataka,"Mahadevappa Rampure Medical College, Kalaburagi, Gulbarga",M17GC4,2AG,M.D. General Medicine,1,1
+Karnataka,"Mahadevappa Rampure Medical College, Kalaburagi, Gulbarga",M17GC4,GMH,M.D. General Medicine,2,2
+Karnataka,"Mahadevappa Rampure Medical College, Kalaburagi, Gulbarga",M17GC4,S3H,M.D. General Medicine,1,1
+Karnataka,"Mahadevappa Rampure Medical College, Kalaburagi, Gulbarga",M17GC5,GMH,M.D. Radio Diagnosis,1,1
+Karnataka,"Mahadevappa Rampure Medical College, Kalaburagi, Gulbarga",M17GC5,S1H,M.D. Radio Diagnosis,1,1
+Karnataka,"Mahadevappa Rampure Medical College, Kalaburagi, Gulbarga",M17GC6,3BH,M.D. Psychiatry,1,1
+Karnataka,"Mahadevappa Rampure Medical College, Kalaburagi, Gulbarga",M17GD1,2AG,M.S. Opthalamology,1,1
+Karnataka,"Mahadevappa Rampure Medical College, Kalaburagi, Gulbarga",M17GD1,GM,M.S. Opthalamology,1,1
+Karnataka,"Mahadevappa Rampure Medical College, Kalaburagi, Gulbarga",M17GD1,GMH,M.S. Opthalamology,1,1
+Karnataka,"Mahadevappa Rampure Medical College, Kalaburagi, Gulbarga",M17GD1,S3H,M.S. Opthalamology,1,1
+Karnataka,"Mahadevappa Rampure Medical College, Kalaburagi, Gulbarga",M17GD2,S1H,M.S. ENT,1,1
+Karnataka,"Mahadevappa Rampure Medical College, Kalaburagi, Gulbarga",M17GD3,3AH,M.S. Orthopedics,1,1
+Karnataka,"Mahadevappa Rampure Medical College, Kalaburagi, Gulbarga",M17GD4,2BH,M.D. Anaesthesia,1,1
+Karnataka,"Mahadevappa Rampure Medical College, Kalaburagi, Gulbarga",M17GD4,GM,M.D. Anaesthesia,1,1
+Karnataka,"Mahadevappa Rampure Medical College, Kalaburagi, Gulbarga",M17GD4,GMH,M.D. Anaesthesia,1,1
+Karnataka,"Mahadevappa Rampure Medical College, Kalaburagi, Gulbarga",M17GD6,GMH,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Mahadevappa Rampure Medical College, Kalaburagi, Gulbarga",M17GD6,S3H,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Mahadevappa Rampure Medical College, Kalaburagi, Gulbarga",M17PB1,GMPH,M.D. Pharmacology,1,1
+Karnataka,"Mahadevappa Rampure Medical College, Kalaburagi, Gulbarga",M17PB2,GMP,M.D. Pathology,1,1
+Karnataka,"Mahadevappa Rampure Medical College, Kalaburagi, Gulbarga",M17PB2,GMPH,M.D. Pathology,2,2
+Karnataka,"Mahadevappa Rampure Medical College, Kalaburagi, Gulbarga",M17PB3,GMPH,M.D. Microbiology,1,1
+Karnataka,"Mahadevappa Rampure Medical College, Kalaburagi, Gulbarga",M17PC1,GMPH,M.D. Dermatology,1,1
+Karnataka,"Mahadevappa Rampure Medical College, Kalaburagi, Gulbarga",M17PC3,GMPH,M.D. Paediatrics,4,4
+Karnataka,"Mahadevappa Rampure Medical College, Kalaburagi, Gulbarga",M17PC4,GMPH,M.D. General Medicine,3,3
+Karnataka,"Mahadevappa Rampure Medical College, Kalaburagi, Gulbarga",M17PC4,OPN,M.D. General Medicine,1,1
+Karnataka,"Mahadevappa Rampure Medical College, Kalaburagi, Gulbarga",M17PC5,GMP,M.D. Radio Diagnosis,1,1
+Karnataka,"Mahadevappa Rampure Medical College, Kalaburagi, Gulbarga",M17PC5,GMPH,M.D. Radio Diagnosis,4,4
+Karnataka,"Mahadevappa Rampure Medical College, Kalaburagi, Gulbarga",M17PC6,OPN,M.D. Psychiatry,1,1
+Karnataka,"Mahadevappa Rampure Medical College, Kalaburagi, Gulbarga",M17PD1,GMPH,M.S. Opthalamology,5,5
+Karnataka,"Mahadevappa Rampure Medical College, Kalaburagi, Gulbarga",M17PD2,GMPH,M.S. ENT,2,2
+Karnataka,"Mahadevappa Rampure Medical College, Kalaburagi, Gulbarga",M17PD3,GMPH,M.S. Orthopedics,4,4
+Karnataka,"Mahadevappa Rampure Medical College, Kalaburagi, Gulbarga",M17PD3,OPN,M.S. Orthopedics,1,1
+Karnataka,"Mahadevappa Rampure Medical College, Kalaburagi, Gulbarga",M17PD4,GMP,M.D. Anaesthesia,2,2
+Karnataka,"Mahadevappa Rampure Medical College, Kalaburagi, Gulbarga",M17PD4,GMPH,M.D. Anaesthesia,4,4
+Karnataka,"Mahadevappa Rampure Medical College, Kalaburagi, Gulbarga",M17PD4,OPN,M.D. Anaesthesia,1,1
+Karnataka,"Mahadevappa Rampure Medical College, Kalaburagi, Gulbarga",M17PD5,GMPH,M.S. General Surgery,2,2
+Karnataka,"Mahadevappa Rampure Medical College, Kalaburagi, Gulbarga",M17PD6,GMP,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Mahadevappa Rampure Medical College, Kalaburagi, Gulbarga",M17PD6,GMPH,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Mahadevappa Rampure Medical College, Kalaburagi, Gulbarga",M17PD6,OPN,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Mahadevappa Rampure Medical College, Kalaburagi, Gulbarga",M17QB2,MNG,M.D. Pathology,1,1
+Karnataka,"Mahadevappa Rampure Medical College, Kalaburagi, Gulbarga",M17QD5,MNG,M.S. General Surgery,1,1
+Karnataka,"Mahadevappa Rampure Medical College, Kalaburagi, Gulbarga",M17QD6,MNG,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Adichunchanagiri Institute of Medical Sciences, Bellur",M18GB2,GM,M.D. Pathology,1,1
+Karnataka,"Adichunchanagiri Institute of Medical Sciences, Bellur",M18GC1,2BG,M.D. Dermatology,1,1
+Karnataka,"Adichunchanagiri Institute of Medical Sciences, Bellur",M18GC3,PGM,M.D. Paediatrics,1,1
+Karnataka,"Adichunchanagiri Institute of Medical Sciences, Bellur",M18GC4,3BG,M.D. General Medicine,1,1
+Karnataka,"Adichunchanagiri Institute of Medical Sciences, Bellur",M18GC5,GM,M.D. Radio Diagnosis,1,1
+Karnataka,"Adichunchanagiri Institute of Medical Sciences, Bellur",M18GC6,GM,M.D. Psychiatry,1,1
+Karnataka,"Adichunchanagiri Institute of Medical Sciences, Bellur",M18GD1,S2G,M.S. Opthalamology,1,1
+Karnataka,"Adichunchanagiri Institute of Medical Sciences, Bellur",M18GD2,2AG,M.S. ENT,1,1
+Karnataka,"Adichunchanagiri Institute of Medical Sciences, Bellur",M18GD2,GM,M.S. ENT,1,1
+Karnataka,"Adichunchanagiri Institute of Medical Sciences, Bellur",M18GD3,2AG,M.S. Orthopedics,1,1
+Karnataka,"Adichunchanagiri Institute of Medical Sciences, Bellur",M18GD3,GM,M.S. Orthopedics,2,2
+Karnataka,"Adichunchanagiri Institute of Medical Sciences, Bellur",M18GD3,S3G,M.S. Orthopedics,1,1
+Karnataka,"Adichunchanagiri Institute of Medical Sciences, Bellur",M18GD4,GM,M.D. Anaesthesia,1,1
+Karnataka,"Adichunchanagiri Institute of Medical Sciences, Bellur",M18GD4,S2G,M.D. Anaesthesia,1,1
+Karnataka,"Adichunchanagiri Institute of Medical Sciences, Bellur",M18GD5,GM,M.S. General Surgery,2,2
+Karnataka,"Adichunchanagiri Institute of Medical Sciences, Bellur",M18GD5,GMH,M.S. General Surgery,1,1
+Karnataka,"Adichunchanagiri Institute of Medical Sciences, Bellur",M18GD6,GM,M.S. Obstetrics and Gynecology,2,2
+Karnataka,"Adichunchanagiri Institute of Medical Sciences, Bellur",M18GD6,S3G,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Adichunchanagiri Institute of Medical Sciences, Bellur",M18PB2,OPN,M.D. Pathology,2,2
+Karnataka,"Adichunchanagiri Institute of Medical Sciences, Bellur",M18PB3,OPN,M.D. Microbiology,1,1
+Karnataka,"Adichunchanagiri Institute of Medical Sciences, Bellur",M18PC1,OPN,M.D. Dermatology,1,1
+Karnataka,"Adichunchanagiri Institute of Medical Sciences, Bellur",M18PC3,OPN,M.D. Paediatrics,1,1
+Karnataka,"Adichunchanagiri Institute of Medical Sciences, Bellur",M18PC4,OPN,M.D. General Medicine,1,1
+Karnataka,"Adichunchanagiri Institute of Medical Sciences, Bellur",M18PC5,GMP,M.D. Radio Diagnosis,1,1
+Karnataka,"Adichunchanagiri Institute of Medical Sciences, Bellur",M18PC5,OPN,M.D. Radio Diagnosis,1,1
+Karnataka,"Adichunchanagiri Institute of Medical Sciences, Bellur",M18PC7,GMP,M.D. Respiratory Medicine,1,1
+Karnataka,"Adichunchanagiri Institute of Medical Sciences, Bellur",M18PD2,OPN,M.S. ENT,1,1
+Karnataka,"Adichunchanagiri Institute of Medical Sciences, Bellur",M18PD3,GMP,M.S. Orthopedics,1,1
+Karnataka,"Adichunchanagiri Institute of Medical Sciences, Bellur",M18PD3,OPN,M.S. Orthopedics,1,1
+Karnataka,"Adichunchanagiri Institute of Medical Sciences, Bellur",M18PD4,GMP,M.D. Anaesthesia,2,2
+Karnataka,"Adichunchanagiri Institute of Medical Sciences, Bellur",M18PD5,GMP,M.S. General Surgery,2,2
+Karnataka,"Adichunchanagiri Institute of Medical Sciences, Bellur",M18PD5,OPN,M.S. General Surgery,1,1
+Karnataka,"Adichunchanagiri Institute of Medical Sciences, Bellur",M18PD6,GMP,M.S. Obstetrics and Gynecology,2,2
+Karnataka,"Adichunchanagiri Institute of Medical Sciences, Bellur",M18PD6,OPN,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Adichunchanagiri Institute of Medical Sciences, Bellur",M18QD5,MNG,M.S. General Surgery,1,1
+Karnataka,"K V G Medical College, Sullia",M19GC3,3BG,M.D. Paediatrics,1,1
+Karnataka,"K V G Medical College, Sullia",M19GC3,GM,M.D. Paediatrics,1,1
+Karnataka,"K V G Medical College, Sullia",M19GC4,1G,M.D. General Medicine,1,1
+Karnataka,"K V G Medical College, Sullia",M19GC4,GM,M.D. General Medicine,1,1
+Karnataka,"K V G Medical College, Sullia",M19GC5,2AG,M.D. Radio Diagnosis,1,1
+Karnataka,"K V G Medical College, Sullia",M19GC9,2BH,M.D Emergency Medicine,1,1
+Karnataka,"K V G Medical College, Sullia",M19GD5,3AG,M.S. General Surgery,1,1
+Karnataka,"K V G Medical College, Sullia",M19GD6,S2G,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"K V G Medical College, Sullia",M19PB4,OPN,M.D. Community Medicine,1,1
+Karnataka,"K V G Medical College, Sullia",M19PC1,GMP,M.D. Dermatology,1,1
+Karnataka,"K V G Medical College, Sullia",M19PC5,GMP,M.D. Radio Diagnosis,1,1
+Karnataka,"K V G Medical College, Sullia",M19PC5,OPN,M.D. Radio Diagnosis,1,1
+Karnataka,"K V G Medical College, Sullia",M19PC7,OPN,M.D. Respiratory Medicine,1,1
+Karnataka,"K V G Medical College, Sullia",M19PD1,OPN,M.S. Opthalamology,1,1
+Karnataka,"K V G Medical College, Sullia",M19PD3,GMPH,M.S. Orthopedics,1,1
+Karnataka,"K V G Medical College, Sullia",M19PD5,GMP,M.S. General Surgery,1,1
+Karnataka,"K V G Medical College, Sullia",M19PD5,GMPH,M.S. General Surgery,1,1
+Karnataka,"K V G Medical College, Sullia",M19PD6,GMP,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"K V G Medical College, Sullia",M19QD6,MNG,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Dr BR Ambedkar Medical College, Bangalore",M20GB3,GM,M.D. Microbiology,1,1
+Karnataka,"Dr BR Ambedkar Medical College, Bangalore",M20GC1,2AG,M.D. Dermatology,1,1
+Karnataka,"Dr BR Ambedkar Medical College, Bangalore",M20GC1,GM,M.D. Dermatology,1,1
+Karnataka,"Dr BR Ambedkar Medical College, Bangalore",M20GC3,2BG,M.D. Paediatrics,1,1
+Karnataka,"Dr BR Ambedkar Medical College, Bangalore",M20GC4,GM,M.D. General Medicine,1,1
+Karnataka,"Dr BR Ambedkar Medical College, Bangalore",M20GC4,S2G,M.D. General Medicine,1,1
+Karnataka,"Dr BR Ambedkar Medical College, Bangalore",M20GC7,GM,M.D. Respiratory Medicine,1,1
+Karnataka,"Dr BR Ambedkar Medical College, Bangalore",M20GD3,S1G,M.S. Orthopedics,1,1
+Karnataka,"Dr BR Ambedkar Medical College, Bangalore",M20GD4,2AG,M.D. Anaesthesia,1,1
+Karnataka,"Dr BR Ambedkar Medical College, Bangalore",M20GD6,GM,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Dr BR Ambedkar Medical College, Bangalore",M20PC1,GMP,M.D. Dermatology,1,1
+Karnataka,"Dr BR Ambedkar Medical College, Bangalore",M20PC4,GMP,M.D. General Medicine,2,2
+Karnataka,"Dr BR Ambedkar Medical College, Bangalore",M20PC4,GMPH,M.D. General Medicine,1,1
+Karnataka,"Dr BR Ambedkar Medical College, Bangalore",M20PC5,GMP,M.D. Radio Diagnosis,1,1
+Karnataka,"Dr BR Ambedkar Medical College, Bangalore",M20PD3,GMP,M.S. Orthopedics,1,1
+Karnataka,"Dr BR Ambedkar Medical College, Bangalore",M20PD4,GMP,M.D. Anaesthesia,1,1
+Karnataka,"Dr BR Ambedkar Medical College, Bangalore",M20PD5,GMP,M.S. General Surgery,1,1
+Karnataka,"Dr BR Ambedkar Medical College, Bangalore",M20PD5,OPN,M.S. General Surgery,1,1
+Karnataka,"Dr BR Ambedkar Medical College, Bangalore",M20QB2,MNG,M.D. Pathology,1,1
+Karnataka,"S S Institute of Medical Sciences& Research Centre, Davangere",M21GC1,GMH,M.D. Dermatology,1,1
+Karnataka,"S S Institute of Medical Sciences& Research Centre, Davangere",M21GC3,GM,M.D. Paediatrics,1,1
+Karnataka,"S S Institute of Medical Sciences& Research Centre, Davangere",M21GC4,2AG,M.D. General Medicine,1,1
+Karnataka,"S S Institute of Medical Sciences& Research Centre, Davangere",M21GC4,GM,M.D. General Medicine,1,1
+Karnataka,"S S Institute of Medical Sciences& Research Centre, Davangere",M21GC5,GM,M.D. Radio Diagnosis,1,1
+Karnataka,"S S Institute of Medical Sciences& Research Centre, Davangere",M21GC6,GM,M.D. Psychiatry,1,1
+Karnataka,"S S Institute of Medical Sciences& Research Centre, Davangere",M21GC7,S2H,M.D. Respiratory Medicine,1,1
+Karnataka,"S S Institute of Medical Sciences& Research Centre, Davangere",M21GC9,2BG,M.D Emergency Medicine,1,1
+Karnataka,"S S Institute of Medical Sciences& Research Centre, Davangere",M21GD1,2AG,M.S. Opthalamology,1,1
+Karnataka,"S S Institute of Medical Sciences& Research Centre, Davangere",M21GD3,GMH,M.S. Orthopedics,1,1
+Karnataka,"S S Institute of Medical Sciences& Research Centre, Davangere",M21NC4,NRI,M.D. General Medicine,1,1
+Karnataka,"S S Institute of Medical Sciences& Research Centre, Davangere",M21PB2,OPN,M.D. Pathology,1,1
+Karnataka,"S S Institute of Medical Sciences& Research Centre, Davangere",M21PC3,GMP,M.D. Paediatrics,1,1
+Karnataka,"S S Institute of Medical Sciences& Research Centre, Davangere",M21PC3,OPN,M.D. Paediatrics,1,1
+Karnataka,"S S Institute of Medical Sciences& Research Centre, Davangere",M21PC5,GMP,M.D. Radio Diagnosis,1,1
+Karnataka,"S S Institute of Medical Sciences& Research Centre, Davangere",M21PC5,GMPH,M.D. Radio Diagnosis,1,1
+Karnataka,"S S Institute of Medical Sciences& Research Centre, Davangere",M21PC7,GMP,M.D. Respiratory Medicine,1,1
+Karnataka,"S S Institute of Medical Sciences& Research Centre, Davangere",M21PC9,OPN,M.D Emergency Medicine,1,1
+Karnataka,"S S Institute of Medical Sciences& Research Centre, Davangere",M21PD1,GMP,M.S. Opthalamology,1,1
+Karnataka,"S S Institute of Medical Sciences& Research Centre, Davangere",M21PD2,GMPH,M.S. ENT,1,1
+Karnataka,"S S Institute of Medical Sciences& Research Centre, Davangere",M21PD2,OPN,M.S. ENT,1,1
+Karnataka,"S S Institute of Medical Sciences& Research Centre, Davangere",M21PD3,GMP,M.S. Orthopedics,1,1
+Karnataka,"S S Institute of Medical Sciences& Research Centre, Davangere",M21PD4,GMP,M.D. Anaesthesia,1,1
+Karnataka,"S S Institute of Medical Sciences& Research Centre, Davangere",M21PD4,OPN,M.D. Anaesthesia,1,1
+Karnataka,"S S Institute of Medical Sciences& Research Centre, Davangere",M21PD5,GMP,M.S. General Surgery,1,1
+Karnataka,"S S Institute of Medical Sciences& Research Centre, Davangere",M21QC3,MNG,M.D. Paediatrics,1,1
+Karnataka,"S S Institute of Medical Sciences& Research Centre, Davangere",M21QC5,MNG,M.D. Radio Diagnosis,1,1
+Karnataka,"S. Nijalingappa Medical College & HSK Hospital & Research Centre, Bagalkot",M22GB2,S1G,M.D. Pathology,1,1
+Karnataka,"S. Nijalingappa Medical College & HSK Hospital & Research Centre, Bagalkot",M22GB4,GM,M.D. Community Medicine,1,1
+Karnataka,"S. Nijalingappa Medical College & HSK Hospital & Research Centre, Bagalkot",M22GC3,GM,M.D. Paediatrics,1,1
+Karnataka,"S. Nijalingappa Medical College & HSK Hospital & Research Centre, Bagalkot",M22GC3,S4G,M.D. Paediatrics,1,1
+Karnataka,"S. Nijalingappa Medical College & HSK Hospital & Research Centre, Bagalkot",M22GC4,GM,M.D. General Medicine,1,1
+Karnataka,"S. Nijalingappa Medical College & HSK Hospital & Research Centre, Bagalkot",M22GD1,GM,M.S. Opthalamology,1,1
+Karnataka,"S. Nijalingappa Medical College & HSK Hospital & Research Centre, Bagalkot",M22GD2,GM,M.S. ENT,1,1
+Karnataka,"S. Nijalingappa Medical College & HSK Hospital & Research Centre, Bagalkot",M22GD4,2AG,M.D. Anaesthesia,1,1
+Karnataka,"S. Nijalingappa Medical College & HSK Hospital & Research Centre, Bagalkot",M22GD4,GM,M.D. Anaesthesia,2,2
+Karnataka,"S. Nijalingappa Medical College & HSK Hospital & Research Centre, Bagalkot",M22GD4,S1G,M.D. Anaesthesia,1,1
+Karnataka,"S. Nijalingappa Medical College & HSK Hospital & Research Centre, Bagalkot",M22GD5,2AG,M.S. General Surgery,1,1
+Karnataka,"S. Nijalingappa Medical College & HSK Hospital & Research Centre, Bagalkot",M22GD5,GM,M.S. General Surgery,1,1
+Karnataka,"S. Nijalingappa Medical College & HSK Hospital & Research Centre, Bagalkot",M22GD6,3BH,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"S. Nijalingappa Medical College & HSK Hospital & Research Centre, Bagalkot",M22PB2,OPN,M.D. Pathology,1,1
+Karnataka,"S. Nijalingappa Medical College & HSK Hospital & Research Centre, Bagalkot",M22PB4,OPN,M.D. Community Medicine,1,1
+Karnataka,"S. Nijalingappa Medical College & HSK Hospital & Research Centre, Bagalkot",M22PC1,GMP,M.D. Dermatology,1,1
+Karnataka,"S. Nijalingappa Medical College & HSK Hospital & Research Centre, Bagalkot",M22PC3,GMP,M.D. Paediatrics,1,1
+Karnataka,"S. Nijalingappa Medical College & HSK Hospital & Research Centre, Bagalkot",M22PC4,GMP,M.D. General Medicine,2,2
+Karnataka,"S. Nijalingappa Medical College & HSK Hospital & Research Centre, Bagalkot",M22PC4,OPN,M.D. General Medicine,1,1
+Karnataka,"S. Nijalingappa Medical College & HSK Hospital & Research Centre, Bagalkot",M22PC6,OPN,M.D. Psychiatry,1,1
+Karnataka,"S. Nijalingappa Medical College & HSK Hospital & Research Centre, Bagalkot",M22PD1,GMP,M.S. Opthalamology,1,1
+Karnataka,"S. Nijalingappa Medical College & HSK Hospital & Research Centre, Bagalkot",M22PD1,OPN,M.S. Opthalamology,1,1
+Karnataka,"S. Nijalingappa Medical College & HSK Hospital & Research Centre, Bagalkot",M22PD2,GMP,M.S. ENT,1,1
+Karnataka,"S. Nijalingappa Medical College & HSK Hospital & Research Centre, Bagalkot",M22PD3,GMP,M.S. Orthopedics,1,1
+Karnataka,"S. Nijalingappa Medical College & HSK Hospital & Research Centre, Bagalkot",M22PD3,GMPH,M.S. Orthopedics,1,1
+Karnataka,"S. Nijalingappa Medical College & HSK Hospital & Research Centre, Bagalkot",M22PD3,OPN,M.S. Orthopedics,1,1
+Karnataka,"S. Nijalingappa Medical College & HSK Hospital & Research Centre, Bagalkot",M22PD4,GMP,M.D. Anaesthesia,2,2
+Karnataka,"S. Nijalingappa Medical College & HSK Hospital & Research Centre, Bagalkot",M22PD4,OPN,M.D. Anaesthesia,2,2
+Karnataka,"S. Nijalingappa Medical College & HSK Hospital & Research Centre, Bagalkot",M22PD5,GMP,M.S. General Surgery,1,1
+Karnataka,"S. Nijalingappa Medical College & HSK Hospital & Research Centre, Bagalkot",M22PD6,GMPH,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"S. Nijalingappa Medical College & HSK Hospital & Research Centre, Bagalkot",M22PD6,OPN,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"S. Nijalingappa Medical College & HSK Hospital & Research Centre, Bagalkot",M22PE1,GMP,Diploma in Clinical Pathology,1,1
+Karnataka,"S. Nijalingappa Medical College & HSK Hospital & Research Centre, Bagalkot",M22QC1,MNG,M.D. Dermatology,1,1
+Karnataka,"Basaveswara Medical College and Hospital, Chitradurga",M23GB2,GM,M.D. Pathology,1,1
+Karnataka,"Basaveswara Medical College and Hospital, Chitradurga",M23GC3,GM,M.D. Paediatrics,1,1
+Karnataka,"Basaveswara Medical College and Hospital, Chitradurga",M23GC3,S1G,M.D. Paediatrics,1,1
+Karnataka,"Basaveswara Medical College and Hospital, Chitradurga",M23GC4,2AG,M.D. General Medicine,1,1
+Karnataka,"Basaveswara Medical College and Hospital, Chitradurga",M23GC4,3AG,M.D. General Medicine,1,1
+Karnataka,"Basaveswara Medical College and Hospital, Chitradurga",M23GC4,GM,M.D. General Medicine,1,1
+Karnataka,"Basaveswara Medical College and Hospital, Chitradurga",M23GC5,GM,M.D. Radio Diagnosis,1,1
+Karnataka,"Basaveswara Medical College and Hospital, Chitradurga",M23GC5,S1H,M.D. Radio Diagnosis,1,1
+Karnataka,"Basaveswara Medical College and Hospital, Chitradurga",M23GC9,GM,M.D Emergency Medicine,1,1
+Karnataka,"Basaveswara Medical College and Hospital, Chitradurga",M23GD3,2BG,M.S. Orthopedics,1,1
+Karnataka,"Basaveswara Medical College and Hospital, Chitradurga",M23GD6,GM,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Basaveswara Medical College and Hospital, Chitradurga",M23QB2,MNG,M.D. Pathology,1,1
+Karnataka,"Basaveswara Medical College and Hospital, Chitradurga",M23QD4,MNG,M.D. Anaesthesia,1,1
+Karnataka,"Al-Ameen Medical College, Bijapur",M24GC3,GM,M.D. Paediatrics,1,1
+Karnataka,"Al-Ameen Medical College, Bijapur",M24GC4,2AG,M.D. General Medicine,1,1
+Karnataka,"Al-Ameen Medical College, Bijapur",M24GD4,S2G,M.D. Anaesthesia,1,1
+Karnataka,"Al-Ameen Medical College, Bijapur",M24GD6,GM,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Al-Ameen Medical College, Bijapur",M24PC3,GMP,M.D. Paediatrics,1,1
+Karnataka,"Al-Ameen Medical College, Bijapur",M24PC3,MM,M.D. Paediatrics,2,2
+Karnataka,"Al-Ameen Medical College, Bijapur",M24PC4,GMP,M.D. General Medicine,1,1
+Karnataka,"Al-Ameen Medical College, Bijapur",M24PC4,MM,M.D. General Medicine,4,4
+Karnataka,"Al-Ameen Medical College, Bijapur",M24PC5,MM,M.D. Radio Diagnosis,1,1
+Karnataka,"Al-Ameen Medical College, Bijapur",M24PD2,GMP,M.S. ENT,1,1
+Karnataka,"Al-Ameen Medical College, Bijapur",M24PD2,MM,M.S. ENT,1,1
+Karnataka,"Al-Ameen Medical College, Bijapur",M24PD3,MM,M.S. Orthopedics,3,3
+Karnataka,"Al-Ameen Medical College, Bijapur",M24PD4,MM,M.D. Anaesthesia,2,2
+Karnataka,"Al-Ameen Medical College, Bijapur",M24PD5,MM,M.S. General Surgery,1,1
+Karnataka,"Al-Ameen Medical College, Bijapur",M24PD5,OPN,M.S. General Surgery,1,1
+Karnataka,"Al-Ameen Medical College, Bijapur",M24PD6,MM,M.S. Obstetrics and Gynecology,2,2
+Karnataka,"Al-Ameen Medical College, Bijapur",M24QC4,MNG,M.D. General Medicine,2,2
+Karnataka,"Father Mullers Medical College, Mangalore",M25GC1,3BG,M.D. Dermatology,1,1
+Karnataka,"Father Mullers Medical College, Mangalore",M25GC3,S1G,M.D. Paediatrics,1,1
+Karnataka,"Father Mullers Medical College, Mangalore",M25GC4,GM,M.D. General Medicine,1,1
+Karnataka,"Father Mullers Medical College, Mangalore",M25GC5,3AG,M.D. Radio Diagnosis,1,1
+Karnataka,"Father Mullers Medical College, Mangalore",M25GC5,GM,M.D. Radio Diagnosis,1,1
+Karnataka,"Father Mullers Medical College, Mangalore",M25GD1,GM,M.S. Opthalamology,1,1
+Karnataka,"Father Mullers Medical College, Mangalore",M25GD2,2AG,M.S. ENT,1,1
+Karnataka,"Father Mullers Medical College, Mangalore",M25GD3,GM,M.S. Orthopedics,1,1
+Karnataka,"Father Mullers Medical College, Mangalore",M25GD3,GMH,M.S. Orthopedics,1,1
+Karnataka,"Father Mullers Medical College, Mangalore",M25GD4,GMH,M.D. Anaesthesia,1,1
+Karnataka,"Father Mullers Medical College, Mangalore",M25GD5,S2G,M.S. General Surgery,1,1
+Karnataka,"Father Mullers Medical College, Mangalore",M25GD6,GM,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Father Mullers Medical College, Mangalore",M25NC1,NRI,M.D. Dermatology,1,1
+Karnataka,"Father Mullers Medical College, Mangalore",M25ND6,NRI,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Father Mullers Medical College, Mangalore",M25PB2,GMP,M.D. Pathology,1,1
+Karnataka,"Father Mullers Medical College, Mangalore",M25PB2,GMPH,M.D. Pathology,1,1
+Karnataka,"Father Mullers Medical College, Mangalore",M25PB2,MC,M.D. Pathology,1,1
+Karnataka,"Father Mullers Medical College, Mangalore",M25PB3,OPN,M.D. Microbiology,1,1
+Karnataka,"Father Mullers Medical College, Mangalore",M25PB4,MC,M.D. Community Medicine,2,2
+Karnataka,"Father Mullers Medical College, Mangalore",M25PC1,GMP,M.D. Dermatology,1,1
+Karnataka,"Father Mullers Medical College, Mangalore",M25PC1,MC,M.D. Dermatology,2,2
+Karnataka,"Father Mullers Medical College, Mangalore",M25PC2,MC,M.D. Radio Therapy,1,1
+Karnataka,"Father Mullers Medical College, Mangalore",M25PC3,GMP,M.D. Paediatrics,1,1
+Karnataka,"Father Mullers Medical College, Mangalore",M25PC3,MC,M.D. Paediatrics,2,2
+Karnataka,"Father Mullers Medical College, Mangalore",M25PC4,MC,M.D. General Medicine,4,4
+Karnataka,"Father Mullers Medical College, Mangalore",M25PC4,OPN,M.D. General Medicine,1,1
+Karnataka,"Father Mullers Medical College, Mangalore",M25PC5,GMPH,M.D. Radio Diagnosis,1,1
+Karnataka,"Father Mullers Medical College, Mangalore",M25PC5,MC,M.D. Radio Diagnosis,2,2
+Karnataka,"Father Mullers Medical College, Mangalore",M25PC6,MC,M.D. Psychiatry,2,2
+Karnataka,"Father Mullers Medical College, Mangalore",M25PC9,MC,M.D Emergency Medicine,1,1
+Karnataka,"Father Mullers Medical College, Mangalore",M25PD1,MC,M.S. Opthalamology,2,2
+Karnataka,"Father Mullers Medical College, Mangalore",M25PD1,OPN,M.S. Opthalamology,1,1
+Karnataka,"Father Mullers Medical College, Mangalore",M25PD2,GMPH,M.S. ENT,1,1
+Karnataka,"Father Mullers Medical College, Mangalore",M25PD2,MC,M.S. ENT,2,2
+Karnataka,"Father Mullers Medical College, Mangalore",M25PD3,GMP,M.S. Orthopedics,1,1
+Karnataka,"Father Mullers Medical College, Mangalore",M25PD3,MC,M.S. Orthopedics,2,2
+Karnataka,"Father Mullers Medical College, Mangalore",M25PD4,GMPH,M.D. Anaesthesia,1,1
+Karnataka,"Father Mullers Medical College, Mangalore",M25PD4,MC,M.D. Anaesthesia,3,3
+Karnataka,"Father Mullers Medical College, Mangalore",M25PD4,OPN,M.D. Anaesthesia,1,1
+Karnataka,"Father Mullers Medical College, Mangalore",M25PD5,GMP,M.S. General Surgery,1,1
+Karnataka,"Father Mullers Medical College, Mangalore",M25PD5,MC,M.S. General Surgery,5,5
+Karnataka,"Father Mullers Medical College, Mangalore",M25PD6,MC,M.S. Obstetrics and Gynecology,2,2
+Karnataka,"Father Mullers Medical College, Mangalore",M25PD6,OPN,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Father Mullers Medical College, Mangalore",M25QB3,MNG,M.D. Microbiology,1,1
+Karnataka,"Father Mullers Medical College, Mangalore",M25QC4,MNG,M.D. General Medicine,2,2
+Karnataka,"Father Mullers Medical College, Mangalore",M25QC6,MNG,M.D. Psychiatry,1,1
+Karnataka,"Father Mullers Medical College, Mangalore",M25QD1,MNG,M.S. Opthalamology,1,1
+Karnataka,"Vydehi Institute Of Medical Sciences & Research Centre, Bangalore",M26GB2,GM,M.D. Pathology,1,1
+Karnataka,"Vydehi Institute Of Medical Sciences & Research Centre, Bangalore",M26GB3,2BG,M.D. Microbiology,1,1
+Karnataka,"Vydehi Institute Of Medical Sciences & Research Centre, Bangalore",M26GC2,3AG,M.D. Radio Therapy,1,1
+Karnataka,"Vydehi Institute Of Medical Sciences & Research Centre, Bangalore",M26GC3,GM,M.D. Paediatrics,1,1
+Karnataka,"Vydehi Institute Of Medical Sciences & Research Centre, Bangalore",M26GC3,S2G,M.D. Paediatrics,1,1
+Karnataka,"Vydehi Institute Of Medical Sciences & Research Centre, Bangalore",M26GC4,3AG,M.D. General Medicine,1,1
+Karnataka,"Vydehi Institute Of Medical Sciences & Research Centre, Bangalore",M26GC4,3BG,M.D. General Medicine,1,1
+Karnataka,"Vydehi Institute Of Medical Sciences & Research Centre, Bangalore",M26GC4,GM,M.D. General Medicine,1,1
+Karnataka,"Vydehi Institute Of Medical Sciences & Research Centre, Bangalore",M26GC5,2AH,M.D. Radio Diagnosis,1,1
+Karnataka,"Vydehi Institute Of Medical Sciences & Research Centre, Bangalore",M26GC5,3BG,M.D. Radio Diagnosis,1,1
+Karnataka,"Vydehi Institute Of Medical Sciences & Research Centre, Bangalore",M26GD1,GM,M.S. Opthalamology,1,1
+Karnataka,"Vydehi Institute Of Medical Sciences & Research Centre, Bangalore",M26GD2,2BG,M.S. ENT,1,1
+Karnataka,"Vydehi Institute Of Medical Sciences & Research Centre, Bangalore",M26GD3,2AG,M.S. Orthopedics,1,1
+Karnataka,"Vydehi Institute Of Medical Sciences & Research Centre, Bangalore",M26GD3,S3G,M.S. Orthopedics,1,1
+Karnataka,"Vydehi Institute Of Medical Sciences & Research Centre, Bangalore",M26GD4,STG,M.D. Anaesthesia,1,1
+Karnataka,"Vydehi Institute Of Medical Sciences & Research Centre, Bangalore",M26GD5,2BG,M.S. General Surgery,1,1
+Karnataka,"Vydehi Institute Of Medical Sciences & Research Centre, Bangalore",M26GD5,S3G,M.S. General Surgery,1,1
+Karnataka,"Vydehi Institute Of Medical Sciences & Research Centre, Bangalore",M26GD6,3AG,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Vydehi Institute Of Medical Sciences & Research Centre, Bangalore",M26PA2,OPN,M.D. Physiology,1,1
+Karnataka,"Vydehi Institute Of Medical Sciences & Research Centre, Bangalore",M26PB1,OPN,M.D. Pharmacology,1,1
+Karnataka,"Vydehi Institute Of Medical Sciences & Research Centre, Bangalore",M26PB2,GMPH,M.D. Pathology,1,1
+Karnataka,"Vydehi Institute Of Medical Sciences & Research Centre, Bangalore",M26PB2,ME,M.D. Pathology,3,3
+Karnataka,"Vydehi Institute Of Medical Sciences & Research Centre, Bangalore",M26PC2,GMPH,M.D. Radio Therapy,1,1
+Karnataka,"Vydehi Institute Of Medical Sciences & Research Centre, Bangalore",M26PC2,ME,M.D. Radio Therapy,2,2
+Karnataka,"Vydehi Institute Of Medical Sciences & Research Centre, Bangalore",M26PC3,GMP,M.D. Paediatrics,1,1
+Karnataka,"Vydehi Institute Of Medical Sciences & Research Centre, Bangalore",M26PC3,ME,M.D. Paediatrics,3,3
+Karnataka,"Vydehi Institute Of Medical Sciences & Research Centre, Bangalore",M26PC4,GMPH,M.D. General Medicine,2,2
+Karnataka,"Vydehi Institute Of Medical Sciences & Research Centre, Bangalore",M26PC4,ME,M.D. General Medicine,5,5
+Karnataka,"Vydehi Institute Of Medical Sciences & Research Centre, Bangalore",M26PC5,GMPH,M.D. Radio Diagnosis,1,1
+Karnataka,"Vydehi Institute Of Medical Sciences & Research Centre, Bangalore",M26PC5,ME,M.D. Radio Diagnosis,2,2
+Karnataka,"Vydehi Institute Of Medical Sciences & Research Centre, Bangalore",M26PC6,ME,M.D. Psychiatry,1,1
+Karnataka,"Vydehi Institute Of Medical Sciences & Research Centre, Bangalore",M26PC7,GMP,M.D. Respiratory Medicine,1,1
+Karnataka,"Vydehi Institute Of Medical Sciences & Research Centre, Bangalore",M26PC7,ME,M.D. Respiratory Medicine,2,2
+Karnataka,"Vydehi Institute Of Medical Sciences & Research Centre, Bangalore",M26PC8,ME,M.D Hospital Administration,1,1
+Karnataka,"Vydehi Institute Of Medical Sciences & Research Centre, Bangalore",M26PC9,ME,M.D Emergency Medicine,3,3
+Karnataka,"Vydehi Institute Of Medical Sciences & Research Centre, Bangalore",M26PD1,ME,M.S. Opthalamology,1,1
+Karnataka,"Vydehi Institute Of Medical Sciences & Research Centre, Bangalore",M26PD2,GMP,M.S. ENT,1,1
+Karnataka,"Vydehi Institute Of Medical Sciences & Research Centre, Bangalore",M26PD2,GMPH,M.S. ENT,1,1
+Karnataka,"Vydehi Institute Of Medical Sciences & Research Centre, Bangalore",M26PD2,ME,M.S. ENT,4,4
+Karnataka,"Vydehi Institute Of Medical Sciences & Research Centre, Bangalore",M26PD3,GMP,M.S. Orthopedics,2,2
+Karnataka,"Vydehi Institute Of Medical Sciences & Research Centre, Bangalore",M26PD3,ME,M.S. Orthopedics,5,5
+Karnataka,"Vydehi Institute Of Medical Sciences & Research Centre, Bangalore",M26PD3,OPN,M.S. Orthopedics,1,1
+Karnataka,"Vydehi Institute Of Medical Sciences & Research Centre, Bangalore",M26PD4,GMP,M.D. Anaesthesia,1,1
+Karnataka,"Vydehi Institute Of Medical Sciences & Research Centre, Bangalore",M26PD4,ME,M.D. Anaesthesia,7,7
+Karnataka,"Vydehi Institute Of Medical Sciences & Research Centre, Bangalore",M26PD4,OPN,M.D. Anaesthesia,2,2
+Karnataka,"Vydehi Institute Of Medical Sciences & Research Centre, Bangalore",M26PD5,GMP,M.S. General Surgery,2,2
+Karnataka,"Vydehi Institute Of Medical Sciences & Research Centre, Bangalore",M26PD5,ME,M.S. General Surgery,6,6
+Karnataka,"Vydehi Institute Of Medical Sciences & Research Centre, Bangalore",M26PD5,OPN,M.S. General Surgery,1,1
+Karnataka,"Vydehi Institute Of Medical Sciences & Research Centre, Bangalore",M26PD6,GMP,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Vydehi Institute Of Medical Sciences & Research Centre, Bangalore",M26PD6,ME,M.S. Obstetrics and Gynecology,2,2
+Karnataka,"Vydehi Institute Of Medical Sciences & Research Centre, Bangalore",M26PD6,OPN,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Vydehi Institute Of Medical Sciences & Research Centre, Bangalore",M26QC5,MNG,M.D. Radio Diagnosis,2,2
+Karnataka,"Vydehi Institute Of Medical Sciences & Research Centre, Bangalore",M26QD5,MNG,M.S. General Surgery,2,2
+Karnataka,"Vydehi Institute Of Medical Sciences & Research Centre, Bangalore",M26QD6,MNG,M.S. Obstetrics and Gynecology,2,2
+Karnataka,"SDM College of Medical Sciences & Hospital, Sattur, Dharwad",M27GA2,GMH,M.D. Physiology,1,1
+Karnataka,"SDM College of Medical Sciences & Hospital, Sattur, Dharwad",M27GA3,GM,M.D. Biochemistry,1,1
+Karnataka,"SDM College of Medical Sciences & Hospital, Sattur, Dharwad",M27GB2,1G,M.D. Pathology,1,1
+Karnataka,"SDM College of Medical Sciences & Hospital, Sattur, Dharwad",M27GC1,GM,M.D. Dermatology,1,1
+Karnataka,"SDM College of Medical Sciences & Hospital, Sattur, Dharwad",M27GC1,S1G,M.D. Dermatology,1,1
+Karnataka,"SDM College of Medical Sciences & Hospital, Sattur, Dharwad",M27GC3,3BG,M.D. Paediatrics,1,1
+Karnataka,"SDM College of Medical Sciences & Hospital, Sattur, Dharwad",M27GC3,GMH,M.D. Paediatrics,1,1
+Karnataka,"SDM College of Medical Sciences & Hospital, Sattur, Dharwad",M27GC3,S2G,M.D. Paediatrics,1,1
+Karnataka,"SDM College of Medical Sciences & Hospital, Sattur, Dharwad",M27GC4,2AG,M.D. General Medicine,1,1
+Karnataka,"SDM College of Medical Sciences & Hospital, Sattur, Dharwad",M27GC4,2BG,M.D. General Medicine,1,1
+Karnataka,"SDM College of Medical Sciences & Hospital, Sattur, Dharwad",M27GC4,GM,M.D. General Medicine,2,2
+Karnataka,"SDM College of Medical Sciences & Hospital, Sattur, Dharwad",M27GC4,GMH,M.D. General Medicine,1,1
+Karnataka,"SDM College of Medical Sciences & Hospital, Sattur, Dharwad",M27GC5,GM,M.D. Radio Diagnosis,1,1
+Karnataka,"SDM College of Medical Sciences & Hospital, Sattur, Dharwad",M27GC5,GMH,M.D. Radio Diagnosis,1,1
+Karnataka,"SDM College of Medical Sciences & Hospital, Sattur, Dharwad",M27GC6,3BG,M.D. Psychiatry,1,1
+Karnataka,"SDM College of Medical Sciences & Hospital, Sattur, Dharwad",M27GC6,GM,M.D. Psychiatry,1,1
+Karnataka,"SDM College of Medical Sciences & Hospital, Sattur, Dharwad",M27GC9,GM,M.D Emergency Medicine,1,1
+Karnataka,"SDM College of Medical Sciences & Hospital, Sattur, Dharwad",M27GD2,2BG,M.S. ENT,1,1
+Karnataka,"SDM College of Medical Sciences & Hospital, Sattur, Dharwad",M27GD2,GM,M.S. ENT,1,1
+Karnataka,"SDM College of Medical Sciences & Hospital, Sattur, Dharwad",M27GD3,2AG,M.S. Orthopedics,1,1
+Karnataka,"SDM College of Medical Sciences & Hospital, Sattur, Dharwad",M27GD3,GM,M.S. Orthopedics,1,1
+Karnataka,"SDM College of Medical Sciences & Hospital, Sattur, Dharwad",M27GD4,GM,M.D. Anaesthesia,2,2
+Karnataka,"SDM College of Medical Sciences & Hospital, Sattur, Dharwad",M27GD5,1G,M.S. General Surgery,1,1
+Karnataka,"SDM College of Medical Sciences & Hospital, Sattur, Dharwad",M27GD5,2AG,M.S. General Surgery,1,1
+Karnataka,"SDM College of Medical Sciences & Hospital, Sattur, Dharwad",M27GD6,3BG,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"SDM College of Medical Sciences & Hospital, Sattur, Dharwad",M27PA3,GMP,M.D. Biochemistry,1,1
+Karnataka,"SDM College of Medical Sciences & Hospital, Sattur, Dharwad",M27PB2,GMP,M.D. Pathology,1,1
+Karnataka,"SDM College of Medical Sciences & Hospital, Sattur, Dharwad",M27PB2,OPN,M.D. Pathology,1,1
+Karnataka,"SDM College of Medical Sciences & Hospital, Sattur, Dharwad",M27PB4,GMP,M.D. Community Medicine,1,1
+Karnataka,"SDM College of Medical Sciences & Hospital, Sattur, Dharwad",M27PB4,OPN,M.D. Community Medicine,1,1
+Karnataka,"SDM College of Medical Sciences & Hospital, Sattur, Dharwad",M27PC1,GMP,M.D. Dermatology,1,1
+Karnataka,"SDM College of Medical Sciences & Hospital, Sattur, Dharwad",M27PC1,OPN,M.D. Dermatology,1,1
+Karnataka,"SDM College of Medical Sciences & Hospital, Sattur, Dharwad",M27PC3,OPN,M.D. Paediatrics,1,1
+Karnataka,"SDM College of Medical Sciences & Hospital, Sattur, Dharwad",M27PC4,GMP,M.D. General Medicine,1,1
+Karnataka,"SDM College of Medical Sciences & Hospital, Sattur, Dharwad",M27PC4,OPN,M.D. General Medicine,1,1
+Karnataka,"SDM College of Medical Sciences & Hospital, Sattur, Dharwad",M27PC5,GMP,M.D. Radio Diagnosis,1,1
+Karnataka,"SDM College of Medical Sciences & Hospital, Sattur, Dharwad",M27PC5,OPN,M.D. Radio Diagnosis,1,1
+Karnataka,"SDM College of Medical Sciences & Hospital, Sattur, Dharwad",M27PC6,GMP,M.D. Psychiatry,1,1
+Karnataka,"SDM College of Medical Sciences & Hospital, Sattur, Dharwad",M27PC6,OPN,M.D. Psychiatry,1,1
+Karnataka,"SDM College of Medical Sciences & Hospital, Sattur, Dharwad",M27PD1,GMPH,M.S. Opthalamology,1,1
+Karnataka,"SDM College of Medical Sciences & Hospital, Sattur, Dharwad",M27PD3,OPN,M.S. Orthopedics,1,1
+Karnataka,"SDM College of Medical Sciences & Hospital, Sattur, Dharwad",M27PD4,OPN,M.D. Anaesthesia,2,2
+Karnataka,"SDM College of Medical Sciences & Hospital, Sattur, Dharwad",M27PD5,GMP,M.S. General Surgery,2,2
+Karnataka,"SDM College of Medical Sciences & Hospital, Sattur, Dharwad",M27PD5,GMPH,M.S. General Surgery,1,1
+Karnataka,"SDM College of Medical Sciences & Hospital, Sattur, Dharwad",M27PD5,OPN,M.S. General Surgery,1,1
+Karnataka,"SDM College of Medical Sciences & Hospital, Sattur, Dharwad",M27PD6,GMP,M.S. Obstetrics and Gynecology,3,3
+Karnataka,"SDM College of Medical Sciences & Hospital, Sattur, Dharwad",M27PD6,OPN,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"SDM College of Medical Sciences & Hospital, Sattur, Dharwad",M27QB2,MNG,M.D. Pathology,1,1
+Karnataka,"SDM College of Medical Sciences & Hospital, Sattur, Dharwad",M27QC4,MNG,M.D. General Medicine,1,1
+Karnataka,"SDM College of Medical Sciences & Hospital, Sattur, Dharwad",M27QD5,MNG,M.S. General Surgery,1,1
+Karnataka,"SDM College of Medical Sciences & Hospital, Sattur, Dharwad",M27QD6,MNG,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"MVJ Medical College and Research Hospital, Bangalore",M28GC1,2AG,M.D. Dermatology,1,1
+Karnataka,"MVJ Medical College and Research Hospital, Bangalore",M28GC3,1G,M.D. Paediatrics,1,1
+Karnataka,"MVJ Medical College and Research Hospital, Bangalore",M28GC3,GM,M.D. Paediatrics,1,1
+Karnataka,"MVJ Medical College and Research Hospital, Bangalore",M28GC4,2BG,M.D. General Medicine,1,1
+Karnataka,"MVJ Medical College and Research Hospital, Bangalore",M28GC5,2AG,M.D. Radio Diagnosis,1,1
+Karnataka,"MVJ Medical College and Research Hospital, Bangalore",M28GC6,GM,M.D. Psychiatry,1,1
+Karnataka,"MVJ Medical College and Research Hospital, Bangalore",M28GD4,2AG,M.D. Anaesthesia,1,1
+Karnataka,"MVJ Medical College and Research Hospital, Bangalore",M28GD4,GM,M.D. Anaesthesia,1,1
+Karnataka,"MVJ Medical College and Research Hospital, Bangalore",M28GD5,1G,M.S. General Surgery,1,1
+Karnataka,"MVJ Medical College and Research Hospital, Bangalore",M28GD5,GM,M.S. General Surgery,1,1
+Karnataka,"MVJ Medical College and Research Hospital, Bangalore",M28GD6,S1H,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"MVJ Medical College and Research Hospital, Bangalore",M28PB2,MA,M.D. Pathology,1,1
+Karnataka,"MVJ Medical College and Research Hospital, Bangalore",M28PC3,GMP,M.D. Paediatrics,1,1
+Karnataka,"MVJ Medical College and Research Hospital, Bangalore",M28PC3,MA,M.D. Paediatrics,2,2
+Karnataka,"MVJ Medical College and Research Hospital, Bangalore",M28PC4,GMPH,M.D. General Medicine,1,1
+Karnataka,"MVJ Medical College and Research Hospital, Bangalore",M28PC4,MA,M.D. General Medicine,4,4
+Karnataka,"MVJ Medical College and Research Hospital, Bangalore",M28PC5,MA,M.D. Radio Diagnosis,1,1
+Karnataka,"MVJ Medical College and Research Hospital, Bangalore",M28PC6,MA,M.D. Psychiatry,2,2
+Karnataka,"MVJ Medical College and Research Hospital, Bangalore",M28PD1,MA,M.S. Opthalamology,1,1
+Karnataka,"MVJ Medical College and Research Hospital, Bangalore",M28PD2,MA,M.S. ENT,3,3
+Karnataka,"MVJ Medical College and Research Hospital, Bangalore",M28PD3,MA,M.S. Orthopedics,1,1
+Karnataka,"MVJ Medical College and Research Hospital, Bangalore",M28PD4,GMP,M.D. Anaesthesia,1,1
+Karnataka,"MVJ Medical College and Research Hospital, Bangalore",M28PD4,MA,M.D. Anaesthesia,3,3
+Karnataka,"MVJ Medical College and Research Hospital, Bangalore",M28PD5,GMP,M.S. General Surgery,1,1
+Karnataka,"MVJ Medical College and Research Hospital, Bangalore",M28PD5,MA,M.S. General Surgery,4,4
+Karnataka,"Navodaya Medical College, Raichur",M30GB2,GM,M.D. Pathology,1,1
+Karnataka,"Navodaya Medical College, Raichur",M30GC1,3AH,M.D. Dermatology,1,1
+Karnataka,"Navodaya Medical College, Raichur",M30GC3,S1H,M.D. Paediatrics,1,1
+Karnataka,"Navodaya Medical College, Raichur",M30GC4,GM,M.D. General Medicine,1,1
+Karnataka,"Navodaya Medical College, Raichur",M30GC5,1H,M.D. Radio Diagnosis,1,1
+Karnataka,"Navodaya Medical College, Raichur",M30GD1,GMH,M.S. Opthalamology,1,1
+Karnataka,"Navodaya Medical College, Raichur",M30GD3,3AG,M.S. Orthopedics,1,1
+Karnataka,"Navodaya Medical College, Raichur",M30GD3,S1H,M.S. Orthopedics,1,1
+Karnataka,"Navodaya Medical College, Raichur",M30GD4,GMH,M.D. Anaesthesia,1,1
+Karnataka,"Navodaya Medical College, Raichur",M30GD5,3AH,M.S. General Surgery,1,1
+Karnataka,"Navodaya Medical College, Raichur",M30PC3,GMP,M.D. Paediatrics,1,1
+Karnataka,"Navodaya Medical College, Raichur",M30PC3,MEH,M.D. Paediatrics,5,5
+Karnataka,"Navodaya Medical College, Raichur",M30PC4,GMP,M.D. General Medicine,1,1
+Karnataka,"Navodaya Medical College, Raichur",M30PC4,MEH,M.D. General Medicine,3,3
+Karnataka,"Navodaya Medical College, Raichur",M30PC5,GMP,M.D. Radio Diagnosis,1,1
+Karnataka,"Navodaya Medical College, Raichur",M30PC5,MEH,M.D. Radio Diagnosis,1,1
+Karnataka,"Navodaya Medical College, Raichur",M30PC7,MEH,M.D. Respiratory Medicine,1,1
+Karnataka,"Navodaya Medical College, Raichur",M30PD1,MEH,M.S. Opthalamology,1,1
+Karnataka,"Navodaya Medical College, Raichur",M30PD2,MEH,M.S. ENT,2,2
+Karnataka,"Navodaya Medical College, Raichur",M30PD3,GMP,M.S. Orthopedics,1,1
+Karnataka,"Navodaya Medical College, Raichur",M30PD3,GMPH,M.S. Orthopedics,1,1
+Karnataka,"Navodaya Medical College, Raichur",M30PD3,MEH,M.S. Orthopedics,5,5
+Karnataka,"Navodaya Medical College, Raichur",M30PD4,MEH,M.D. Anaesthesia,7,7
+Karnataka,"Navodaya Medical College, Raichur",M30PD5,GMPH,M.S. General Surgery,1,1
+Karnataka,"Navodaya Medical College, Raichur",M30PD5,MEH,M.S. General Surgery,5,5
+Karnataka,"Navodaya Medical College, Raichur",M30PD6,GMPH,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Navodaya Medical College, Raichur",M30PD6,MEH,M.S. Obstetrics and Gynecology,3,3
+Karnataka,"Navodaya Medical College, Raichur",M30PD6,OPN,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Navodaya Medical College, Raichur",M30QC3,MNG,M.D. Paediatrics,1,1
+Karnataka,"A J Institute of Medical Sciences & Research Centre, Mangalore",M31GB1,GM,M.D. Pharmacology,1,1
+Karnataka,"A J Institute of Medical Sciences & Research Centre, Mangalore",M31GB2,GM,M.D. Pathology,1,1
+Karnataka,"A J Institute of Medical Sciences & Research Centre, Mangalore",M31GB4,3AH,M.D. Community Medicine,1,1
+Karnataka,"A J Institute of Medical Sciences & Research Centre, Mangalore",M31GC1,3AG,M.D. Dermatology,1,1
+Karnataka,"A J Institute of Medical Sciences & Research Centre, Mangalore",M31GC2,GM,M.D. Radio Therapy,1,1
+Karnataka,"A J Institute of Medical Sciences & Research Centre, Mangalore",M31GC3,GM,M.D. Paediatrics,1,1
+Karnataka,"A J Institute of Medical Sciences & Research Centre, Mangalore",M31GC4,STG,M.D. General Medicine,1,1
+Karnataka,"A J Institute of Medical Sciences & Research Centre, Mangalore",M31GC5,2AG,M.D. Radio Diagnosis,1,1
+Karnataka,"A J Institute of Medical Sciences & Research Centre, Mangalore",M31GC6,2AH,M.D. Psychiatry,1,1
+Karnataka,"A J Institute of Medical Sciences & Research Centre, Mangalore",M31GC7,GM,M.D. Respiratory Medicine,1,1
+Karnataka,"A J Institute of Medical Sciences & Research Centre, Mangalore",M31GD1,3AG,M.S. Opthalamology,1,1
+Karnataka,"A J Institute of Medical Sciences & Research Centre, Mangalore",M31GD3,GM,M.S. Orthopedics,1,1
+Karnataka,"A J Institute of Medical Sciences & Research Centre, Mangalore",M31GD3,S2G,M.S. Orthopedics,1,1
+Karnataka,"A J Institute of Medical Sciences & Research Centre, Mangalore",M31GD4,GM,M.D. Anaesthesia,2,2
+Karnataka,"A J Institute of Medical Sciences & Research Centre, Mangalore",M31GD4,S1G,M.D. Anaesthesia,1,1
+Karnataka,"A J Institute of Medical Sciences & Research Centre, Mangalore",M31GD5,GM,M.S. General Surgery,1,1
+Karnataka,"A J Institute of Medical Sciences & Research Centre, Mangalore",M31GD5,S1G,M.S. General Surgery,1,1
+Karnataka,"A J Institute of Medical Sciences & Research Centre, Mangalore",M31GD6,GM,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"A J Institute of Medical Sciences & Research Centre, Mangalore",M31PB2,GMP,M.D. Pathology,1,1
+Karnataka,"A J Institute of Medical Sciences & Research Centre, Mangalore",M31PB2,GMPH,M.D. Pathology,1,1
+Karnataka,"A J Institute of Medical Sciences & Research Centre, Mangalore",M31PB2,MU,M.D. Pathology,1,1
+Karnataka,"A J Institute of Medical Sciences & Research Centre, Mangalore",M31PB3,MU,M.D. Microbiology,1,1
+Karnataka,"A J Institute of Medical Sciences & Research Centre, Mangalore",M31PB3,OPN,M.D. Microbiology,1,1
+Karnataka,"A J Institute of Medical Sciences & Research Centre, Mangalore",M31PC2,MU,M.D. Radio Therapy,1,1
+Karnataka,"A J Institute of Medical Sciences & Research Centre, Mangalore",M31PC3,GMP,M.D. Paediatrics,1,1
+Karnataka,"A J Institute of Medical Sciences & Research Centre, Mangalore",M31PC3,MU,M.D. Paediatrics,3,3
+Karnataka,"A J Institute of Medical Sciences & Research Centre, Mangalore",M31PC3,OPN,M.D. Paediatrics,1,1
+Karnataka,"A J Institute of Medical Sciences & Research Centre, Mangalore",M31PC4,GMPH,M.D. General Medicine,1,1
+Karnataka,"A J Institute of Medical Sciences & Research Centre, Mangalore",M31PC4,MU,M.D. General Medicine,4,4
+Karnataka,"A J Institute of Medical Sciences & Research Centre, Mangalore",M31PC4,OPN,M.D. General Medicine,1,1
+Karnataka,"A J Institute of Medical Sciences & Research Centre, Mangalore",M31PC5,GMP,M.D. Radio Diagnosis,1,1
+Karnataka,"A J Institute of Medical Sciences & Research Centre, Mangalore",M31PC5,MU,M.D. Radio Diagnosis,2,2
+Karnataka,"A J Institute of Medical Sciences & Research Centre, Mangalore",M31PC5,OPN,M.D. Radio Diagnosis,1,1
+Karnataka,"A J Institute of Medical Sciences & Research Centre, Mangalore",M31PC6,MU,M.D. Psychiatry,2,2
+Karnataka,"A J Institute of Medical Sciences & Research Centre, Mangalore",M31PC9,GMPH,M.D Emergency Medicine,1,1
+Karnataka,"A J Institute of Medical Sciences & Research Centre, Mangalore",M31PC9,MU,M.D Emergency Medicine,2,2
+Karnataka,"A J Institute of Medical Sciences & Research Centre, Mangalore",M31PD1,MU,M.S. Opthalamology,1,1
+Karnataka,"A J Institute of Medical Sciences & Research Centre, Mangalore",M31PD1,OPN,M.S. Opthalamology,1,1
+Karnataka,"A J Institute of Medical Sciences & Research Centre, Mangalore",M31PD2,MU,M.S. ENT,2,2
+Karnataka,"A J Institute of Medical Sciences & Research Centre, Mangalore",M31PD3,GMP,M.S. Orthopedics,1,1
+Karnataka,"A J Institute of Medical Sciences & Research Centre, Mangalore",M31PD3,MU,M.S. Orthopedics,2,2
+Karnataka,"A J Institute of Medical Sciences & Research Centre, Mangalore",M31PD4,GMP,M.D. Anaesthesia,1,1
+Karnataka,"A J Institute of Medical Sciences & Research Centre, Mangalore",M31PD4,GMPH,M.D. Anaesthesia,1,1
+Karnataka,"A J Institute of Medical Sciences & Research Centre, Mangalore",M31PD4,MU,M.D. Anaesthesia,5,5
+Karnataka,"A J Institute of Medical Sciences & Research Centre, Mangalore",M31PD4,OPN,M.D. Anaesthesia,1,1
+Karnataka,"A J Institute of Medical Sciences & Research Centre, Mangalore",M31PD5,GMP,M.S. General Surgery,1,1
+Karnataka,"A J Institute of Medical Sciences & Research Centre, Mangalore",M31PD5,MU,M.S. General Surgery,6,6
+Karnataka,"A J Institute of Medical Sciences & Research Centre, Mangalore",M31PD6,GMPH,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"A J Institute of Medical Sciences & Research Centre, Mangalore",M31PD6,MU,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"A J Institute of Medical Sciences & Research Centre, Mangalore",M31PD6,OPN,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"A J Institute of Medical Sciences & Research Centre, Mangalore",M31QC1,MNG,M.D. Dermatology,1,1
+Karnataka,"A J Institute of Medical Sciences & Research Centre, Mangalore",M31QC4,MNG,M.D. General Medicine,1,1
+Karnataka,"Kasturba Medical College, Mangalore",M32GC3,GMH,M.D. Paediatrics,1,1
+Karnataka,"Kasturba Medical College, Mangalore",M32GC4,GM,M.D. General Medicine,1,1
+Karnataka,"Kasturba Medical College, Mangalore",M32GD3,STG,M.S. Orthopedics,1,1
+Karnataka,"Kasturba Medical College, Mangalore",M32GD6,2AG,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Kasturba Medical College, Manipal",M33GA3,GM,M.D. Biochemistry,1,1
+Karnataka,"Sanjay Gandhi Institute of Trauma and Orthopaedics, Bangalore",M34GD3,3AG,M.S. Orthopedics,1,1
+Karnataka,"Sanjay Gandhi Institute of Trauma and Orthopaedics, Bangalore",M34GD3,S2H,M.S. Orthopedics,1,1
+Karnataka,"JSS Medical College, Mysore",M35GC7,2AG,M.D. Respiratory Medicine,1,1
+Karnataka,"JSS Medical College, Mysore",M35GD1,GMH,M.S. Opthalamology,1,1
+Karnataka,"K S Hegde Medical Academy, Mangalore",M36GC4,2AG,M.D. General Medicine,1,1
+Karnataka,"K S Hegde Medical Academy, Mangalore",M36GD4,S1G,M.D. Anaesthesia,1,1
+Karnataka,"K S Hegde Medical Academy, Mangalore",M36GD5,GM,M.S. General Surgery,1,1
+Karnataka,"Yenepoya Medical College, Mangalore",M37GB2,GM,M.D. Pathology,1,1
+Karnataka,"Yenepoya Medical College, Mangalore",M37GC4,3AG,M.D. General Medicine,1,1
+Karnataka,"Yenepoya Medical College, Mangalore",M37GC6,2AG,M.D. Psychiatry,1,1
+Karnataka,"Yenepoya Medical College, Mangalore",M37GD5,GM,M.S. General Surgery,1,1
+Karnataka,"Employees State Insurance Corporation Medical College, Bangalore",M38GA1,GMH,M.D. Anatomy,1,1
+Karnataka,"Employees State Insurance Corporation Medical College, Bangalore",M38GA2,2AG,M.D. Physiology,1,1
+Karnataka,"Employees State Insurance Corporation Medical College, Bangalore",M38GA2,3BG,M.D. Physiology,1,1
+Karnataka,"Employees State Insurance Corporation Medical College, Bangalore",M38GA3,GM,M.D. Biochemistry,1,1
+Karnataka,"Employees State Insurance Corporation Medical College, Bangalore",M38GB2,GM,M.D. Pathology,1,1
+Karnataka,"Employees State Insurance Corporation Medical College, Bangalore",M38GB3,S2G,M.D. Microbiology,1,1
+Karnataka,"Employees State Insurance Corporation Medical College, Bangalore",M38GC3,2AG,M.D. Paediatrics,1,1
+Karnataka,"Employees State Insurance Corporation Medical College, Bangalore",M38GC3,GM,M.D. Paediatrics,1,1
+Karnataka,"Employees State Insurance Corporation Medical College, Bangalore",M38GC4,GM,M.D. General Medicine,1,1
+Karnataka,"Employees State Insurance Corporation Medical College, Bangalore",M38GD4,3AG,M.D. Anaesthesia,1,1
+Karnataka,"Employees State Insurance Corporation Medical College, Bangalore",M38GD4,GM,M.D. Anaesthesia,1,1
+Karnataka,"Employees State Insurance Corporation Medical College, Bangalore",M38GD5,2AG,M.S. General Surgery,1,1
+Karnataka,"Employees State Insurance Corporation Medical College, Bangalore",M38GD5,GM,M.S. General Surgery,1,1
+Karnataka,"Employees State Insurance Corporation Medical College, Bangalore",M38GD6,GM,M.S. Obstetrics and Gynecology,2,2
+Karnataka,"Employees State Insurance Corporation Medical College, Bangalore",M38GD6,S1G,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Khaja Bandanawaz University - Faculty of Medical Sciences, Gulbarga",M39GD1,3AH,M.S. Opthalamology,1,1
+Karnataka,"Khaja Bandanawaz University - Faculty of Medical Sciences, Gulbarga",M39GD3,GMH,M.S. Orthopedics,1,1
+Karnataka,"Khaja Bandanawaz University - Faculty of Medical Sciences, Gulbarga",M39PC4,GMPH,M.D. General Medicine,1,1
+Karnataka,"Khaja Bandanawaz University - Faculty of Medical Sciences, Gulbarga",M39PC5,GMP,M.D. Radio Diagnosis,1,1
+Karnataka,"Khaja Bandanawaz University - Faculty of Medical Sciences, Gulbarga",M39PD5,MMH,M.S. General Surgery,1,1
+Karnataka,"Khaja Bandanawaz University - Faculty of Medical Sciences, Gulbarga",M39QC4,MNG,M.D. General Medicine,1,1
+Karnataka,"Sapthagiri Institute of Medical Sciences & Research Centre, Bangalore",M43GB2,GM,M.D. Pathology,1,1
+Karnataka,"Sapthagiri Institute of Medical Sciences & Research Centre, Bangalore",M43GC1,STG,M.D. Dermatology,1,1
+Karnataka,"Sapthagiri Institute of Medical Sciences & Research Centre, Bangalore",M43GC4,1G,M.D. General Medicine,1,1
+Karnataka,"Sapthagiri Institute of Medical Sciences & Research Centre, Bangalore",M43GC4,2AH,M.D. General Medicine,1,1
+Karnataka,"Sapthagiri Institute of Medical Sciences & Research Centre, Bangalore",M43GC4,S2G,M.D. General Medicine,1,1
+Karnataka,"Sapthagiri Institute of Medical Sciences & Research Centre, Bangalore",M43GC4,S3G,M.D. General Medicine,1,1
+Karnataka,"Sapthagiri Institute of Medical Sciences & Research Centre, Bangalore",M43GC5,2AG,M.D. Radio Diagnosis,1,1
+Karnataka,"Sapthagiri Institute of Medical Sciences & Research Centre, Bangalore",M43GC5,S3G,M.D. Radio Diagnosis,1,1
+Karnataka,"Sapthagiri Institute of Medical Sciences & Research Centre, Bangalore",M43GD3,3AG,M.S. Orthopedics,1,1
+Karnataka,"Sapthagiri Institute of Medical Sciences & Research Centre, Bangalore",M43GD3,GM,M.S. Orthopedics,2,2
+Karnataka,"Sapthagiri Institute of Medical Sciences & Research Centre, Bangalore",M43GD4,1G,M.D. Anaesthesia,1,1
+Karnataka,"Sapthagiri Institute of Medical Sciences & Research Centre, Bangalore",M43GD4,2AG,M.D. Anaesthesia,1,1
+Karnataka,"Sapthagiri Institute of Medical Sciences & Research Centre, Bangalore",M43GD4,GM,M.D. Anaesthesia,1,1
+Karnataka,"Sapthagiri Institute of Medical Sciences & Research Centre, Bangalore",M43GD5,3AG,M.S. General Surgery,1,1
+Karnataka,"Sapthagiri Institute of Medical Sciences & Research Centre, Bangalore",M43GD5,GM,M.S. General Surgery,1,1
+Karnataka,"Sapthagiri Institute of Medical Sciences & Research Centre, Bangalore",M43GD5,S3G,M.S. General Surgery,1,1
+Karnataka,"Sapthagiri Institute of Medical Sciences & Research Centre, Bangalore",M43GD5,STG,M.S. General Surgery,1,1
+Karnataka,"Sapthagiri Institute of Medical Sciences & Research Centre, Bangalore",M43GD6,1G,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Sapthagiri Institute of Medical Sciences & Research Centre, Bangalore",M43GD6,2AG,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Sapthagiri Institute of Medical Sciences & Research Centre, Bangalore",M43GD6,GM,M.S. Obstetrics and Gynecology,2,2
+Karnataka,"Sapthagiri Institute of Medical Sciences & Research Centre, Bangalore",M43GD6,S1G,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Sapthagiri Institute of Medical Sciences & Research Centre, Bangalore",M43PC1,GMP,M.D. Dermatology,1,1
+Karnataka,"Sapthagiri Institute of Medical Sciences & Research Centre, Bangalore",M43PC3,GMP,M.D. Paediatrics,1,1
+Karnataka,"Sapthagiri Institute of Medical Sciences & Research Centre, Bangalore",M43PC4,GMP,M.D. General Medicine,2,2
+Karnataka,"Sapthagiri Institute of Medical Sciences & Research Centre, Bangalore",M43PC4,OPN,M.D. General Medicine,1,1
+Karnataka,"Sapthagiri Institute of Medical Sciences & Research Centre, Bangalore",M43PC5,GMPH,M.D. Radio Diagnosis,1,1
+Karnataka,"Sapthagiri Institute of Medical Sciences & Research Centre, Bangalore",M43PC6,GMP,M.D. Psychiatry,1,1
+Karnataka,"Sapthagiri Institute of Medical Sciences & Research Centre, Bangalore",M43PC6,OPN,M.D. Psychiatry,1,1
+Karnataka,"Sapthagiri Institute of Medical Sciences & Research Centre, Bangalore",M43PD2,GMP,M.S. ENT,2,2
+Karnataka,"Sapthagiri Institute of Medical Sciences & Research Centre, Bangalore",M43PD3,GMP,M.S. Orthopedics,1,1
+Karnataka,"Sapthagiri Institute of Medical Sciences & Research Centre, Bangalore",M43PD4,GMP,M.D. Anaesthesia,3,3
+Karnataka,"Sapthagiri Institute of Medical Sciences & Research Centre, Bangalore",M43PD4,GMPH,M.D. Anaesthesia,1,1
+Karnataka,"Sapthagiri Institute of Medical Sciences & Research Centre, Bangalore",M43PD4,OPN,M.D. Anaesthesia,1,1
+Karnataka,"Sapthagiri Institute of Medical Sciences & Research Centre, Bangalore",M43PD5,GMP,M.S. General Surgery,2,2
+Karnataka,"Sapthagiri Institute of Medical Sciences & Research Centre, Bangalore",M43PD5,OPN,M.S. General Surgery,2,2
+Karnataka,"Sapthagiri Institute of Medical Sciences & Research Centre, Bangalore",M43PD6,GMP,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Sapthagiri Institute of Medical Sciences & Research Centre, Bangalore",M43PD6,GMPH,M.S. Obstetrics and Gynecology,2,2
+Karnataka,"Sapthagiri Institute of Medical Sciences & Research Centre, Bangalore",M43QC1,MNG,M.D. Dermatology,1,1
+Karnataka,"Sapthagiri Institute of Medical Sciences & Research Centre, Bangalore",M43QD5,MNG,M.S. General Surgery,2,2
+Karnataka,"BGS Global Institute of Medical Sciences, Bangalore",M46GB1,GM,M.D. Pharmacology,1,1
+Karnataka,"BGS Global Institute of Medical Sciences, Bangalore",M46GB2,GM,M.D. Pathology,1,1
+Karnataka,"BGS Global Institute of Medical Sciences, Bangalore",M46GC1,GM,M.D. Dermatology,1,1
+Karnataka,"BGS Global Institute of Medical Sciences, Bangalore",M46GC4,2AG,M.D. General Medicine,1,1
+Karnataka,"BGS Global Institute of Medical Sciences, Bangalore",M46GC6,GM,M.D. Psychiatry,1,1
+Karnataka,"BGS Global Institute of Medical Sciences, Bangalore",M46GD5,GM,M.S. General Surgery,1,1
+Karnataka,"BGS Global Institute of Medical Sciences, Bangalore",M46GD5,STG,M.S. General Surgery,1,1
+Karnataka,"BGS Global Institute of Medical Sciences, Bangalore",M46GD6,S3G,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"BGS Global Institute of Medical Sciences, Bangalore",M46PB3,GMP,M.D. Microbiology,1,1
+Karnataka,"BGS Global Institute of Medical Sciences, Bangalore",M46PC3,GMPH,M.D. Paediatrics,1,1
+Karnataka,"BGS Global Institute of Medical Sciences, Bangalore",M46PD2,GMP,M.S. ENT,1,1
+Karnataka,"BGS Global Institute of Medical Sciences, Bangalore",M46PD3,GMP,M.S. Orthopedics,1,1
+Karnataka,"BGS Global Institute of Medical Sciences, Bangalore",M46PD4,GMP,M.D. Anaesthesia,1,1
+Karnataka,"BGS Global Institute of Medical Sciences, Bangalore",M46PD4,OPN,M.D. Anaesthesia,1,1
+Karnataka,"BGS Global Institute of Medical Sciences, Bangalore",M46PD5,GMPH,M.S. General Surgery,1,1
+Karnataka,"BGS Global Institute of Medical Sciences, Bangalore",M46PD6,GMP,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Srinivas Institute of Medical Research Centre, Srinivasnagar, Mangalore",M47GB2,GM,M.D. Pathology,1,1
+Karnataka,"Srinivas Institute of Medical Research Centre, Srinivasnagar, Mangalore",M47GB2,S1H,M.D. Pathology,1,1
+Karnataka,"Srinivas Institute of Medical Research Centre, Srinivasnagar, Mangalore",M47GB4,GM,M.D. Community Medicine,1,1
+Karnataka,"Srinivas Institute of Medical Research Centre, Srinivasnagar, Mangalore",M47GC1,STH,M.D. Dermatology,1,1
+Karnataka,"Srinivas Institute of Medical Research Centre, Srinivasnagar, Mangalore",M47GC4,3BG,M.D. General Medicine,1,1
+Karnataka,"Srinivas Institute of Medical Research Centre, Srinivasnagar, Mangalore",M47GC4,GM,M.D. General Medicine,1,1
+Karnataka,"Srinivas Institute of Medical Research Centre, Srinivasnagar, Mangalore",M47GC4,S1G,M.D. General Medicine,1,1
+Karnataka,"Srinivas Institute of Medical Research Centre, Srinivasnagar, Mangalore",M47GC5,GM,M.D. Radio Diagnosis,1,1
+Karnataka,"Srinivas Institute of Medical Research Centre, Srinivasnagar, Mangalore",M47GD5,3BG,M.S. General Surgery,1,1
+Karnataka,"Srinivas Institute of Medical Research Centre, Srinivasnagar, Mangalore",M47GD6,2BG,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Srinivas Institute of Medical Research Centre, Srinivasnagar, Mangalore",M47GD6,GM,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Srinivas Institute of Medical Research Centre, Srinivasnagar, Mangalore",M47PC3,GMP,M.D. Paediatrics,1,1
+Karnataka,"Srinivas Institute of Medical Research Centre, Srinivasnagar, Mangalore",M47PC4,GMP,M.D. General Medicine,1,1
+Karnataka,"Srinivas Institute of Medical Research Centre, Srinivasnagar, Mangalore",M47PC5,OPN,M.D. Radio Diagnosis,1,1
+Karnataka,"Srinivas Institute of Medical Research Centre, Srinivasnagar, Mangalore",M47PD1,GMPH,M.S. Opthalamology,1,1
+Karnataka,"Srinivas Institute of Medical Research Centre, Srinivasnagar, Mangalore",M47PD3,GMP,M.S. Orthopedics,1,1
+Karnataka,"Srinivas Institute of Medical Research Centre, Srinivasnagar, Mangalore",M47PD3,OPN,M.S. Orthopedics,1,1
+Karnataka,"Srinivas Institute of Medical Research Centre, Srinivasnagar, Mangalore",M47PD5,GMP,M.S. General Surgery,1,1
+Karnataka,"Srinivas Institute of Medical Research Centre, Srinivasnagar, Mangalore",M47PD5,OPN,M.S. General Surgery,1,1
+Karnataka,"Srinivas Institute of Medical Research Centre, Srinivasnagar, Mangalore",M47QC4,MNG,M.D. General Medicine,3,3
+Karnataka,"St. Johns Medical College, Bangalore",M48PA1,GMP,M.D. Anatomy,2,2
+Karnataka,"St. Johns Medical College, Bangalore",M48PA1,OPN,M.D. Anatomy,1,1
+Karnataka,"St. Johns Medical College, Bangalore",M48PA2,GMP,M.D. Physiology,2,2
+Karnataka,"St. Johns Medical College, Bangalore",M48PA2,OPN,M.D. Physiology,2,2
+Karnataka,"St. Johns Medical College, Bangalore",M48PA3,GMP,M.D. Biochemistry,2,2
+Karnataka,"St. Johns Medical College, Bangalore",M48PA3,OPN,M.D. Biochemistry,1,1
+Karnataka,"St. Johns Medical College, Bangalore",M48PB1,GMPH,M.D. Pharmacology,1,1
+Karnataka,"St. Johns Medical College, Bangalore",M48PB1,OPN,M.D. Pharmacology,1,1
+Karnataka,"St. Johns Medical College, Bangalore",M48PB2,GMP,M.D. Pathology,1,1
+Karnataka,"St. Johns Medical College, Bangalore",M48PB2,OPN,M.D. Pathology,1,1
+Karnataka,"St. Johns Medical College, Bangalore",M48PB2,RC2,M.D. Pathology,1,1
+Karnataka,"St. Johns Medical College, Bangalore",M48PB2,RC3,M.D. Pathology,1,1
+Karnataka,"St. Johns Medical College, Bangalore",M48PB3,GMP,M.D. Microbiology,2,2
+Karnataka,"St. Johns Medical College, Bangalore",M48PB4,GMP,M.D. Community Medicine,1,1
+Karnataka,"St. Johns Medical College, Bangalore",M48PB4,GMPH,M.D. Community Medicine,1,1
+Karnataka,"St. Johns Medical College, Bangalore",M48PB4,OPN,M.D. Community Medicine,1,1
+Karnataka,"St. Johns Medical College, Bangalore",M48PB4,RC3,M.D. Community Medicine,1,1
+Karnataka,"St. Johns Medical College, Bangalore",M48PC1,RC2,M.D. Dermatology,1,1
+Karnataka,"St. Johns Medical College, Bangalore",M48PC2,GMP,M.D. Radio Therapy,1,1
+Karnataka,"St. Johns Medical College, Bangalore",M48PC2,RC2,M.D. Radio Therapy,1,1
+Karnataka,"St. Johns Medical College, Bangalore",M48PC3,RC2,M.D. Paediatrics,2,2
+Karnataka,"St. Johns Medical College, Bangalore",M48PC3,RC3,M.D. Paediatrics,2,2
+Karnataka,"St. Johns Medical College, Bangalore",M48PC4,GMP,M.D. General Medicine,2,2
+Karnataka,"St. Johns Medical College, Bangalore",M48PC4,OPN,M.D. General Medicine,1,1
+Karnataka,"St. Johns Medical College, Bangalore",M48PC4,RC2,M.D. General Medicine,5,5
+Karnataka,"St. Johns Medical College, Bangalore",M48PC4,RC3,M.D. General Medicine,2,2
+Karnataka,"St. Johns Medical College, Bangalore",M48PC5,GMP,M.D. Radio Diagnosis,1,1
+Karnataka,"St. Johns Medical College, Bangalore",M48PC5,OPN,M.D. Radio Diagnosis,1,1
+Karnataka,"St. Johns Medical College, Bangalore",M48PC5,RC2,M.D. Radio Diagnosis,3,3
+Karnataka,"St. Johns Medical College, Bangalore",M48PC5,RC3,M.D. Radio Diagnosis,1,1
+Karnataka,"St. Johns Medical College, Bangalore",M48PC6,RC2,M.D. Psychiatry,1,1
+Karnataka,"St. Johns Medical College, Bangalore",M48PC9,RC2,M.D Emergency Medicine,2,2
+Karnataka,"St. Johns Medical College, Bangalore",M48PD0,RC2,M.D. Family Medicine,1,1
+Karnataka,"St. Johns Medical College, Bangalore",M48PD1,RC2,M.S. Opthalamology,2,2
+Karnataka,"St. Johns Medical College, Bangalore",M48PD1,RC3,M.S. Opthalamology,1,1
+Karnataka,"St. Johns Medical College, Bangalore",M48PD2,GMP,M.S. ENT,1,1
+Karnataka,"St. Johns Medical College, Bangalore",M48PD2,RC2,M.S. ENT,2,2
+Karnataka,"St. Johns Medical College, Bangalore",M48PD3,GMP,M.S. Orthopedics,1,1
+Karnataka,"St. Johns Medical College, Bangalore",M48PD3,RC2,M.S. Orthopedics,5,5
+Karnataka,"St. Johns Medical College, Bangalore",M48PD3,RC3,M.S. Orthopedics,2,2
+Karnataka,"St. Johns Medical College, Bangalore",M48PD4,GMP,M.D. Anaesthesia,2,2
+Karnataka,"St. Johns Medical College, Bangalore",M48PD4,GMPH,M.D. Anaesthesia,1,1
+Karnataka,"St. Johns Medical College, Bangalore",M48PD4,OPN,M.D. Anaesthesia,1,1
+Karnataka,"St. Johns Medical College, Bangalore",M48PD4,RC2,M.D. Anaesthesia,5,5
+Karnataka,"St. Johns Medical College, Bangalore",M48PD4,RC3,M.D. Anaesthesia,2,2
+Karnataka,"St. Johns Medical College, Bangalore",M48PD6,OPN,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"St. Johns Medical College, Bangalore",M48PD6,RC2,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"St. Johns Medical College, Bangalore",M48PD6,RC3,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"St. Johns Medical College, Bangalore",M48PD8,RC2,M.D. Physical and Rehablitation,1,1
+Karnataka,"Dharwad Institute of Mental Health and Neuro Sciences, Dharwad",M49GC6,2BG,M.D. Psychiatry,1,1
+Karnataka,"Dharwad Institute of Mental Health and Neuro Sciences, Dharwad",M49GC6,S2G,M.D. Psychiatry,1,1
+Karnataka,"K.H. Patil Institute of Medical Sciences (previously Gadag Institute of Medical Sciences, Mallasamudra, Mulgund Road, Gadag)",M50GB2,GM,M.D. Pathology,1,1
+Karnataka,"K.H. Patil Institute of Medical Sciences (previously Gadag Institute of Medical Sciences, Mallasamudra, Mulgund Road, Gadag)",M50GB5,3BG,M.D. Forensic Medicine,1,1
+Karnataka,"K.H. Patil Institute of Medical Sciences (previously Gadag Institute of Medical Sciences, Mallasamudra, Mulgund Road, Gadag)",M50GC1,GM,M.D. Dermatology,1,1
+Karnataka,"K.H. Patil Institute of Medical Sciences (previously Gadag Institute of Medical Sciences, Mallasamudra, Mulgund Road, Gadag)",M50GC5,1G,M.D. Radio Diagnosis,1,1
+Karnataka,"K.H. Patil Institute of Medical Sciences (previously Gadag Institute of Medical Sciences, Mallasamudra, Mulgund Road, Gadag)",M50GC5,GM,M.D. Radio Diagnosis,1,1
+Karnataka,"K.H. Patil Institute of Medical Sciences (previously Gadag Institute of Medical Sciences, Mallasamudra, Mulgund Road, Gadag)",M50GD1,2BG,M.S. Opthalamology,1,1
+Karnataka,"K.H. Patil Institute of Medical Sciences (previously Gadag Institute of Medical Sciences, Mallasamudra, Mulgund Road, Gadag)",M50GD2,GM,M.S. ENT,1,1
+Karnataka,"K.H. Patil Institute of Medical Sciences (previously Gadag Institute of Medical Sciences, Mallasamudra, Mulgund Road, Gadag)",M50GD2,S2G,M.S. ENT,1,1
+Karnataka,"K.H. Patil Institute of Medical Sciences (previously Gadag Institute of Medical Sciences, Mallasamudra, Mulgund Road, Gadag)",M50GD3,2AG,M.S. Orthopedics,1,1
+Karnataka,"K.H. Patil Institute of Medical Sciences (previously Gadag Institute of Medical Sciences, Mallasamudra, Mulgund Road, Gadag)",M50GD4,GM,M.D. Anaesthesia,1,1
+Karnataka,"K.H. Patil Institute of Medical Sciences (previously Gadag Institute of Medical Sciences, Mallasamudra, Mulgund Road, Gadag)",M50GD4,S2G,M.D. Anaesthesia,1,1
+Karnataka,"K.H. Patil Institute of Medical Sciences (previously Gadag Institute of Medical Sciences, Mallasamudra, Mulgund Road, Gadag)",M50GD5,S3G,M.S. General Surgery,1,1
+Karnataka,"K.H. Patil Institute of Medical Sciences (previously Gadag Institute of Medical Sciences, Mallasamudra, Mulgund Road, Gadag)",M50GD6,GM,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"SDS Tuberculosis Research Centre and Rajiv Gandhi Institute of Chest Diseases, Bangalore",M51GC7,1G,M.D. Respiratory Medicine,1,1
+Karnataka,"SDS Tuberculosis Research Centre and Rajiv Gandhi Institute of Chest Diseases, Bangalore",M51GC7,S1G,M.D. Respiratory Medicine,1,1
+Karnataka,"Akash Institute of Medical Sciences & Research Centre, Devanhalli, Bangalore, Karnataka",M52GB2,3BG,M.D. Pathology,1,1
+Karnataka,"Akash Institute of Medical Sciences & Research Centre, Devanhalli, Bangalore, Karnataka",M52GB2,GM,M.D. Pathology,1,1
+Karnataka,"Akash Institute of Medical Sciences & Research Centre, Devanhalli, Bangalore, Karnataka",M52GB4,GM,M.D. Community Medicine,1,1
+Karnataka,"Akash Institute of Medical Sciences & Research Centre, Devanhalli, Bangalore, Karnataka",M52GC1,PGM,M.D. Dermatology,1,1
+Karnataka,"Akash Institute of Medical Sciences & Research Centre, Devanhalli, Bangalore, Karnataka",M52GC3,2AG,M.D. Paediatrics,1,1
+Karnataka,"Akash Institute of Medical Sciences & Research Centre, Devanhalli, Bangalore, Karnataka",M52GC3,3BG,M.D. Paediatrics,1,1
+Karnataka,"Akash Institute of Medical Sciences & Research Centre, Devanhalli, Bangalore, Karnataka",M52GC4,1G,M.D. General Medicine,1,1
+Karnataka,"Akash Institute of Medical Sciences & Research Centre, Devanhalli, Bangalore, Karnataka",M52GC5,GM,M.D. Radio Diagnosis,1,1
+Karnataka,"Akash Institute of Medical Sciences & Research Centre, Devanhalli, Bangalore, Karnataka",M52GC6,GM,M.D. Psychiatry,1,1
+Karnataka,"Akash Institute of Medical Sciences & Research Centre, Devanhalli, Bangalore, Karnataka",M52GD1,GM,M.S. Opthalamology,1,1
+Karnataka,"Akash Institute of Medical Sciences & Research Centre, Devanhalli, Bangalore, Karnataka",M52GD2,1G,M.S. ENT,1,1
+Karnataka,"Akash Institute of Medical Sciences & Research Centre, Devanhalli, Bangalore, Karnataka",M52GD3,GM,M.S. Orthopedics,1,1
+Karnataka,"Akash Institute of Medical Sciences & Research Centre, Devanhalli, Bangalore, Karnataka",M52GD4,GM,M.D. Anaesthesia,1,1
+Karnataka,"Akash Institute of Medical Sciences & Research Centre, Devanhalli, Bangalore, Karnataka",M52GD5,GM,M.S. General Surgery,1,1
+Karnataka,"Akash Institute of Medical Sciences & Research Centre, Devanhalli, Bangalore, Karnataka",M52GD5,STH,M.S. General Surgery,1,1
+Karnataka,"Akash Institute of Medical Sciences & Research Centre, Devanhalli, Bangalore, Karnataka",M52GD6,GM,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Akash Institute of Medical Sciences & Research Centre, Devanhalli, Bangalore, Karnataka",M52GD6,STG,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Akash Institute of Medical Sciences & Research Centre, Devanhalli, Bangalore, Karnataka",M52PC1,GMP,M.D. Dermatology,1,1
+Karnataka,"Akash Institute of Medical Sciences & Research Centre, Devanhalli, Bangalore, Karnataka",M52PC1,ME,M.D. Dermatology,1,1
+Karnataka,"Akash Institute of Medical Sciences & Research Centre, Devanhalli, Bangalore, Karnataka",M52PC3,ME,M.D. Paediatrics,2,2
+Karnataka,"Akash Institute of Medical Sciences & Research Centre, Devanhalli, Bangalore, Karnataka",M52PC4,GMP,M.D. General Medicine,1,1
+Karnataka,"Akash Institute of Medical Sciences & Research Centre, Devanhalli, Bangalore, Karnataka",M52PC4,GMPH,M.D. General Medicine,1,1
+Karnataka,"Akash Institute of Medical Sciences & Research Centre, Devanhalli, Bangalore, Karnataka",M52PC4,ME,M.D. General Medicine,3,3
+Karnataka,"Akash Institute of Medical Sciences & Research Centre, Devanhalli, Bangalore, Karnataka",M52PC5,ME,M.D. Radio Diagnosis,3,3
+Karnataka,"Akash Institute of Medical Sciences & Research Centre, Devanhalli, Bangalore, Karnataka",M52PC5,OPN,M.D. Radio Diagnosis,1,1
+Karnataka,"Akash Institute of Medical Sciences & Research Centre, Devanhalli, Bangalore, Karnataka",M52PC6,GMP,M.D. Psychiatry,1,1
+Karnataka,"Akash Institute of Medical Sciences & Research Centre, Devanhalli, Bangalore, Karnataka",M52PC9,ME,M.D Emergency Medicine,1,1
+Karnataka,"Akash Institute of Medical Sciences & Research Centre, Devanhalli, Bangalore, Karnataka",M52PD1,GMPH,M.S. Opthalamology,1,1
+Karnataka,"Akash Institute of Medical Sciences & Research Centre, Devanhalli, Bangalore, Karnataka",M52PD1,ME,M.S. Opthalamology,3,3
+Karnataka,"Akash Institute of Medical Sciences & Research Centre, Devanhalli, Bangalore, Karnataka",M52PD2,ME,M.S. ENT,3,3
+Karnataka,"Akash Institute of Medical Sciences & Research Centre, Devanhalli, Bangalore, Karnataka",M52PD3,ME,M.S. Orthopedics,3,3
+Karnataka,"Akash Institute of Medical Sciences & Research Centre, Devanhalli, Bangalore, Karnataka",M52PD3,OPN,M.S. Orthopedics,1,1
+Karnataka,"Akash Institute of Medical Sciences & Research Centre, Devanhalli, Bangalore, Karnataka",M52PD4,GMP,M.D. Anaesthesia,1,1
+Karnataka,"Akash Institute of Medical Sciences & Research Centre, Devanhalli, Bangalore, Karnataka",M52PD4,GMPH,M.D. Anaesthesia,1,1
+Karnataka,"Akash Institute of Medical Sciences & Research Centre, Devanhalli, Bangalore, Karnataka",M52PD4,ME,M.D. Anaesthesia,3,3
+Karnataka,"Akash Institute of Medical Sciences & Research Centre, Devanhalli, Bangalore, Karnataka",M52PD4,OPN,M.D. Anaesthesia,1,1
+Karnataka,"Akash Institute of Medical Sciences & Research Centre, Devanhalli, Bangalore, Karnataka",M52PD5,ME,M.S. General Surgery,5,5
+Karnataka,"Akash Institute of Medical Sciences & Research Centre, Devanhalli, Bangalore, Karnataka",M52PD5,OPN,M.S. General Surgery,2,2
+Karnataka,"Akash Institute of Medical Sciences & Research Centre, Devanhalli, Bangalore, Karnataka",M52PD6,GMP,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Akash Institute of Medical Sciences & Research Centre, Devanhalli, Bangalore, Karnataka",M52PD6,ME,M.S. Obstetrics and Gynecology,2,2
+Karnataka,"The Oxford Medical College, Hospital & Research Centre, Bangalore",M53GB4,1G,M.D. Community Medicine,1,1
+Karnataka,"The Oxford Medical College, Hospital & Research Centre, Bangalore",M53GC1,S1G,M.D. Dermatology,1,1
+Karnataka,"The Oxford Medical College, Hospital & Research Centre, Bangalore",M53GC1,S3H,M.D. Dermatology,1,1
+Karnataka,"The Oxford Medical College, Hospital & Research Centre, Bangalore",M53GC3,2AG,M.D. Paediatrics,1,1
+Karnataka,"The Oxford Medical College, Hospital & Research Centre, Bangalore",M53GC4,GMH,M.D. General Medicine,1,1
+Karnataka,"The Oxford Medical College, Hospital & Research Centre, Bangalore",M53GC7,2AG,M.D. Respiratory Medicine,1,1
+Karnataka,"The Oxford Medical College, Hospital & Research Centre, Bangalore",M53GC9,2AG,M.D Emergency Medicine,1,1
+Karnataka,"The Oxford Medical College, Hospital & Research Centre, Bangalore",M53GD1,S3G,M.S. Opthalamology,1,1
+Karnataka,"The Oxford Medical College, Hospital & Research Centre, Bangalore",M53GD2,GMH,M.S. ENT,1,1
+Karnataka,"The Oxford Medical College, Hospital & Research Centre, Bangalore",M53GD5,GMH,M.S. General Surgery,1,1
+Karnataka,"The Oxford Medical College, Hospital & Research Centre, Bangalore",M53PC1,GMPH,M.D. Dermatology,1,1
+Karnataka,"The Oxford Medical College, Hospital & Research Centre, Bangalore",M53PC1,ME,M.D. Dermatology,2,2
+Karnataka,"The Oxford Medical College, Hospital & Research Centre, Bangalore",M53PC3,ME,M.D. Paediatrics,2,2
+Karnataka,"The Oxford Medical College, Hospital & Research Centre, Bangalore",M53PC4,GMP,M.D. General Medicine,1,1
+Karnataka,"The Oxford Medical College, Hospital & Research Centre, Bangalore",M53PC4,ME,M.D. General Medicine,1,1
+Karnataka,"The Oxford Medical College, Hospital & Research Centre, Bangalore",M53PC5,ME,M.D. Radio Diagnosis,1,1
+Karnataka,"The Oxford Medical College, Hospital & Research Centre, Bangalore",M53PC6,GMP,M.D. Psychiatry,1,1
+Karnataka,"The Oxford Medical College, Hospital & Research Centre, Bangalore",M53PC6,ME,M.D. Psychiatry,1,1
+Karnataka,"The Oxford Medical College, Hospital & Research Centre, Bangalore",M53PC9,ME,M.D Emergency Medicine,1,1
+Karnataka,"The Oxford Medical College, Hospital & Research Centre, Bangalore",M53PD1,ME,M.S. Opthalamology,1,1
+Karnataka,"The Oxford Medical College, Hospital & Research Centre, Bangalore",M53PD2,ME,M.S. ENT,2,2
+Karnataka,"The Oxford Medical College, Hospital & Research Centre, Bangalore",M53PD3,GMP,M.S. Orthopedics,1,1
+Karnataka,"The Oxford Medical College, Hospital & Research Centre, Bangalore",M53PD3,ME,M.S. Orthopedics,1,1
+Karnataka,"The Oxford Medical College, Hospital & Research Centre, Bangalore",M53PD4,ME,M.D. Anaesthesia,2,2
+Karnataka,"The Oxford Medical College, Hospital & Research Centre, Bangalore",M53PD5,GMP,M.S. General Surgery,1,1
+Karnataka,"The Oxford Medical College, Hospital & Research Centre, Bangalore",M53PD5,ME,M.S. General Surgery,1,1
+Karnataka,"The Oxford Medical College, Hospital & Research Centre, Bangalore",M53PD6,ME,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Shridevi Institute of Medical Sciences & Research Hospital, Tumkur",M54GB3,GM,M.D. Microbiology,1,1
+Karnataka,"Shridevi Institute of Medical Sciences & Research Hospital, Tumkur",M54GB4,GM,M.D. Community Medicine,1,1
+Karnataka,"Shridevi Institute of Medical Sciences & Research Hospital, Tumkur",M54GC1,GM,M.D. Dermatology,1,1
+Karnataka,"Shridevi Institute of Medical Sciences & Research Hospital, Tumkur",M54GC1,S3G,M.D. Dermatology,1,1
+Karnataka,"Shridevi Institute of Medical Sciences & Research Hospital, Tumkur",M54GC4,S4G,M.D. General Medicine,1,1
+Karnataka,"Shridevi Institute of Medical Sciences & Research Hospital, Tumkur",M54GC5,GM,M.D. Radio Diagnosis,1,1
+Karnataka,"Shridevi Institute of Medical Sciences & Research Hospital, Tumkur",M54GC5,S2G,M.D. Radio Diagnosis,1,1
+Karnataka,"Shridevi Institute of Medical Sciences & Research Hospital, Tumkur",M54GD1,3BG,M.S. Opthalamology,1,1
+Karnataka,"Shridevi Institute of Medical Sciences & Research Hospital, Tumkur",M54GD1,GM,M.S. Opthalamology,1,1
+Karnataka,"Shridevi Institute of Medical Sciences & Research Hospital, Tumkur",M54GD3,1G,M.S. Orthopedics,1,1
+Karnataka,"Shridevi Institute of Medical Sciences & Research Hospital, Tumkur",M54GD4,1G,M.D. Anaesthesia,1,1
+Karnataka,"Shridevi Institute of Medical Sciences & Research Hospital, Tumkur",M54GD5,GM,M.S. General Surgery,1,1
+Karnataka,"Shridevi Institute of Medical Sciences & Research Hospital, Tumkur",M54GD5,S1G,M.S. General Surgery,1,1
+Karnataka,"Shridevi Institute of Medical Sciences & Research Hospital, Tumkur",M54GD6,2AG,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Shridevi Institute of Medical Sciences & Research Hospital, Tumkur",M54GD6,GM,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Shridevi Institute of Medical Sciences & Research Hospital, Tumkur",M54PB2,GMP,M.D. Pathology,1,1
+Karnataka,"Shridevi Institute of Medical Sciences & Research Hospital, Tumkur",M54PC3,GMP,M.D. Paediatrics,1,1
+Karnataka,"Shridevi Institute of Medical Sciences & Research Hospital, Tumkur",M54PC4,GMPH,M.D. General Medicine,1,1
+Karnataka,"Shridevi Institute of Medical Sciences & Research Hospital, Tumkur",M54PC5,GMP,M.D. Radio Diagnosis,1,1
+Karnataka,"Shridevi Institute of Medical Sciences & Research Hospital, Tumkur",M54PC7,GMP,M.D. Respiratory Medicine,1,1
+Karnataka,"Shridevi Institute of Medical Sciences & Research Hospital, Tumkur",M54PC9,GMP,M.D Emergency Medicine,1,1
+Karnataka,"Shridevi Institute of Medical Sciences & Research Hospital, Tumkur",M54PD3,GMP,M.S. Orthopedics,1,1
+Karnataka,"Shridevi Institute of Medical Sciences & Research Hospital, Tumkur",M54PD4,GMP,M.D. Anaesthesia,1,1
+Karnataka,"Shridevi Institute of Medical Sciences & Research Hospital, Tumkur",M54PD4,OPN,M.D. Anaesthesia,1,1
+Karnataka,"Shridevi Institute of Medical Sciences & Research Hospital, Tumkur",M54PD5,GMP,M.S. General Surgery,2,2
+Karnataka,"Gulbarga Institute of Medical Sciences, Gulbarga",M55GA3,GM,M.D. Biochemistry,1,1
+Karnataka,"Gulbarga Institute of Medical Sciences, Gulbarga",M55GB3,GM,M.D. Microbiology,1,1
+Karnataka,"Gulbarga Institute of Medical Sciences, Gulbarga",M55GB3,GMH,M.D. Microbiology,1,1
+Karnataka,"Gulbarga Institute of Medical Sciences, Gulbarga",M55GB3,S2H,M.D. Microbiology,1,1
+Karnataka,"Gulbarga Institute of Medical Sciences, Gulbarga",M55GC1,3BH,M.D. Dermatology,1,1
+Karnataka,"Gulbarga Institute of Medical Sciences, Gulbarga",M55GC3,2AH,M.D. Paediatrics,1,1
+Karnataka,"Gulbarga Institute of Medical Sciences, Gulbarga",M55GC3,GMH,M.D. Paediatrics,1,1
+Karnataka,"Gulbarga Institute of Medical Sciences, Gulbarga",M55GC4,2AG,M.D. General Medicine,1,1
+Karnataka,"Gulbarga Institute of Medical Sciences, Gulbarga",M55GC4,S2H,M.D. General Medicine,1,1
+Karnataka,"Gulbarga Institute of Medical Sciences, Gulbarga",M55GC5,2AH,M.D. Radio Diagnosis,1,1
+Karnataka,"Gulbarga Institute of Medical Sciences, Gulbarga",M55GC6,GMH,M.D. Psychiatry,1,1
+Karnataka,"Gulbarga Institute of Medical Sciences, Gulbarga",M55GD1,GM,M.S. Opthalamology,1,1
+Karnataka,"Gulbarga Institute of Medical Sciences, Gulbarga",M55GD1,GMH,M.S. Opthalamology,1,1
+Karnataka,"Gulbarga Institute of Medical Sciences, Gulbarga",M55GD2,GMH,M.S. ENT,1,1
+Karnataka,"Gulbarga Institute of Medical Sciences, Gulbarga",M55GD3,2AH,M.S. Orthopedics,1,1
+Karnataka,"Gulbarga Institute of Medical Sciences, Gulbarga",M55GD3,GMH,M.S. Orthopedics,1,1
+Karnataka,"Gulbarga Institute of Medical Sciences, Gulbarga",M55GD4,GMH,M.D. Anaesthesia,1,1
+Karnataka,"Gulbarga Institute of Medical Sciences, Gulbarga",M55GD5,1G,M.S. General Surgery,1,1
+Karnataka,"Gulbarga Institute of Medical Sciences, Gulbarga",M55GD5,GMH,M.S. General Surgery,1,1
+Karnataka,"Gulbarga Institute of Medical Sciences, Gulbarga",M55GD5,S2H,M.S. General Surgery,1,1
+Karnataka,"Gulbarga Institute of Medical Sciences, Gulbarga",M55GD6,2AH,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Gulbarga Institute of Medical Sciences, Gulbarga",M55GD6,GMH,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Koppal Institute of Medical Sciences, Koppal",M57GA2,GMH,M.D. Physiology,1,1
+Karnataka,"Koppal Institute of Medical Sciences, Koppal",M57GA3,GMH,M.D. Biochemistry,1,1
+Karnataka,"Koppal Institute of Medical Sciences, Koppal",M57GB1,S2H,M.D. Pharmacology,1,1
+Karnataka,"Koppal Institute of Medical Sciences, Koppal",M57GB2,3AH,M.D. Pathology,1,1
+Karnataka,"Koppal Institute of Medical Sciences, Koppal",M57GB3,S3G,M.D. Microbiology,1,1
+Karnataka,"Koppal Institute of Medical Sciences, Koppal",M57GD4,2AG,M.D. Anaesthesia,1,1
+Karnataka,"Koppal Institute of Medical Sciences, Koppal",M57GD4,2AH,M.D. Anaesthesia,1,1
+Karnataka,"Koppal Institute of Medical Sciences, Koppal",M57GD6,1H,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Kanachur Institute of Medical Sciences, Mangalore",M58GC1,GM,M.D. Dermatology,1,1
+Karnataka,"Kanachur Institute of Medical Sciences, Mangalore",M58GC4,GM,M.D. General Medicine,1,1
+Karnataka,"Kanachur Institute of Medical Sciences, Mangalore",M58GC4,S3G,M.D. General Medicine,1,1
+Karnataka,"Kanachur Institute of Medical Sciences, Mangalore",M58GC5,GM,M.D. Radio Diagnosis,1,1
+Karnataka,"Kanachur Institute of Medical Sciences, Mangalore",M58GC9,1G,M.D Emergency Medicine,1,1
+Karnataka,"Kanachur Institute of Medical Sciences, Mangalore",M58PC1,GMP,M.D. Dermatology,1,1
+Karnataka,"Kanachur Institute of Medical Sciences, Mangalore",M58PC1,MM,M.D. Dermatology,1,1
+Karnataka,"Kanachur Institute of Medical Sciences, Mangalore",M58PC3,MM,M.D. Paediatrics,3,3
+Karnataka,"Kanachur Institute of Medical Sciences, Mangalore",M58PC4,MM,M.D. General Medicine,2,2
+Karnataka,"Kanachur Institute of Medical Sciences, Mangalore",M58PC4,OPN,M.D. General Medicine,1,1
+Karnataka,"Kanachur Institute of Medical Sciences, Mangalore",M58PC5,GMPH,M.D. Radio Diagnosis,1,1
+Karnataka,"Kanachur Institute of Medical Sciences, Mangalore",M58PC6,MM,M.D. Psychiatry,1,1
+Karnataka,"Kanachur Institute of Medical Sciences, Mangalore",M58PC9,MM,M.D Emergency Medicine,3,3
+Karnataka,"Kanachur Institute of Medical Sciences, Mangalore",M58PD3,MM,M.S. Orthopedics,1,1
+Karnataka,"Kanachur Institute of Medical Sciences, Mangalore",M58PD4,MM,M.D. Anaesthesia,1,1
+Karnataka,"Kanachur Institute of Medical Sciences, Mangalore",M58PD4,OPN,M.D. Anaesthesia,1,1
+Karnataka,"Kanachur Institute of Medical Sciences, Mangalore",M58PD5,GMPH,M.S. General Surgery,1,1
+Karnataka,"Kanachur Institute of Medical Sciences, Mangalore",M58PD5,MM,M.S. General Surgery,2,2
+Karnataka,"Kanachur Institute of Medical Sciences, Mangalore",M58PD6,MM,M.S. Obstetrics and Gynecology,3,3
+Karnataka,"Subbaiah Institute of Medical Sciences, Shimoga, Karnataka",M59GB4,2AG,M.D. Community Medicine,1,1
+Karnataka,"Subbaiah Institute of Medical Sciences, Shimoga, Karnataka",M59GC1,GM,M.D. Dermatology,1,1
+Karnataka,"Subbaiah Institute of Medical Sciences, Shimoga, Karnataka",M59GC4,2AG,M.D. General Medicine,1,1
+Karnataka,"Subbaiah Institute of Medical Sciences, Shimoga, Karnataka",M59GC4,GM,M.D. General Medicine,1,1
+Karnataka,"Subbaiah Institute of Medical Sciences, Shimoga, Karnataka",M59GC5,GM,M.D. Radio Diagnosis,1,1
+Karnataka,"Subbaiah Institute of Medical Sciences, Shimoga, Karnataka",M59GC7,GM,M.D. Respiratory Medicine,1,1
+Karnataka,"Subbaiah Institute of Medical Sciences, Shimoga, Karnataka",M59GD1,GM,M.S. Opthalamology,1,1
+Karnataka,"Subbaiah Institute of Medical Sciences, Shimoga, Karnataka",M59PB2,GMPH,M.D. Pathology,1,1
+Karnataka,"Subbaiah Institute of Medical Sciences, Shimoga, Karnataka",M59PC3,GMPH,M.D. Paediatrics,1,1
+Karnataka,"Subbaiah Institute of Medical Sciences, Shimoga, Karnataka",M59PC3,ME,M.D. Paediatrics,2,2
+Karnataka,"Subbaiah Institute of Medical Sciences, Shimoga, Karnataka",M59PC4,GMP,M.D. General Medicine,1,1
+Karnataka,"Subbaiah Institute of Medical Sciences, Shimoga, Karnataka",M59PC4,ME,M.D. General Medicine,3,3
+Karnataka,"Subbaiah Institute of Medical Sciences, Shimoga, Karnataka",M59PC4,OPN,M.D. General Medicine,1,1
+Karnataka,"Subbaiah Institute of Medical Sciences, Shimoga, Karnataka",M59PC5,ME,M.D. Radio Diagnosis,2,2
+Karnataka,"Subbaiah Institute of Medical Sciences, Shimoga, Karnataka",M59PC6,GMP,M.D. Psychiatry,1,1
+Karnataka,"Subbaiah Institute of Medical Sciences, Shimoga, Karnataka",M59PC6,GMPH,M.D. Psychiatry,1,1
+Karnataka,"Subbaiah Institute of Medical Sciences, Shimoga, Karnataka",M59PC6,ME,M.D. Psychiatry,2,2
+Karnataka,"Subbaiah Institute of Medical Sciences, Shimoga, Karnataka",M59PC7,ME,M.D. Respiratory Medicine,2,2
+Karnataka,"Subbaiah Institute of Medical Sciences, Shimoga, Karnataka",M59PC9,GMP,M.D Emergency Medicine,1,1
+Karnataka,"Subbaiah Institute of Medical Sciences, Shimoga, Karnataka",M59PD1,GMPH,M.S. Opthalamology,1,1
+Karnataka,"Subbaiah Institute of Medical Sciences, Shimoga, Karnataka",M59PD1,ME,M.S. Opthalamology,2,2
+Karnataka,"Subbaiah Institute of Medical Sciences, Shimoga, Karnataka",M59PD3,ME,M.S. Orthopedics,2,2
+Karnataka,"Subbaiah Institute of Medical Sciences, Shimoga, Karnataka",M59PD3,OPN,M.S. Orthopedics,1,1
+Karnataka,"Subbaiah Institute of Medical Sciences, Shimoga, Karnataka",M59PD4,ME,M.D. Anaesthesia,3,3
+Karnataka,"Subbaiah Institute of Medical Sciences, Shimoga, Karnataka",M59PD5,GMPH,M.S. General Surgery,1,1
+Karnataka,"Subbaiah Institute of Medical Sciences, Shimoga, Karnataka",M59PD5,ME,M.S. General Surgery,2,2
+Karnataka,"Subbaiah Institute of Medical Sciences, Shimoga, Karnataka",M59PD6,ME,M.S. Obstetrics and Gynecology,2,2
+Karnataka,"Subbaiah Institute of Medical Sciences, Shimoga, Karnataka",M59PD6,OPN,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Subbaiah Institute of Medical Sciences, Shimoga, Karnataka",M59QC5,MNG,M.D. Radio Diagnosis,1,1
+Karnataka,"Subbaiah Institute of Medical Sciences, Shimoga, Karnataka",M59QD3,MNG,M.S. Orthopedics,1,1
+Karnataka,"Karwar Institute of Medical Sciences, Karwar",M60GA1,GM,M.D. Anatomy,1,1
+Karnataka,"Karwar Institute of Medical Sciences, Karwar",M60GB2,GM,M.D. Pathology,1,1
+Karnataka,"Karwar Institute of Medical Sciences, Karwar",M60GB3,3BG,M.D. Microbiology,1,1
+Karnataka,"Karwar Institute of Medical Sciences, Karwar",M60GB3,GM,M.D. Microbiology,1,1
+Karnataka,"Karwar Institute of Medical Sciences, Karwar",M60GB4,3BG,M.D. Community Medicine,1,1
+Karnataka,"Karwar Institute of Medical Sciences, Karwar",M60GB5,2AG,M.D. Forensic Medicine,1,1
+Karnataka,"Karwar Institute of Medical Sciences, Karwar",M60GC4,GM,M.D. General Medicine,1,1
+Karnataka,"Karwar Institute of Medical Sciences, Karwar",M60GD5,GM,M.S. General Surgery,1,1
+Karnataka,"Karwar Institute of Medical Sciences, Karwar",M60GD5,S1G,M.S. General Surgery,1,1
+Karnataka,"Karwar Institute of Medical Sciences, Karwar",M60GD6,3BG,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Kodagu Institute of Medical Sciences, Kodagu",M61GB1,GM,M.D. Pharmacology,1,1
+Karnataka,"Kodagu Institute of Medical Sciences, Kodagu",M61GC1,2BG,M.D. Dermatology,1,1
+Karnataka,"Kodagu Institute of Medical Sciences, Kodagu",M61GC3,S1G,M.D. Paediatrics,1,1
+Karnataka,"Kodagu Institute of Medical Sciences, Kodagu",M61GC6,S1G,M.D. Psychiatry,1,1
+Karnataka,"Kodagu Institute of Medical Sciences, Kodagu",M61GD3,2AG,M.S. Orthopedics,1,1
+Karnataka,"Kodagu Institute of Medical Sciences, Kodagu",M61GD3,GM,M.S. Orthopedics,1,1
+Karnataka,"Kodagu Institute of Medical Sciences, Kodagu",M61GD4,1H,M.D. Anaesthesia,1,1
+Karnataka,"Kodagu Institute of Medical Sciences, Kodagu",M61GD4,GM,M.D. Anaesthesia,1,1
+Karnataka,"Kodagu Institute of Medical Sciences, Kodagu",M61GD6,GM,M.S. Obstetrics and Gynecology,2,2
+Karnataka,"Chamrajanagar Institute of Medical Sciences, Karnataka",M62GB1,GMH,M.D. Pharmacology,1,1
+Karnataka,"Chamrajanagar Institute of Medical Sciences, Karnataka",M62GB3,GM,M.D. Microbiology,1,1
+Karnataka,"Chamrajanagar Institute of Medical Sciences, Karnataka",M62GB4,GM,M.D. Community Medicine,1,1
+Karnataka,"Chamrajanagar Institute of Medical Sciences, Karnataka",M62GB4,S2G,M.D. Community Medicine,1,1
+Karnataka,"Chamrajanagar Institute of Medical Sciences, Karnataka",M62GC3,GM,M.D. Paediatrics,1,1
+Karnataka,"Chamrajanagar Institute of Medical Sciences, Karnataka",M62GC4,2BG,M.D. General Medicine,1,1
+Karnataka,"Chamrajanagar Institute of Medical Sciences, Karnataka",M62GD1,1G,M.S. Opthalamology,1,1
+Karnataka,"Chamrajanagar Institute of Medical Sciences, Karnataka",M62GD3,GM,M.S. Orthopedics,1,1
+Karnataka,"Chamrajanagar Institute of Medical Sciences, Karnataka",M62GD4,GM,M.D. Anaesthesia,1,1
+Karnataka,"Chamrajanagar Institute of Medical Sciences, Karnataka",M62GD5,GM,M.S. General Surgery,1,1
+Karnataka,"Chamrajanagar Institute of Medical Sciences, Karnataka",M62GD5,S1G,M.S. General Surgery,1,1
+Karnataka,"Chamrajanagar Institute of Medical Sciences, Karnataka",M62GD6,3BG,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Chamrajanagar Institute of Medical Sciences, Karnataka",M62GD6,GM,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"East Point College of Medical Sciences & Research Centre, Bangalore",M63GC5,GM,M.D. Radio Diagnosis,1,1
+Karnataka,"East Point College of Medical Sciences & Research Centre, Bangalore",M63GD2,GM,M.S. ENT,1,1
+Karnataka,"East Point College of Medical Sciences & Research Centre, Bangalore",M63GD2,S1G,M.S. ENT,1,1
+Karnataka,"East Point College of Medical Sciences & Research Centre, Bangalore",M63GD3,2AH,M.S. Orthopedics,1,1
+Karnataka,"East Point College of Medical Sciences & Research Centre, Bangalore",M63GD4,GM,M.D. Anaesthesia,1,1
+Karnataka,"East Point College of Medical Sciences & Research Centre, Bangalore",M63GD4,S1G,M.D. Anaesthesia,1,1
+Karnataka,"East Point College of Medical Sciences & Research Centre, Bangalore",M63GD5,S1G,M.S. General Surgery,1,1
+Karnataka,"East Point College of Medical Sciences & Research Centre, Bangalore",M63PB2,GMPH,M.D. Pathology,1,1
+Karnataka,"East Point College of Medical Sciences & Research Centre, Bangalore",M63PC3,GMP,M.D. Paediatrics,1,1
+Karnataka,"East Point College of Medical Sciences & Research Centre, Bangalore",M63PC3,OPN,M.D. Paediatrics,1,1
+Karnataka,"East Point College of Medical Sciences & Research Centre, Bangalore",M63PC4,GMP,M.D. General Medicine,1,1
+Karnataka,"East Point College of Medical Sciences & Research Centre, Bangalore",M63PC6,GMP,M.D. Psychiatry,1,1
+Karnataka,"East Point College of Medical Sciences & Research Centre, Bangalore",M63PD1,GMP,M.S. Opthalamology,1,1
+Karnataka,"East Point College of Medical Sciences & Research Centre, Bangalore",M63PD3,GMP,M.S. Orthopedics,2,2
+Karnataka,"East Point College of Medical Sciences & Research Centre, Bangalore",M63PD4,GMP,M.D. Anaesthesia,1,1
+Karnataka,"East Point College of Medical Sciences & Research Centre, Bangalore",M63PD5,GMP,M.S. General Surgery,2,2
+Karnataka,"East Point College of Medical Sciences & Research Centre, Bangalore",M63PD5,OPN,M.S. General Surgery,1,1
+Karnataka,"East Point College of Medical Sciences & Research Centre, Bangalore",M63PD6,GMPH,M.S. Obstetrics and Gynecology,1,1
+Karnataka,Shri Atal Bihari Vajpayee Medical College & Research Institute,M64GC4,GM,M.D. General Medicine,1,1
+Karnataka,Shri Atal Bihari Vajpayee Medical College & Research Institute,M64GD3,1G,M.S. Orthopedics,1,1
+Karnataka,Shri Atal Bihari Vajpayee Medical College & Research Institute,M64GD5,2AG,M.S. General Surgery,1,1
+Karnataka,Shri Atal Bihari Vajpayee Medical College & Research Institute,M64GD5,GM,M.S. General Surgery,1,1
+Karnataka,Shri Atal Bihari Vajpayee Medical College & Research Institute,M64GD6,2BG,M.S. Obstetrics and Gynecology,1,1
+Karnataka,Shri Atal Bihari Vajpayee Medical College & Research Institute,M64GD6,GM,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Dr. Chandramma Dayananda Sagar Instt. of Medical Education & Research, Harohalli, Hubli",M65GB2,S2G,M.D. Pathology,1,1
+Karnataka,"Dr. Chandramma Dayananda Sagar Instt. of Medical Education & Research, Harohalli, Hubli",M65GB4,GM,M.D. Community Medicine,1,1
+Karnataka,"Dr. Chandramma Dayananda Sagar Instt. of Medical Education & Research, Harohalli, Hubli",M65GC1,GM,M.D. Dermatology,1,1
+Karnataka,"Dr. Chandramma Dayananda Sagar Instt. of Medical Education & Research, Harohalli, Hubli",M65GC3,2BH,M.D. Paediatrics,1,1
+Karnataka,"Dr. Chandramma Dayananda Sagar Instt. of Medical Education & Research, Harohalli, Hubli",M65GC5,3BG,M.D. Radio Diagnosis,1,1
+Karnataka,"Dr. Chandramma Dayananda Sagar Instt. of Medical Education & Research, Harohalli, Hubli",M65GD1,STG,M.S. Opthalamology,1,1
+Karnataka,"Dr. Chandramma Dayananda Sagar Instt. of Medical Education & Research, Harohalli, Hubli",M65GD2,GM,M.S. ENT,1,1
+Karnataka,"Dr. Chandramma Dayananda Sagar Instt. of Medical Education & Research, Harohalli, Hubli",M65GD4,GM,M.D. Anaesthesia,1,1
+Karnataka,"Dr. Chandramma Dayananda Sagar Instt. of Medical Education & Research, Harohalli, Hubli",M65GD6,GMH,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Dr. Chandramma Dayananda Sagar Instt. of Medical Education & Research, Harohalli, Hubli",M65PB2,GMP,M.D. Pathology,1,1
+Karnataka,"Dr. Chandramma Dayananda Sagar Instt. of Medical Education & Research, Harohalli, Hubli",M65PB2,OPN,M.D. Pathology,1,1
+Karnataka,"Dr. Chandramma Dayananda Sagar Instt. of Medical Education & Research, Harohalli, Hubli",M65PC3,OPN,M.D. Paediatrics,1,1
+Karnataka,"Dr. Chandramma Dayananda Sagar Instt. of Medical Education & Research, Harohalli, Hubli",M65PC4,GMP,M.D. General Medicine,1,1
+Karnataka,"Dr. Chandramma Dayananda Sagar Instt. of Medical Education & Research, Harohalli, Hubli",M65PD3,OPN,M.S. Orthopedics,1,1
+Karnataka,"Dr. Chandramma Dayananda Sagar Instt. of Medical Education & Research, Harohalli, Hubli",M65PD6,GMPH,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Chikkamagaluru Institute of Medical Sciences, Chikkamagaluru",M66GA3,2AG,M.D. Biochemistry,1,1
+Karnataka,"Chikkamagaluru Institute of Medical Sciences, Chikkamagaluru",M66GA3,GM,M.D. Biochemistry,1,1
+Karnataka,Nandi Medical College and Research Institute Chikkaballapura (Chikkaballapura Institute of Medical Sciences Chikkaballapura ),M67GB2,GM,M.D. Pathology,1,1
+Karnataka,Nandi Medical College and Research Institute Chikkaballapura (Chikkaballapura Institute of Medical Sciences Chikkaballapura ),M67GD3,GM,M.S. Orthopedics,1,1
+Karnataka,Nandi Medical College and Research Institute Chikkaballapura (Chikkaballapura Institute of Medical Sciences Chikkaballapura ),M67GD5,S4G,M.S. General Surgery,1,1
+Karnataka,"Haveri Institute of Medical Sciences, Haveri",M68GD6,2AG,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Siddaganga Medical College and Research Institute, Tumakuru",M69GA3,GM,M.D. Biochemistry,1,1
+Karnataka,"Siddaganga Medical College and Research Institute, Tumakuru",M69GB1,GM,M.D. Pharmacology,1,1
+Karnataka,"Siddaganga Medical College and Research Institute, Tumakuru",M69GB2,GM,M.D. Pathology,1,1
+Karnataka,"Siddaganga Medical College and Research Institute, Tumakuru",M69GC1,GM,M.D. Dermatology,1,1
+Karnataka,"Siddaganga Medical College and Research Institute, Tumakuru",M69GC3,GM,M.D. Paediatrics,1,1
+Karnataka,"Siddaganga Medical College and Research Institute, Tumakuru",M69GC4,PGM,M.D. General Medicine,1,1
+Karnataka,"Siddaganga Medical College and Research Institute, Tumakuru",M69GC7,GM,M.D. Respiratory Medicine,1,1
+Karnataka,"Siddaganga Medical College and Research Institute, Tumakuru",M69GD2,GM,M.S. ENT,1,1
+Karnataka,"Siddaganga Medical College and Research Institute, Tumakuru",M69GD4,GM,M.D. Anaesthesia,1,1
+Karnataka,"Siddaganga Medical College and Research Institute, Tumakuru",M69GD6,GM,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Siddaganga Medical College and Research Institute, Tumakuru",M69PC3,GMP,M.D. Paediatrics,1,1
+Karnataka,"Siddaganga Medical College and Research Institute, Tumakuru",M69PC3,OPN,M.D. Paediatrics,1,1
+Karnataka,"Siddaganga Medical College and Research Institute, Tumakuru",M69PC4,OPN,M.D. General Medicine,1,1
+Karnataka,"Siddaganga Medical College and Research Institute, Tumakuru",M69PC5,GMPH,M.D. Radio Diagnosis,1,1
+Karnataka,"Siddaganga Medical College and Research Institute, Tumakuru",M69PC6,GMP,M.D. Psychiatry,1,1
+Karnataka,"Siddaganga Medical College and Research Institute, Tumakuru",M69PC7,OPN,M.D. Respiratory Medicine,1,1
+Karnataka,"Siddaganga Medical College and Research Institute, Tumakuru",M69PD2,GMP,M.S. ENT,1,1
+Karnataka,"Siddaganga Medical College and Research Institute, Tumakuru",M69PD3,OPN,M.S. Orthopedics,1,1
+Karnataka,"Siddaganga Medical College and Research Institute, Tumakuru",M69PD5,GMP,M.S. General Surgery,1,1
+Karnataka,"Siddaganga Medical College and Research Institute, Tumakuru",M69PD6,GMPH,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Siddaganga Medical College and Research Institute, Tumakuru",M69QB2,MNG,M.D. Pathology,1,1
+Karnataka,"Siddaganga Medical College and Research Institute, Tumakuru",M69QB5,MNG,M.D. Forensic Medicine,1,1
+Karnataka,"Siddaganga Medical College and Research Institute, Tumakuru",M69QC6,MNG,M.D. Psychiatry,1,1
+Karnataka,Sri Chamundeshwari Medical College Hospital & Research Institute,M70GB4,GM,M.D. Community Medicine,1,1
+Karnataka,Sri Chamundeshwari Medical College Hospital & Research Institute,M70PB2,GMPH,M.D. Pathology,1,1
+Karnataka,Sri Chamundeshwari Medical College Hospital & Research Institute,M70PB4,GMP,M.D. Community Medicine,1,1
+Karnataka,Sri Chamundeshwari Medical College Hospital & Research Institute,M70PD1,GMPH,M.S. Opthalamology,1,1
+Karnataka,Sri Chamundeshwari Medical College Hospital & Research Institute,M70PD2,MA,M.S. ENT,1,1
+Karnataka,Sri Chamundeshwari Medical College Hospital & Research Institute,M70PD4,MA,M.D. Anaesthesia,1,1
+Karnataka,Sri Chamundeshwari Medical College Hospital & Research Institute,M70QC4,MNG,M.D. General Medicine,1,1
+Karnataka,Sri Chamundeshwari Medical College Hospital & Research Institute,M70QD3,MNG,M.S. Orthopedics,1,1
+Karnataka,"Sri Madhusudan Sai Institute of Medical Sciences & Research, Chikballapur",M71GB2,S3G,M.D. Pathology,1,1
+Karnataka,"Sri Madhusudan Sai Institute of Medical Sciences & Research, Chikballapur",M71GD1,2AG,M.S. Opthalamology,1,1
+Karnataka,"Sri Madhusudan Sai Institute of Medical Sciences & Research, Chikballapur",M71GD3,S2G,M.S. Orthopedics,1,1
+Karnataka,"Sri Madhusudan Sai Institute of Medical Sciences & Research, Chikballapur",M71GD4,2BG,M.D. Anaesthesia,1,1
+Karnataka,"Sri Madhusudan Sai Institute of Medical Sciences & Research, Chikballapur",M71GD5,S1G,M.S. General Surgery,1,1
+Karnataka,"Sri Madhusudan Sai Institute of Medical Sciences & Research, Chikballapur",M71GD6,GM,M.S. Obstetrics and Gynecology,1,1
+Karnataka,"Sri Madhusudan Sai Institute of Medical Sciences & Research, Chikballapur",M71PB2,GMP,M.D. Pathology,1,1
+Karnataka,"Sri Madhusudan Sai Institute of Medical Sciences & Research, Chikballapur",M71PB4,OPN,M.D. Community Medicine,1,1

@@ -1,7 +1,7 @@
 {
   "datasetVersion": "1.0.0",
   "source": "Andra Mng Quota.json",
-  "retrievedAt": "2026-11-23T06:49:06.748Z",
+  "retrievedAt": "2026-11-23T11:39:36.731Z",
   "recordCount": 702,
   "historicalYears": [
     2024,
@@ -13,5 +13,5 @@
     3,
     4
   ],
-  "generatedAt": "2026-11-23T06:49:06.749Z"
+  "generatedAt": "2026-11-23T11:39:36.732Z"
 }
