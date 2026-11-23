@@ -1,0 +1,5125 @@
+[
+  {
+    "optionId": 442287,
+    "instituteId": 3420,
+    "courseId": 32,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "AL-FALAH UNIVERSITY FARIDABAD",
+    "programRaw": "MD - Anaesthesiology",
+    "totalSeats": 3,
+    "categorySeats": {
+      "8": 3
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 450200,
+    "instituteId": 3420,
+    "courseId": 32,
+    "quotaId": 173,
+    "instituteCode": "",
+    "instituteName": "AL-FALAH UNIVERSITY FARIDABAD",
+    "programRaw": "MD - Anaesthesiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "20": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - NRI Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 442346,
+    "instituteId": 3420,
+    "courseId": 32,
+    "quotaId": 341,
+    "instituteCode": "",
+    "instituteName": "AL-FALAH UNIVERSITY FARIDABAD",
+    "programRaw": "MD - Anaesthesiology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "26": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Minority Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 506127,
+    "instituteId": 3420,
+    "courseId": 34,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "AL-FALAH UNIVERSITY FARIDABAD",
+    "programRaw": "MD - Anatomy",
+    "totalSeats": 3,
+    "categorySeats": {
+      "8": 3
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882790,
+    "instituteId": 3420,
+    "courseId": 34,
+    "quotaId": 173,
+    "instituteCode": "",
+    "instituteName": "AL-FALAH UNIVERSITY FARIDABAD",
+    "programRaw": "MD - Anatomy",
+    "totalSeats": 1,
+    "categorySeats": {
+      "20": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - NRI Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882791,
+    "instituteId": 3420,
+    "courseId": 34,
+    "quotaId": 341,
+    "instituteCode": "",
+    "instituteName": "AL-FALAH UNIVERSITY FARIDABAD",
+    "programRaw": "MD - Anatomy",
+    "totalSeats": 2,
+    "categorySeats": {
+      "26": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Minority Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882792,
+    "instituteId": 3420,
+    "courseId": 37,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "AL-FALAH UNIVERSITY FARIDABAD",
+    "programRaw": "MD - Biochemistry",
+    "totalSeats": 3,
+    "categorySeats": {
+      "8": 3
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882793,
+    "instituteId": 3420,
+    "courseId": 37,
+    "quotaId": 341,
+    "instituteCode": "",
+    "instituteName": "AL-FALAH UNIVERSITY FARIDABAD",
+    "programRaw": "MD - Biochemistry",
+    "totalSeats": 2,
+    "categorySeats": {
+      "26": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Minority Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 450133,
+    "instituteId": 3420,
+    "courseId": 63,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "AL-FALAH UNIVERSITY FARIDABAD",
+    "programRaw": "MD - Community Medicine",
+    "totalSeats": 4,
+    "categorySeats": {
+      "8": 4
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882794,
+    "instituteId": 3420,
+    "courseId": 63,
+    "quotaId": 173,
+    "instituteCode": "",
+    "instituteName": "AL-FALAH UNIVERSITY FARIDABAD",
+    "programRaw": "MD - Community Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "20": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - NRI Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882795,
+    "instituteId": 3420,
+    "courseId": 63,
+    "quotaId": 341,
+    "instituteCode": "",
+    "instituteName": "AL-FALAH UNIVERSITY FARIDABAD",
+    "programRaw": "MD - Community Medicine",
+    "totalSeats": 2,
+    "categorySeats": {
+      "26": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Minority Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 442310,
+    "instituteId": 3420,
+    "courseId": 42,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "AL-FALAH UNIVERSITY FARIDABAD",
+    "programRaw": "MD - Dermatology, Venereology & Leprosy",
+    "totalSeats": 2,
+    "categorySeats": {
+      "8": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 442375,
+    "instituteId": 3420,
+    "courseId": 42,
+    "quotaId": 341,
+    "instituteCode": "",
+    "instituteName": "AL-FALAH UNIVERSITY FARIDABAD",
+    "programRaw": "MD - Dermatology, Venereology & Leprosy",
+    "totalSeats": 1,
+    "categorySeats": {
+      "26": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Minority Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 442348,
+    "instituteId": 3420,
+    "courseId": 46,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "AL-FALAH UNIVERSITY FARIDABAD",
+    "programRaw": "MD - General Medicine",
+    "totalSeats": 4,
+    "categorySeats": {
+      "8": 4
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 501127,
+    "instituteId": 3420,
+    "courseId": 46,
+    "quotaId": 173,
+    "instituteCode": "",
+    "instituteName": "AL-FALAH UNIVERSITY FARIDABAD",
+    "programRaw": "MD - General Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "20": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - NRI Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 442320,
+    "instituteId": 3420,
+    "courseId": 46,
+    "quotaId": 341,
+    "instituteCode": "",
+    "instituteName": "AL-FALAH UNIVERSITY FARIDABAD",
+    "programRaw": "MD - General Medicine",
+    "totalSeats": 2,
+    "categorySeats": {
+      "26": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Minority Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 450158,
+    "instituteId": 3420,
+    "courseId": 51,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "AL-FALAH UNIVERSITY FARIDABAD",
+    "programRaw": "MD - Microbiology",
+    "totalSeats": 3,
+    "categorySeats": {
+      "8": 3
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882796,
+    "instituteId": 3420,
+    "courseId": 51,
+    "quotaId": 341,
+    "instituteCode": "",
+    "instituteName": "AL-FALAH UNIVERSITY FARIDABAD",
+    "programRaw": "MD - Microbiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "26": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Minority Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882797,
+    "instituteId": 3420,
+    "courseId": 53,
+    "quotaId": 173,
+    "instituteCode": "",
+    "instituteName": "AL-FALAH UNIVERSITY FARIDABAD",
+    "programRaw": "MD - Paediatric Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "20": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - NRI Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 442285,
+    "instituteId": 3420,
+    "courseId": 53,
+    "quotaId": 341,
+    "instituteCode": "",
+    "instituteName": "AL-FALAH UNIVERSITY FARIDABAD",
+    "programRaw": "MD - Paediatric Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "26": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Minority Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 442266,
+    "instituteId": 3420,
+    "courseId": 55,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "AL-FALAH UNIVERSITY FARIDABAD",
+    "programRaw": "MD - Pathology",
+    "totalSeats": 4,
+    "categorySeats": {
+      "8": 4
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 505171,
+    "instituteId": 3420,
+    "courseId": 55,
+    "quotaId": 341,
+    "instituteCode": "",
+    "instituteName": "AL-FALAH UNIVERSITY FARIDABAD",
+    "programRaw": "MD - Pathology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "26": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Minority Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882798,
+    "instituteId": 3420,
+    "courseId": 59,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "AL-FALAH UNIVERSITY FARIDABAD",
+    "programRaw": "MD - Physiology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "8": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882799,
+    "instituteId": 3420,
+    "courseId": 59,
+    "quotaId": 173,
+    "instituteCode": "",
+    "instituteName": "AL-FALAH UNIVERSITY FARIDABAD",
+    "programRaw": "MD - Physiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "20": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - NRI Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882800,
+    "instituteId": 3420,
+    "courseId": 59,
+    "quotaId": 341,
+    "instituteCode": "",
+    "instituteName": "AL-FALAH UNIVERSITY FARIDABAD",
+    "programRaw": "MD - Physiology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "26": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Minority Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 442316,
+    "instituteId": 3420,
+    "courseId": 70,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "AL-FALAH UNIVERSITY FARIDABAD",
+    "programRaw": "MS - Obstetrics & Gynecology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "8": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882801,
+    "instituteId": 1331,
+    "courseId": 32,
+    "quotaId": 173,
+    "instituteCode": "",
+    "instituteName": "Adesh Medical College, Kurukshetra",
+    "programRaw": "MD - Anaesthesiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "20": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - NRI Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382557,
+    "instituteId": 1331,
+    "courseId": 32,
+    "quotaId": 54,
+    "instituteCode": "",
+    "instituteName": "Adesh Medical College, Kurukshetra",
+    "programRaw": "MD - Anaesthesiology",
+    "totalSeats": 3,
+    "categorySeats": {
+      "39": 1,
+      "28": 1,
+      "47": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 442372,
+    "instituteId": 1331,
+    "courseId": 63,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "Adesh Medical College, Kurukshetra",
+    "programRaw": "MD - Community Medicine",
+    "totalSeats": 3,
+    "categorySeats": {
+      "8": 3
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382567,
+    "instituteId": 1331,
+    "courseId": 63,
+    "quotaId": 54,
+    "instituteCode": "",
+    "instituteName": "Adesh Medical College, Kurukshetra",
+    "programRaw": "MD - Community Medicine",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "22": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382561,
+    "instituteId": 1331,
+    "courseId": 42,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "Adesh Medical College, Kurukshetra",
+    "programRaw": "MD - Dermatology, Venereology & Leprosy",
+    "totalSeats": 1,
+    "categorySeats": {
+      "8": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382563,
+    "instituteId": 1331,
+    "courseId": 46,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "Adesh Medical College, Kurukshetra",
+    "programRaw": "MD - General Medicine",
+    "totalSeats": 3,
+    "categorySeats": {
+      "8": 3
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 429297,
+    "instituteId": 1331,
+    "courseId": 51,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "Adesh Medical College, Kurukshetra",
+    "programRaw": "MD - Microbiology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "8": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882806,
+    "instituteId": 1331,
+    "courseId": 51,
+    "quotaId": 173,
+    "instituteCode": "",
+    "instituteName": "Adesh Medical College, Kurukshetra",
+    "programRaw": "MD - Microbiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "20": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - NRI Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382564,
+    "instituteId": 1331,
+    "courseId": 51,
+    "quotaId": 54,
+    "instituteCode": "",
+    "instituteName": "Adesh Medical College, Kurukshetra",
+    "programRaw": "MD - Microbiology",
+    "totalSeats": 3,
+    "categorySeats": {
+      "2": 1,
+      "4": 1,
+      "25": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 442273,
+    "instituteId": 1331,
+    "courseId": 55,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "Adesh Medical College, Kurukshetra",
+    "programRaw": "MD - Pathology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "8": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 450168,
+    "instituteId": 1331,
+    "courseId": 55,
+    "quotaId": 54,
+    "instituteCode": "",
+    "instituteName": "Adesh Medical College, Kurukshetra",
+    "programRaw": "MD - Pathology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "7": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 501090,
+    "instituteId": 1331,
+    "courseId": 55,
+    "quotaId": 173,
+    "instituteCode": "",
+    "instituteName": "Adesh Medical College, Kurukshetra",
+    "programRaw": "MD - Pathology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "20": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - NRI Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 429302,
+    "instituteId": 1331,
+    "courseId": 60,
+    "quotaId": 54,
+    "instituteCode": "",
+    "instituteName": "Adesh Medical College, Kurukshetra",
+    "programRaw": "MD - Psychiatry",
+    "totalSeats": 1,
+    "categorySeats": {
+      "5": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 429305,
+    "instituteId": 1331,
+    "courseId": 62,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "Adesh Medical College, Kurukshetra",
+    "programRaw": "MD - Radio Diagnosis",
+    "totalSeats": 2,
+    "categorySeats": {
+      "8": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 516703,
+    "instituteId": 1331,
+    "courseId": 62,
+    "quotaId": 54,
+    "instituteCode": "",
+    "instituteName": "Adesh Medical College, Kurukshetra",
+    "programRaw": "MD - Radio Diagnosis",
+    "totalSeats": 1,
+    "categorySeats": {
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382570,
+    "instituteId": 1331,
+    "courseId": 67,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "Adesh Medical College, Kurukshetra",
+    "programRaw": "MD - Respiratory Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "8": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 429307,
+    "instituteId": 1331,
+    "courseId": 67,
+    "quotaId": 54,
+    "instituteCode": "",
+    "instituteName": "Adesh Medical College, Kurukshetra",
+    "programRaw": "MD - Respiratory Medicine",
+    "totalSeats": 2,
+    "categorySeats": {
+      "2": 1,
+      "11": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382573,
+    "instituteId": 1331,
+    "courseId": 69,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "Adesh Medical College, Kurukshetra",
+    "programRaw": "MS - General Surgery",
+    "totalSeats": 3,
+    "categorySeats": {
+      "8": 3
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 429308,
+    "instituteId": 1331,
+    "courseId": 69,
+    "quotaId": 54,
+    "instituteCode": "",
+    "instituteName": "Adesh Medical College, Kurukshetra",
+    "programRaw": "MS - General Surgery",
+    "totalSeats": 2,
+    "categorySeats": {
+      "27": 1,
+      "16": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382577,
+    "instituteId": 1331,
+    "courseId": 70,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "Adesh Medical College, Kurukshetra",
+    "programRaw": "MS - Obstetrics & Gynecology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "8": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 501092,
+    "instituteId": 1331,
+    "courseId": 70,
+    "quotaId": 54,
+    "instituteCode": "",
+    "instituteName": "Adesh Medical College, Kurukshetra",
+    "programRaw": "MS - Obstetrics & Gynecology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "2": 1,
+      "18": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382580,
+    "instituteId": 1331,
+    "courseId": 71,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "Adesh Medical College, Kurukshetra",
+    "programRaw": "MS - Ophthalmology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "8": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382579,
+    "instituteId": 1331,
+    "courseId": 71,
+    "quotaId": 54,
+    "instituteCode": "",
+    "instituteName": "Adesh Medical College, Kurukshetra",
+    "programRaw": "MS - Ophthalmology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "7": 1,
+      "22": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382582,
+    "instituteId": 1331,
+    "courseId": 72,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "Adesh Medical College, Kurukshetra",
+    "programRaw": "MS - Orthopaedics",
+    "totalSeats": 3,
+    "categorySeats": {
+      "8": 3
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 516707,
+    "instituteId": 1331,
+    "courseId": 72,
+    "quotaId": 54,
+    "instituteCode": "",
+    "instituteName": "Adesh Medical College, Kurukshetra",
+    "programRaw": "MS - Orthopaedics",
+    "totalSeats": 3,
+    "categorySeats": {
+      "1": 2,
+      "10": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382572,
+    "instituteId": 1331,
+    "courseId": 68,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "Adesh Medical College, Kurukshetra",
+    "programRaw": "MS - Otorhinolaryngology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "8": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 516704,
+    "instituteId": 1331,
+    "courseId": 68,
+    "quotaId": 173,
+    "instituteCode": "",
+    "instituteName": "Adesh Medical College, Kurukshetra",
+    "programRaw": "MS - Otorhinolaryngology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "20": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - NRI Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 429349,
+    "instituteId": 3159,
+    "courseId": 149,
+    "quotaId": 171,
+    "instituteCode": "",
+    "instituteName": "Al-Aafia Civil Hospital, Mandikhera Distrt Nuh(Mewat) Haryana",
+    "programRaw": "Post MBBS Diploma - Obstetrics and Gynaecology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "27": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana DNB Inservice Seats",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 429250,
+    "instituteId": 93,
+    "courseId": 34,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "Bhagat Phool Singh GMC",
+    "programRaw": "MD - Anatomy",
+    "totalSeats": 1,
+    "categorySeats": {
+      "18": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382519,
+    "instituteId": 93,
+    "courseId": 37,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "Bhagat Phool Singh GMC",
+    "programRaw": "MD - Biochemistry",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882824,
+    "instituteId": 93,
+    "courseId": 37,
+    "quotaId": 52,
+    "instituteCode": "",
+    "instituteName": "Bhagat Phool Singh GMC",
+    "programRaw": "MD - Biochemistry",
+    "totalSeats": 1,
+    "categorySeats": {
+      "30": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota - Institutional Preference",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 404226,
+    "instituteId": 93,
+    "courseId": 63,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "Bhagat Phool Singh GMC",
+    "programRaw": "MD - Community Medicine",
+    "totalSeats": 2,
+    "categorySeats": {
+      "2": 1,
+      "3": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882825,
+    "instituteId": 93,
+    "courseId": 45,
+    "quotaId": 52,
+    "instituteCode": "",
+    "instituteName": "Bhagat Phool Singh GMC",
+    "programRaw": "MD - Forensic Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "7": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota - Institutional Preference",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 516674,
+    "instituteId": 93,
+    "courseId": 55,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "Bhagat Phool Singh GMC",
+    "programRaw": "MD - Pathology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "3": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382522,
+    "instituteId": 93,
+    "courseId": 55,
+    "quotaId": 52,
+    "instituteCode": "",
+    "instituteName": "Bhagat Phool Singh GMC",
+    "programRaw": "MD - Pathology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "21": 1,
+      "19": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota - Institutional Preference",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 404223,
+    "instituteId": 93,
+    "courseId": 57,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "Bhagat Phool Singh GMC",
+    "programRaw": "MD - Pharmacology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "2": 1,
+      "37": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382526,
+    "instituteId": 93,
+    "courseId": 59,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "Bhagat Phool Singh GMC",
+    "programRaw": "MD - Physiology",
+    "totalSeats": 3,
+    "categorySeats": {
+      "1": 1,
+      "15": 1,
+      "3": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882831,
+    "instituteId": 93,
+    "courseId": 77,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "Bhagat Phool Singh GMC",
+    "programRaw": "Post MBBS DNB - Anaesthesiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "15": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882832,
+    "instituteId": 93,
+    "courseId": 93,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "Bhagat Phool Singh GMC",
+    "programRaw": "Post MBBS DNB - Ophthalmology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882833,
+    "instituteId": 93,
+    "courseId": 151,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "Bhagat Phool Singh GMC",
+    "programRaw": "Post MBBS Diploma - Paediatrics",
+    "totalSeats": 1,
+    "categorySeats": {
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 429323,
+    "instituteId": 1388,
+    "courseId": 150,
+    "quotaId": 171,
+    "instituteCode": "",
+    "instituteName": "Civil Hospital Ambala Cantt, Ambala, Haryana",
+    "programRaw": "Post MBBS Diploma - Ophthalmology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana DNB Inservice Seats",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382531,
+    "instituteId": 589,
+    "courseId": 149,
+    "quotaId": 171,
+    "instituteCode": "",
+    "instituteName": "Civil Hospital Faridabad Haryana",
+    "programRaw": "Post MBBS Diploma - Obstetrics and Gynaecology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "5": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana DNB Inservice Seats",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882835,
+    "instituteId": 589,
+    "courseId": 150,
+    "quotaId": 171,
+    "instituteCode": "",
+    "instituteName": "Civil Hospital Faridabad Haryana",
+    "programRaw": "Post MBBS Diploma - Ophthalmology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana DNB Inservice Seats",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 521277,
+    "instituteId": 589,
+    "courseId": 151,
+    "quotaId": 171,
+    "instituteCode": "",
+    "instituteName": "Civil Hospital Faridabad Haryana",
+    "programRaw": "Post MBBS Diploma - Paediatrics",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana DNB Inservice Seats",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382529,
+    "instituteId": 588,
+    "courseId": 150,
+    "quotaId": 171,
+    "instituteCode": "",
+    "instituteName": "Civil Hospital, Bahadurgarh, Jhajjar, Haryana",
+    "programRaw": "Post MBBS Diploma - Ophthalmology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana DNB Inservice Seats",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 501126,
+    "instituteId": 3062,
+    "courseId": 150,
+    "quotaId": 171,
+    "instituteCode": "",
+    "instituteName": "Civil Hospital, Gurugram, Haryana",
+    "programRaw": "Post MBBS Diploma - Ophthalmology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "15": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana DNB Inservice Seats",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 451256,
+    "instituteId": 3061,
+    "courseId": 150,
+    "quotaId": 171,
+    "instituteCode": "",
+    "instituteName": "Civil Hospital, Palwal, Haryana",
+    "programRaw": "Post MBBS Diploma - Ophthalmology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana DNB Inservice Seats",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 525309,
+    "instituteId": 590,
+    "courseId": 149,
+    "quotaId": 171,
+    "instituteCode": "",
+    "instituteName": "Civil Hospital, Rohtak, Haryana",
+    "programRaw": "Post MBBS Diploma - Obstetrics and Gynaecology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "6": 1,
+      "5": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana DNB Inservice Seats",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 429267,
+    "instituteId": 611,
+    "courseId": 148,
+    "quotaId": 171,
+    "instituteCode": "",
+    "instituteName": "District Civil Hospital Maharaja Agarsen Hisar, Haryana",
+    "programRaw": "Post MBBS Diploma - Family Medicine",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana DNB Inservice Seats",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382534,
+    "instituteId": 611,
+    "courseId": 147,
+    "quotaId": 171,
+    "instituteCode": "",
+    "instituteName": "District Civil Hospital Maharaja Agarsen Hisar, Haryana",
+    "programRaw": "Post MBBS Diploma - Otorhinolaryngology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "42": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana DNB Inservice Seats",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882840,
+    "instituteId": 610,
+    "courseId": 147,
+    "quotaId": 171,
+    "instituteCode": "",
+    "instituteName": "District Civil Hospital Rewari, Haryana",
+    "programRaw": "Post MBBS Diploma - Otorhinolaryngology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana DNB Inservice Seats",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 501074,
+    "instituteId": 610,
+    "courseId": 153,
+    "quotaId": 171,
+    "instituteCode": "",
+    "instituteName": "District Civil Hospital Rewari, Haryana",
+    "programRaw": "Post MBBS Diploma - Tuberculosis & Chest Disease",
+    "totalSeats": 1,
+    "categorySeats": {
+      "15": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana DNB Inservice Seats",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 501103,
+    "instituteId": 1937,
+    "courseId": 32,
+    "quotaId": 52,
+    "instituteCode": "",
+    "instituteName": "ESIC, Faridabad",
+    "programRaw": "MD - Anaesthesiology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "4": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota - Institutional Preference",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 429328,
+    "instituteId": 1937,
+    "courseId": 37,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "ESIC, Faridabad",
+    "programRaw": "MD - Biochemistry",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "17": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 516715,
+    "instituteId": 1937,
+    "courseId": 43,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "ESIC, Faridabad",
+    "programRaw": "MD - Emergency Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 446241,
+    "instituteId": 1937,
+    "courseId": 46,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "ESIC, Faridabad",
+    "programRaw": "MD - General Medicine",
+    "totalSeats": 3,
+    "categorySeats": {
+      "1": 1,
+      "6": 1,
+      "11": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882845,
+    "instituteId": 1937,
+    "courseId": 49,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "ESIC, Faridabad",
+    "programRaw": "MD - Immuno Haematology & Blood Transfusion",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382614,
+    "instituteId": 1937,
+    "courseId": 51,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "ESIC, Faridabad",
+    "programRaw": "MD - Microbiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "18": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 516721,
+    "instituteId": 1937,
+    "courseId": 53,
+    "quotaId": 52,
+    "instituteCode": "",
+    "instituteName": "ESIC, Faridabad",
+    "programRaw": "MD - Paediatric Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota - Institutional Preference",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 516723,
+    "instituteId": 1937,
+    "courseId": 55,
+    "quotaId": 52,
+    "instituteCode": "",
+    "instituteName": "ESIC, Faridabad",
+    "programRaw": "MD - Pathology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "14": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota - Institutional Preference",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 446233,
+    "instituteId": 1937,
+    "courseId": 58,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "ESIC, Faridabad",
+    "programRaw": "MD - Physical Medicine Rehabilitation",
+    "totalSeats": 1,
+    "categorySeats": {
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 450150,
+    "instituteId": 1937,
+    "courseId": 59,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "ESIC, Faridabad",
+    "programRaw": "MD - Physiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 501117,
+    "instituteId": 1937,
+    "courseId": 67,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "ESIC, Faridabad",
+    "programRaw": "MD - Respiratory Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "5": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 446237,
+    "instituteId": 1937,
+    "courseId": 69,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "ESIC, Faridabad",
+    "programRaw": "MS - General Surgery",
+    "totalSeats": 2,
+    "categorySeats": {
+      "25": 1,
+      "45": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 501119,
+    "instituteId": 1937,
+    "courseId": 70,
+    "quotaId": 52,
+    "instituteCode": "",
+    "instituteName": "ESIC, Faridabad",
+    "programRaw": "MS - Obstetrics & Gynecology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota - Institutional Preference",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382627,
+    "instituteId": 1937,
+    "courseId": 70,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "ESIC, Faridabad",
+    "programRaw": "MS - Obstetrics & Gynecology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "43": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 501123,
+    "instituteId": 1937,
+    "courseId": 72,
+    "quotaId": 52,
+    "instituteCode": "",
+    "instituteName": "ESIC, Faridabad",
+    "programRaw": "MS - Orthopaedics",
+    "totalSeats": 1,
+    "categorySeats": {
+      "12": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota - Institutional Preference",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 516729,
+    "instituteId": 1937,
+    "courseId": 68,
+    "quotaId": 52,
+    "instituteCode": "",
+    "instituteName": "ESIC, Faridabad",
+    "programRaw": "MS - Otorhinolaryngology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota - Institutional Preference",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 429270,
+    "instituteId": 715,
+    "courseId": 92,
+    "quotaId": 171,
+    "instituteCode": "",
+    "instituteName": "General Hospital, Panchkula, Haryana",
+    "programRaw": "Post MBBS DNB - Obstetrics & Gynecology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "15": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana DNB Inservice Seats",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 516689,
+    "instituteId": 715,
+    "courseId": 98,
+    "quotaId": 171,
+    "instituteCode": "",
+    "instituteName": "General Hospital, Panchkula, Haryana",
+    "programRaw": "Post MBBS DNB - Pathology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana DNB Inservice Seats",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 525156,
+    "instituteId": 715,
+    "courseId": 87,
+    "quotaId": 171,
+    "instituteCode": "",
+    "instituteName": "General Hospital, Panchkula, Haryana",
+    "programRaw": "Post MBBS DNB- Hospital Administration",
+    "totalSeats": 1,
+    "categorySeats": {
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana DNB Inservice Seats",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 429274,
+    "instituteId": 715,
+    "courseId": 146,
+    "quotaId": 171,
+    "instituteCode": "",
+    "instituteName": "General Hospital, Panchkula, Haryana",
+    "programRaw": "Post MBBS Diploma - Anaesthesiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "5": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana DNB Inservice Seats",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 429276,
+    "instituteId": 715,
+    "courseId": 148,
+    "quotaId": 171,
+    "instituteCode": "",
+    "instituteName": "General Hospital, Panchkula, Haryana",
+    "programRaw": "Post MBBS Diploma - Family Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana DNB Inservice Seats",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382546,
+    "instituteId": 715,
+    "courseId": 149,
+    "quotaId": 171,
+    "instituteCode": "",
+    "instituteName": "General Hospital, Panchkula, Haryana",
+    "programRaw": "Post MBBS Diploma - Obstetrics and Gynaecology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "11": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana DNB Inservice Seats",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 429278,
+    "instituteId": 715,
+    "courseId": 150,
+    "quotaId": 171,
+    "instituteCode": "",
+    "instituteName": "General Hospital, Panchkula, Haryana",
+    "programRaw": "Post MBBS Diploma - Ophthalmology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana DNB Inservice Seats",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 501077,
+    "instituteId": 715,
+    "courseId": 153,
+    "quotaId": 171,
+    "instituteCode": "",
+    "instituteName": "General Hospital, Panchkula, Haryana",
+    "programRaw": "Post MBBS Diploma - Tuberculosis & Chest Disease",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana DNB Inservice Seats",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 501102,
+    "instituteId": 1392,
+    "courseId": 149,
+    "quotaId": 171,
+    "instituteCode": "",
+    "instituteName": "General Hospital, Panipat, Haryana",
+    "programRaw": "Post MBBS Diploma - Obstetrics and Gynaecology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana DNB Inservice Seats",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382550,
+    "instituteId": 1330,
+    "courseId": 34,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "KCGMC, Karnal",
+    "programRaw": "MD - Anatomy",
+    "totalSeats": 2,
+    "categorySeats": {
+      "11": 1,
+      "10": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 442290,
+    "instituteId": 1330,
+    "courseId": 37,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "KCGMC, Karnal",
+    "programRaw": "MD - Biochemistry",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 429290,
+    "instituteId": 1330,
+    "courseId": 37,
+    "quotaId": 52,
+    "instituteCode": "",
+    "instituteName": "KCGMC, Karnal",
+    "programRaw": "MD - Biochemistry",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota - Institutional Preference",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 451258,
+    "instituteId": 1330,
+    "courseId": 45,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "KCGMC, Karnal",
+    "programRaw": "MD - Forensic Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382555,
+    "instituteId": 1330,
+    "courseId": 57,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "KCGMC, Karnal",
+    "programRaw": "MD - Pharmacology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "16": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382556,
+    "instituteId": 1330,
+    "courseId": 59,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "KCGMC, Karnal",
+    "programRaw": "MD - Physiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "27": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882864,
+    "instituteId": 1330,
+    "courseId": 59,
+    "quotaId": 52,
+    "instituteCode": "",
+    "instituteName": "KCGMC, Karnal",
+    "programRaw": "MD - Physiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "13": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota - Institutional Preference",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 521279,
+    "instituteId": 1330,
+    "courseId": 68,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "KCGMC, Karnal",
+    "programRaw": "MS - Otorhinolaryngology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882866,
+    "instituteId": 1330,
+    "courseId": 77,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "KCGMC, Karnal",
+    "programRaw": "Post MBBS DNB - Anaesthesiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "15": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882867,
+    "instituteId": 1330,
+    "courseId": 85,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "KCGMC, Karnal",
+    "programRaw": "Post MBBS DNB - General Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "27": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882868,
+    "instituteId": 1330,
+    "courseId": 98,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "KCGMC, Karnal",
+    "programRaw": "Post MBBS DNB - Pathology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 521289,
+    "instituteId": 6352,
+    "courseId": 32,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "MAHARISHI MARKANDESHWAR COLLEGE OF MEDICAL SCIENCES & RESEARCH, SADOPUR, AMBALA UNDER MAHARISHI MARKANDESHWAR UNIVERSITY SADOPUR, AMBALA (PRIVATE UNIVERSITY)",
+    "programRaw": "MD - Anaesthesiology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "8": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 521288,
+    "instituteId": 6352,
+    "courseId": 32,
+    "quotaId": 54,
+    "instituteCode": "",
+    "instituteName": "MAHARISHI MARKANDESHWAR COLLEGE OF MEDICAL SCIENCES & RESEARCH, SADOPUR, AMBALA UNDER MAHARISHI MARKANDESHWAR UNIVERSITY SADOPUR, AMBALA (PRIVATE UNIVERSITY)",
+    "programRaw": "MD - Anaesthesiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882869,
+    "instituteId": 6352,
+    "courseId": 32,
+    "quotaId": 173,
+    "instituteCode": "",
+    "instituteName": "MAHARISHI MARKANDESHWAR COLLEGE OF MEDICAL SCIENCES & RESEARCH, SADOPUR, AMBALA UNDER MAHARISHI MARKANDESHWAR UNIVERSITY SADOPUR, AMBALA (PRIVATE UNIVERSITY)",
+    "programRaw": "MD - Anaesthesiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "20": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - NRI Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882870,
+    "instituteId": 6352,
+    "courseId": 37,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "MAHARISHI MARKANDESHWAR COLLEGE OF MEDICAL SCIENCES & RESEARCH, SADOPUR, AMBALA UNDER MAHARISHI MARKANDESHWAR UNIVERSITY SADOPUR, AMBALA (PRIVATE UNIVERSITY)",
+    "programRaw": "MD - Biochemistry",
+    "totalSeats": 2,
+    "categorySeats": {
+      "8": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882871,
+    "instituteId": 6352,
+    "courseId": 37,
+    "quotaId": 54,
+    "instituteCode": "",
+    "instituteName": "MAHARISHI MARKANDESHWAR COLLEGE OF MEDICAL SCIENCES & RESEARCH, SADOPUR, AMBALA UNDER MAHARISHI MARKANDESHWAR UNIVERSITY SADOPUR, AMBALA (PRIVATE UNIVERSITY)",
+    "programRaw": "MD - Biochemistry",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 523821,
+    "instituteId": 6352,
+    "courseId": 63,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "MAHARISHI MARKANDESHWAR COLLEGE OF MEDICAL SCIENCES & RESEARCH, SADOPUR, AMBALA UNDER MAHARISHI MARKANDESHWAR UNIVERSITY SADOPUR, AMBALA (PRIVATE UNIVERSITY)",
+    "programRaw": "MD - Community Medicine",
+    "totalSeats": 2,
+    "categorySeats": {
+      "8": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 523820,
+    "instituteId": 6352,
+    "courseId": 63,
+    "quotaId": 54,
+    "instituteCode": "",
+    "instituteName": "MAHARISHI MARKANDESHWAR COLLEGE OF MEDICAL SCIENCES & RESEARCH, SADOPUR, AMBALA UNDER MAHARISHI MARKANDESHWAR UNIVERSITY SADOPUR, AMBALA (PRIVATE UNIVERSITY)",
+    "programRaw": "MD - Community Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882872,
+    "instituteId": 6352,
+    "courseId": 63,
+    "quotaId": 173,
+    "instituteCode": "",
+    "instituteName": "MAHARISHI MARKANDESHWAR COLLEGE OF MEDICAL SCIENCES & RESEARCH, SADOPUR, AMBALA UNDER MAHARISHI MARKANDESHWAR UNIVERSITY SADOPUR, AMBALA (PRIVATE UNIVERSITY)",
+    "programRaw": "MD - Community Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "20": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - NRI Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 523815,
+    "instituteId": 6352,
+    "courseId": 42,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "MAHARISHI MARKANDESHWAR COLLEGE OF MEDICAL SCIENCES & RESEARCH, SADOPUR, AMBALA UNDER MAHARISHI MARKANDESHWAR UNIVERSITY SADOPUR, AMBALA (PRIVATE UNIVERSITY)",
+    "programRaw": "MD - Dermatology, Venereology & Leprosy",
+    "totalSeats": 2,
+    "categorySeats": {
+      "8": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 523814,
+    "instituteId": 6352,
+    "courseId": 42,
+    "quotaId": 54,
+    "instituteCode": "",
+    "instituteName": "MAHARISHI MARKANDESHWAR COLLEGE OF MEDICAL SCIENCES & RESEARCH, SADOPUR, AMBALA UNDER MAHARISHI MARKANDESHWAR UNIVERSITY SADOPUR, AMBALA (PRIVATE UNIVERSITY)",
+    "programRaw": "MD - Dermatology, Venereology & Leprosy",
+    "totalSeats": 1,
+    "categorySeats": {
+      "27": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 521290,
+    "instituteId": 6352,
+    "courseId": 45,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "MAHARISHI MARKANDESHWAR COLLEGE OF MEDICAL SCIENCES & RESEARCH, SADOPUR, AMBALA UNDER MAHARISHI MARKANDESHWAR UNIVERSITY SADOPUR, AMBALA (PRIVATE UNIVERSITY)",
+    "programRaw": "MD - Forensic Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "8": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 523816,
+    "instituteId": 6352,
+    "courseId": 45,
+    "quotaId": 54,
+    "instituteCode": "",
+    "instituteName": "MAHARISHI MARKANDESHWAR COLLEGE OF MEDICAL SCIENCES & RESEARCH, SADOPUR, AMBALA UNDER MAHARISHI MARKANDESHWAR UNIVERSITY SADOPUR, AMBALA (PRIVATE UNIVERSITY)",
+    "programRaw": "MD - Forensic Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "15": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 521292,
+    "instituteId": 6352,
+    "courseId": 46,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "MAHARISHI MARKANDESHWAR COLLEGE OF MEDICAL SCIENCES & RESEARCH, SADOPUR, AMBALA UNDER MAHARISHI MARKANDESHWAR UNIVERSITY SADOPUR, AMBALA (PRIVATE UNIVERSITY)",
+    "programRaw": "MD - General Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "8": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882875,
+    "instituteId": 6352,
+    "courseId": 46,
+    "quotaId": 173,
+    "instituteCode": "",
+    "instituteName": "MAHARISHI MARKANDESHWAR COLLEGE OF MEDICAL SCIENCES & RESEARCH, SADOPUR, AMBALA UNDER MAHARISHI MARKANDESHWAR UNIVERSITY SADOPUR, AMBALA (PRIVATE UNIVERSITY)",
+    "programRaw": "MD - General Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "20": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - NRI Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 525311,
+    "instituteId": 6352,
+    "courseId": 51,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "MAHARISHI MARKANDESHWAR COLLEGE OF MEDICAL SCIENCES & RESEARCH, SADOPUR, AMBALA UNDER MAHARISHI MARKANDESHWAR UNIVERSITY SADOPUR, AMBALA (PRIVATE UNIVERSITY)",
+    "programRaw": "MD - Microbiology",
+    "totalSeats": 3,
+    "categorySeats": {
+      "8": 3
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 521294,
+    "instituteId": 6352,
+    "courseId": 53,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "MAHARISHI MARKANDESHWAR COLLEGE OF MEDICAL SCIENCES & RESEARCH, SADOPUR, AMBALA UNDER MAHARISHI MARKANDESHWAR UNIVERSITY SADOPUR, AMBALA (PRIVATE UNIVERSITY)",
+    "programRaw": "MD - Paediatric Medicine",
+    "totalSeats": 2,
+    "categorySeats": {
+      "8": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 521296,
+    "instituteId": 6352,
+    "courseId": 55,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "MAHARISHI MARKANDESHWAR COLLEGE OF MEDICAL SCIENCES & RESEARCH, SADOPUR, AMBALA UNDER MAHARISHI MARKANDESHWAR UNIVERSITY SADOPUR, AMBALA (PRIVATE UNIVERSITY)",
+    "programRaw": "MD - Pathology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "8": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 525172,
+    "instituteId": 6352,
+    "courseId": 55,
+    "quotaId": 54,
+    "instituteCode": "",
+    "instituteName": "MAHARISHI MARKANDESHWAR COLLEGE OF MEDICAL SCIENCES & RESEARCH, SADOPUR, AMBALA UNDER MAHARISHI MARKANDESHWAR UNIVERSITY SADOPUR, AMBALA (PRIVATE UNIVERSITY)",
+    "programRaw": "MD - Pathology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882876,
+    "instituteId": 6352,
+    "courseId": 55,
+    "quotaId": 173,
+    "instituteCode": "",
+    "instituteName": "MAHARISHI MARKANDESHWAR COLLEGE OF MEDICAL SCIENCES & RESEARCH, SADOPUR, AMBALA UNDER MAHARISHI MARKANDESHWAR UNIVERSITY SADOPUR, AMBALA (PRIVATE UNIVERSITY)",
+    "programRaw": "MD - Pathology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "20": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - NRI Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 525173,
+    "instituteId": 6352,
+    "courseId": 57,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "MAHARISHI MARKANDESHWAR COLLEGE OF MEDICAL SCIENCES & RESEARCH, SADOPUR, AMBALA UNDER MAHARISHI MARKANDESHWAR UNIVERSITY SADOPUR, AMBALA (PRIVATE UNIVERSITY)",
+    "programRaw": "MD - Pharmacology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "8": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882877,
+    "instituteId": 6352,
+    "courseId": 57,
+    "quotaId": 54,
+    "instituteCode": "",
+    "instituteName": "MAHARISHI MARKANDESHWAR COLLEGE OF MEDICAL SCIENCES & RESEARCH, SADOPUR, AMBALA UNDER MAHARISHI MARKANDESHWAR UNIVERSITY SADOPUR, AMBALA (PRIVATE UNIVERSITY)",
+    "programRaw": "MD - Pharmacology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882878,
+    "instituteId": 6352,
+    "courseId": 59,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "MAHARISHI MARKANDESHWAR COLLEGE OF MEDICAL SCIENCES & RESEARCH, SADOPUR, AMBALA UNDER MAHARISHI MARKANDESHWAR UNIVERSITY SADOPUR, AMBALA (PRIVATE UNIVERSITY)",
+    "programRaw": "MD - Physiology",
+    "totalSeats": 3,
+    "categorySeats": {
+      "8": 3
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882879,
+    "instituteId": 6352,
+    "courseId": 60,
+    "quotaId": 173,
+    "instituteCode": "",
+    "instituteName": "MAHARISHI MARKANDESHWAR COLLEGE OF MEDICAL SCIENCES & RESEARCH, SADOPUR, AMBALA UNDER MAHARISHI MARKANDESHWAR UNIVERSITY SADOPUR, AMBALA (PRIVATE UNIVERSITY)",
+    "programRaw": "MD - Psychiatry",
+    "totalSeats": 1,
+    "categorySeats": {
+      "20": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - NRI Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882880,
+    "instituteId": 6352,
+    "courseId": 60,
+    "quotaId": 54,
+    "instituteCode": "",
+    "instituteName": "MAHARISHI MARKANDESHWAR COLLEGE OF MEDICAL SCIENCES & RESEARCH, SADOPUR, AMBALA UNDER MAHARISHI MARKANDESHWAR UNIVERSITY SADOPUR, AMBALA (PRIVATE UNIVERSITY)",
+    "programRaw": "MD - Psychiatry",
+    "totalSeats": 1,
+    "categorySeats": {
+      "11": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 521299,
+    "instituteId": 6352,
+    "courseId": 62,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "MAHARISHI MARKANDESHWAR COLLEGE OF MEDICAL SCIENCES & RESEARCH, SADOPUR, AMBALA UNDER MAHARISHI MARKANDESHWAR UNIVERSITY SADOPUR, AMBALA (PRIVATE UNIVERSITY)",
+    "programRaw": "MD - Radio Diagnosis",
+    "totalSeats": 2,
+    "categorySeats": {
+      "8": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 521298,
+    "instituteId": 6352,
+    "courseId": 62,
+    "quotaId": 54,
+    "instituteCode": "",
+    "instituteName": "MAHARISHI MARKANDESHWAR COLLEGE OF MEDICAL SCIENCES & RESEARCH, SADOPUR, AMBALA UNDER MAHARISHI MARKANDESHWAR UNIVERSITY SADOPUR, AMBALA (PRIVATE UNIVERSITY)",
+    "programRaw": "MD - Radio Diagnosis",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 521303,
+    "instituteId": 6352,
+    "courseId": 69,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "MAHARISHI MARKANDESHWAR COLLEGE OF MEDICAL SCIENCES & RESEARCH, SADOPUR, AMBALA UNDER MAHARISHI MARKANDESHWAR UNIVERSITY SADOPUR, AMBALA (PRIVATE UNIVERSITY)",
+    "programRaw": "MS - General Surgery",
+    "totalSeats": 1,
+    "categorySeats": {
+      "8": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 521302,
+    "instituteId": 6352,
+    "courseId": 69,
+    "quotaId": 54,
+    "instituteCode": "",
+    "instituteName": "MAHARISHI MARKANDESHWAR COLLEGE OF MEDICAL SCIENCES & RESEARCH, SADOPUR, AMBALA UNDER MAHARISHI MARKANDESHWAR UNIVERSITY SADOPUR, AMBALA (PRIVATE UNIVERSITY)",
+    "programRaw": "MS - General Surgery",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 521305,
+    "instituteId": 6352,
+    "courseId": 70,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "MAHARISHI MARKANDESHWAR COLLEGE OF MEDICAL SCIENCES & RESEARCH, SADOPUR, AMBALA UNDER MAHARISHI MARKANDESHWAR UNIVERSITY SADOPUR, AMBALA (PRIVATE UNIVERSITY)",
+    "programRaw": "MS - Obstetrics & Gynecology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "8": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 521306,
+    "instituteId": 6352,
+    "courseId": 70,
+    "quotaId": 173,
+    "instituteCode": "",
+    "instituteName": "MAHARISHI MARKANDESHWAR COLLEGE OF MEDICAL SCIENCES & RESEARCH, SADOPUR, AMBALA UNDER MAHARISHI MARKANDESHWAR UNIVERSITY SADOPUR, AMBALA (PRIVATE UNIVERSITY)",
+    "programRaw": "MS - Obstetrics & Gynecology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "20": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - NRI Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 523824,
+    "instituteId": 6352,
+    "courseId": 71,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "MAHARISHI MARKANDESHWAR COLLEGE OF MEDICAL SCIENCES & RESEARCH, SADOPUR, AMBALA UNDER MAHARISHI MARKANDESHWAR UNIVERSITY SADOPUR, AMBALA (PRIVATE UNIVERSITY)",
+    "programRaw": "MS - Ophthalmology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "8": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882881,
+    "instituteId": 6352,
+    "courseId": 71,
+    "quotaId": 54,
+    "instituteCode": "",
+    "instituteName": "MAHARISHI MARKANDESHWAR COLLEGE OF MEDICAL SCIENCES & RESEARCH, SADOPUR, AMBALA UNDER MAHARISHI MARKANDESHWAR UNIVERSITY SADOPUR, AMBALA (PRIVATE UNIVERSITY)",
+    "programRaw": "MS - Ophthalmology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 521308,
+    "instituteId": 6352,
+    "courseId": 72,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "MAHARISHI MARKANDESHWAR COLLEGE OF MEDICAL SCIENCES & RESEARCH, SADOPUR, AMBALA UNDER MAHARISHI MARKANDESHWAR UNIVERSITY SADOPUR, AMBALA (PRIVATE UNIVERSITY)",
+    "programRaw": "MS - Orthopaedics",
+    "totalSeats": 2,
+    "categorySeats": {
+      "8": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 521307,
+    "instituteId": 6352,
+    "courseId": 72,
+    "quotaId": 54,
+    "instituteCode": "",
+    "instituteName": "MAHARISHI MARKANDESHWAR COLLEGE OF MEDICAL SCIENCES & RESEARCH, SADOPUR, AMBALA UNDER MAHARISHI MARKANDESHWAR UNIVERSITY SADOPUR, AMBALA (PRIVATE UNIVERSITY)",
+    "programRaw": "MS - Orthopaedics",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882882,
+    "instituteId": 6352,
+    "courseId": 72,
+    "quotaId": 173,
+    "instituteCode": "",
+    "instituteName": "MAHARISHI MARKANDESHWAR COLLEGE OF MEDICAL SCIENCES & RESEARCH, SADOPUR, AMBALA UNDER MAHARISHI MARKANDESHWAR UNIVERSITY SADOPUR, AMBALA (PRIVATE UNIVERSITY)",
+    "programRaw": "MS - Orthopaedics",
+    "totalSeats": 1,
+    "categorySeats": {
+      "20": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - NRI Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 521301,
+    "instituteId": 6352,
+    "courseId": 68,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "MAHARISHI MARKANDESHWAR COLLEGE OF MEDICAL SCIENCES & RESEARCH, SADOPUR, AMBALA UNDER MAHARISHI MARKANDESHWAR UNIVERSITY SADOPUR, AMBALA (PRIVATE UNIVERSITY)",
+    "programRaw": "MS - Otorhinolaryngology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "8": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 521300,
+    "instituteId": 6352,
+    "courseId": 68,
+    "quotaId": 54,
+    "instituteCode": "",
+    "instituteName": "MAHARISHI MARKANDESHWAR COLLEGE OF MEDICAL SCIENCES & RESEARCH, SADOPUR, AMBALA UNDER MAHARISHI MARKANDESHWAR UNIVERSITY SADOPUR, AMBALA (PRIVATE UNIVERSITY)",
+    "programRaw": "MS - Otorhinolaryngology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882883,
+    "instituteId": 92,
+    "courseId": 32,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "Maharaja Agrasen Medical College",
+    "programRaw": "MD - Anaesthesiology",
+    "totalSeats": 4,
+    "categorySeats": {
+      "1": 2,
+      "11": 1,
+      "18": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882886,
+    "instituteId": 92,
+    "courseId": 34,
+    "quotaId": 52,
+    "instituteCode": "",
+    "instituteName": "Maharaja Agrasen Medical College",
+    "programRaw": "MD - Anatomy",
+    "totalSeats": 1,
+    "categorySeats": {
+      "7": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota - Institutional Preference",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882887,
+    "instituteId": 92,
+    "courseId": 34,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "Maharaja Agrasen Medical College",
+    "programRaw": "MD - Anatomy",
+    "totalSeats": 1,
+    "categorySeats": {
+      "17": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882888,
+    "instituteId": 92,
+    "courseId": 37,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "Maharaja Agrasen Medical College",
+    "programRaw": "MD - Biochemistry",
+    "totalSeats": 1,
+    "categorySeats": {
+      "10": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882889,
+    "instituteId": 92,
+    "courseId": 37,
+    "quotaId": 52,
+    "instituteCode": "",
+    "instituteName": "Maharaja Agrasen Medical College",
+    "programRaw": "MD - Biochemistry",
+    "totalSeats": 2,
+    "categorySeats": {
+      "21": 1,
+      "30": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota - Institutional Preference",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882891,
+    "instituteId": 92,
+    "courseId": 63,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "Maharaja Agrasen Medical College",
+    "programRaw": "MD - Community Medicine",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882893,
+    "instituteId": 92,
+    "courseId": 45,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "Maharaja Agrasen Medical College",
+    "programRaw": "MD - Forensic Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882894,
+    "instituteId": 92,
+    "courseId": 55,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "Maharaja Agrasen Medical College",
+    "programRaw": "MD - Pathology",
+    "totalSeats": 6,
+    "categorySeats": {
+      "1": 2,
+      "11": 1,
+      "27": 1,
+      "10": 1,
+      "40": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882899,
+    "instituteId": 92,
+    "courseId": 55,
+    "quotaId": 52,
+    "instituteCode": "",
+    "instituteName": "Maharaja Agrasen Medical College",
+    "programRaw": "MD - Pathology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "7": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota - Institutional Preference",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882900,
+    "instituteId": 92,
+    "courseId": 57,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "Maharaja Agrasen Medical College",
+    "programRaw": "MD - Pharmacology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "15": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882901,
+    "instituteId": 92,
+    "courseId": 59,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "Maharaja Agrasen Medical College",
+    "programRaw": "MD - Physiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882902,
+    "instituteId": 92,
+    "courseId": 69,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "Maharaja Agrasen Medical College",
+    "programRaw": "MS - General Surgery",
+    "totalSeats": 3,
+    "categorySeats": {
+      "1": 1,
+      "15": 1,
+      "36": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882905,
+    "instituteId": 92,
+    "courseId": 69,
+    "quotaId": 52,
+    "instituteCode": "",
+    "instituteName": "Maharaja Agrasen Medical College",
+    "programRaw": "MS - General Surgery",
+    "totalSeats": 2,
+    "categorySeats": {
+      "4": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota - Institutional Preference",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882906,
+    "instituteId": 92,
+    "courseId": 71,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "Maharaja Agrasen Medical College",
+    "programRaw": "MS - Ophthalmology",
+    "totalSeats": 3,
+    "categorySeats": {
+      "1": 1,
+      "5": 1,
+      "22": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882909,
+    "instituteId": 92,
+    "courseId": 72,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "Maharaja Agrasen Medical College",
+    "programRaw": "MS - Orthopaedics",
+    "totalSeats": 3,
+    "categorySeats": {
+      "1": 1,
+      "6": 1,
+      "5": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882912,
+    "instituteId": 92,
+    "courseId": 72,
+    "quotaId": 52,
+    "instituteCode": "",
+    "instituteName": "Maharaja Agrasen Medical College",
+    "programRaw": "MS - Orthopaedics",
+    "totalSeats": 2,
+    "categorySeats": {
+      "4": 1,
+      "14": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota - Institutional Preference",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382584,
+    "instituteId": 1332,
+    "courseId": 32,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "N.C. Medical College, Israna Panipat",
+    "programRaw": "MD - Anaesthesiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "8": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882914,
+    "instituteId": 1332,
+    "courseId": 32,
+    "quotaId": 54,
+    "instituteCode": "",
+    "instituteName": "N.C. Medical College, Israna Panipat",
+    "programRaw": "MD - Anaesthesiology",
+    "totalSeats": 3,
+    "categorySeats": {
+      "1": 1,
+      "2": 1,
+      "15": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882917,
+    "instituteId": 1332,
+    "courseId": 32,
+    "quotaId": 173,
+    "instituteCode": "",
+    "instituteName": "N.C. Medical College, Israna Panipat",
+    "programRaw": "MD - Anaesthesiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "20": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - NRI Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882918,
+    "instituteId": 1332,
+    "courseId": 46,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "N.C. Medical College, Israna Panipat",
+    "programRaw": "MD - General Medicine",
+    "totalSeats": 3,
+    "categorySeats": {
+      "8": 3
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 523783,
+    "instituteId": 1332,
+    "courseId": 46,
+    "quotaId": 54,
+    "instituteCode": "",
+    "instituteName": "N.C. Medical College, Israna Panipat",
+    "programRaw": "MD - General Medicine",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382587,
+    "instituteId": 1332,
+    "courseId": 51,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "N.C. Medical College, Israna Panipat",
+    "programRaw": "MD - Microbiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "8": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 505164,
+    "instituteId": 1332,
+    "courseId": 51,
+    "quotaId": 54,
+    "instituteCode": "",
+    "instituteName": "N.C. Medical College, Israna Panipat",
+    "programRaw": "MD - Microbiology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "2": 1,
+      "11": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382591,
+    "instituteId": 1332,
+    "courseId": 53,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "N.C. Medical College, Israna Panipat",
+    "programRaw": "MD - Paediatric Medicine",
+    "totalSeats": 2,
+    "categorySeats": {
+      "8": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382590,
+    "instituteId": 1332,
+    "courseId": 53,
+    "quotaId": 54,
+    "instituteCode": "",
+    "instituteName": "N.C. Medical College, Israna Panipat",
+    "programRaw": "MD - Paediatric Medicine",
+    "totalSeats": 2,
+    "categorySeats": {
+      "7": 1,
+      "38": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382593,
+    "instituteId": 1332,
+    "courseId": 62,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "N.C. Medical College, Israna Panipat",
+    "programRaw": "MD - Radio Diagnosis",
+    "totalSeats": 1,
+    "categorySeats": {
+      "8": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382598,
+    "instituteId": 1332,
+    "courseId": 69,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "N.C. Medical College, Israna Panipat",
+    "programRaw": "MS - General Surgery",
+    "totalSeats": 2,
+    "categorySeats": {
+      "8": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882925,
+    "instituteId": 1332,
+    "courseId": 69,
+    "quotaId": 173,
+    "instituteCode": "",
+    "instituteName": "N.C. Medical College, Israna Panipat",
+    "programRaw": "MS - General Surgery",
+    "totalSeats": 1,
+    "categorySeats": {
+      "20": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - NRI Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 429319,
+    "instituteId": 1332,
+    "courseId": 69,
+    "quotaId": 54,
+    "instituteCode": "",
+    "instituteName": "N.C. Medical College, Israna Panipat",
+    "programRaw": "MS - General Surgery",
+    "totalSeats": 2,
+    "categorySeats": {
+      "10": 1,
+      "18": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382601,
+    "instituteId": 1332,
+    "courseId": 70,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "N.C. Medical College, Israna Panipat",
+    "programRaw": "MS - Obstetrics & Gynecology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "8": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382602,
+    "instituteId": 1332,
+    "courseId": 71,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "N.C. Medical College, Israna Panipat",
+    "programRaw": "MS - Ophthalmology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "8": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 429321,
+    "instituteId": 1332,
+    "courseId": 71,
+    "quotaId": 54,
+    "instituteCode": "",
+    "instituteName": "N.C. Medical College, Israna Panipat",
+    "programRaw": "MS - Ophthalmology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "30": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 501100,
+    "instituteId": 1332,
+    "courseId": 72,
+    "quotaId": 173,
+    "instituteCode": "",
+    "instituteName": "N.C. Medical College, Israna Panipat",
+    "programRaw": "MS - Orthopaedics",
+    "totalSeats": 1,
+    "categorySeats": {
+      "20": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - NRI Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 521285,
+    "instituteId": 1332,
+    "courseId": 72,
+    "quotaId": 54,
+    "instituteCode": "",
+    "instituteName": "N.C. Medical College, Israna Panipat",
+    "programRaw": "MS - Orthopaedics",
+    "totalSeats": 2,
+    "categorySeats": {
+      "2": 1,
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382595,
+    "instituteId": 1332,
+    "courseId": 68,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "N.C. Medical College, Israna Panipat",
+    "programRaw": "MS - Otorhinolaryngology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "8": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382594,
+    "instituteId": 1332,
+    "courseId": 68,
+    "quotaId": 54,
+    "instituteCode": "",
+    "instituteName": "N.C. Medical College, Israna Panipat",
+    "programRaw": "MS - Otorhinolaryngology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382384,
+    "instituteId": 88,
+    "courseId": 32,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "Pandit Bhagwat Dayal Sharma PGIMS",
+    "programRaw": "MD - Anaesthesiology",
+    "totalSeats": 9,
+    "categorySeats": {
+      "1": 5,
+      "2": 1,
+      "6": 1,
+      "10": 1,
+      "37": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382379,
+    "instituteId": 88,
+    "courseId": 32,
+    "quotaId": 52,
+    "instituteCode": "",
+    "instituteName": "Pandit Bhagwat Dayal Sharma PGIMS",
+    "programRaw": "MD - Anaesthesiology",
+    "totalSeats": 5,
+    "categorySeats": {
+      "4": 2,
+      "21": 1,
+      "12": 1,
+      "38": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota - Institutional Preference",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382387,
+    "instituteId": 88,
+    "courseId": 34,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "Pandit Bhagwat Dayal Sharma PGIMS",
+    "programRaw": "MD - Anatomy",
+    "totalSeats": 1,
+    "categorySeats": {
+      "11": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382388,
+    "instituteId": 88,
+    "courseId": 37,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "Pandit Bhagwat Dayal Sharma PGIMS",
+    "programRaw": "MD - Biochemistry",
+    "totalSeats": 3,
+    "categorySeats": {
+      "2": 1,
+      "15": 1,
+      "3": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 450221,
+    "instituteId": 88,
+    "courseId": 37,
+    "quotaId": 52,
+    "instituteCode": "",
+    "instituteName": "Pandit Bhagwat Dayal Sharma PGIMS",
+    "programRaw": "MD - Biochemistry",
+    "totalSeats": 1,
+    "categorySeats": {
+      "29": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota - Institutional Preference",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382433,
+    "instituteId": 88,
+    "courseId": 63,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "Pandit Bhagwat Dayal Sharma PGIMS",
+    "programRaw": "MD - Community Medicine",
+    "totalSeats": 3,
+    "categorySeats": {
+      "2": 1,
+      "25": 1,
+      "41": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 429177,
+    "instituteId": 88,
+    "courseId": 63,
+    "quotaId": 52,
+    "instituteCode": "",
+    "instituteName": "Pandit Bhagwat Dayal Sharma PGIMS",
+    "programRaw": "MD - Community Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "13": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota - Institutional Preference",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 404152,
+    "instituteId": 88,
+    "courseId": 42,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "Pandit Bhagwat Dayal Sharma PGIMS",
+    "programRaw": "MD - Dermatology, Venereology & Leprosy",
+    "totalSeats": 1,
+    "categorySeats": {
+      "11": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 516641,
+    "instituteId": 88,
+    "courseId": 45,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "Pandit Bhagwat Dayal Sharma PGIMS",
+    "programRaw": "MD - Forensic Medicine",
+    "totalSeats": 2,
+    "categorySeats": {
+      "2": 1,
+      "15": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382398,
+    "instituteId": 88,
+    "courseId": 46,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "Pandit Bhagwat Dayal Sharma PGIMS",
+    "programRaw": "MD - General Medicine",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882940,
+    "instituteId": 88,
+    "courseId": 48,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "Pandit Bhagwat Dayal Sharma PGIMS",
+    "programRaw": "MD - Hospital Administration",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382400,
+    "instituteId": 88,
+    "courseId": 51,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "Pandit Bhagwat Dayal Sharma PGIMS",
+    "programRaw": "MD - Microbiology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "18": 1,
+      "22": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382406,
+    "instituteId": 88,
+    "courseId": 53,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "Pandit Bhagwat Dayal Sharma PGIMS",
+    "programRaw": "MD - Paediatric Medicine",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "3": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382411,
+    "instituteId": 88,
+    "courseId": 55,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "Pandit Bhagwat Dayal Sharma PGIMS",
+    "programRaw": "MD - Pathology",
+    "totalSeats": 5,
+    "categorySeats": {
+      "6": 1,
+      "10": 1,
+      "18": 1,
+      "3": 1,
+      "17": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 404162,
+    "instituteId": 88,
+    "courseId": 55,
+    "quotaId": 52,
+    "instituteCode": "",
+    "instituteName": "Pandit Bhagwat Dayal Sharma PGIMS",
+    "programRaw": "MD - Pathology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota - Institutional Preference",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382416,
+    "instituteId": 88,
+    "courseId": 57,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "Pandit Bhagwat Dayal Sharma PGIMS",
+    "programRaw": "MD - Pharmacology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "2": 1,
+      "22": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382418,
+    "instituteId": 88,
+    "courseId": 59,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "Pandit Bhagwat Dayal Sharma PGIMS",
+    "programRaw": "MD - Physiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 523746,
+    "instituteId": 88,
+    "courseId": 59,
+    "quotaId": 52,
+    "instituteCode": "",
+    "instituteName": "Pandit Bhagwat Dayal Sharma PGIMS",
+    "programRaw": "MD - Physiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota - Institutional Preference",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382422,
+    "instituteId": 88,
+    "courseId": 60,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "Pandit Bhagwat Dayal Sharma PGIMS",
+    "programRaw": "MD - Psychiatry",
+    "totalSeats": 1,
+    "categorySeats": {
+      "11": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 404169,
+    "instituteId": 88,
+    "courseId": 61,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "Pandit Bhagwat Dayal Sharma PGIMS",
+    "programRaw": "MD - Radiation Oncology",
+    "totalSeats": 3,
+    "categorySeats": {
+      "1": 1,
+      "6": 1,
+      "15": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382436,
+    "instituteId": 88,
+    "courseId": 67,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "Pandit Bhagwat Dayal Sharma PGIMS",
+    "programRaw": "MD - Respiratory Medicine",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382445,
+    "instituteId": 88,
+    "courseId": 69,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "Pandit Bhagwat Dayal Sharma PGIMS",
+    "programRaw": "MS - General Surgery",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382440,
+    "instituteId": 88,
+    "courseId": 69,
+    "quotaId": 52,
+    "instituteCode": "",
+    "instituteName": "Pandit Bhagwat Dayal Sharma PGIMS",
+    "programRaw": "MS - General Surgery",
+    "totalSeats": 1,
+    "categorySeats": {
+      "12": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota - Institutional Preference",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382453,
+    "instituteId": 88,
+    "courseId": 70,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "Pandit Bhagwat Dayal Sharma PGIMS",
+    "programRaw": "MS - Obstetrics & Gynecology",
+    "totalSeats": 5,
+    "categorySeats": {
+      "1": 1,
+      "15": 1,
+      "11": 1,
+      "27": 1,
+      "5": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 404185,
+    "instituteId": 88,
+    "courseId": 71,
+    "quotaId": 52,
+    "instituteCode": "",
+    "instituteName": "Pandit Bhagwat Dayal Sharma PGIMS",
+    "programRaw": "MS - Ophthalmology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota - Institutional Preference",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382457,
+    "instituteId": 88,
+    "courseId": 71,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "Pandit Bhagwat Dayal Sharma PGIMS",
+    "programRaw": "MS - Ophthalmology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "11": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382461,
+    "instituteId": 88,
+    "courseId": 72,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "Pandit Bhagwat Dayal Sharma PGIMS",
+    "programRaw": "MS - Orthopaedics",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 404179,
+    "instituteId": 88,
+    "courseId": 68,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "Pandit Bhagwat Dayal Sharma PGIMS",
+    "programRaw": "MS - Otorhinolaryngology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382470,
+    "instituteId": 91,
+    "courseId": 32,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "SGT Medical College & Research Institute Budhera, Gurugram",
+    "programRaw": "MD - Anaesthesiology",
+    "totalSeats": 6,
+    "categorySeats": {
+      "8": 6
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382469,
+    "instituteId": 91,
+    "courseId": 32,
+    "quotaId": 54,
+    "instituteCode": "",
+    "instituteName": "SGT Medical College & Research Institute Budhera, Gurugram",
+    "programRaw": "MD - Anaesthesiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 429204,
+    "instituteId": 91,
+    "courseId": 32,
+    "quotaId": 173,
+    "instituteCode": "",
+    "instituteName": "SGT Medical College & Research Institute Budhera, Gurugram",
+    "programRaw": "MD - Anaesthesiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "20": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - NRI Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882954,
+    "instituteId": 91,
+    "courseId": 34,
+    "quotaId": 54,
+    "instituteCode": "",
+    "instituteName": "SGT Medical College & Research Institute Budhera, Gurugram",
+    "programRaw": "MD - Anatomy",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882955,
+    "instituteId": 91,
+    "courseId": 34,
+    "quotaId": 173,
+    "instituteCode": "",
+    "instituteName": "SGT Medical College & Research Institute Budhera, Gurugram",
+    "programRaw": "MD - Anatomy",
+    "totalSeats": 1,
+    "categorySeats": {
+      "20": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - NRI Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882956,
+    "instituteId": 91,
+    "courseId": 37,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "SGT Medical College & Research Institute Budhera, Gurugram",
+    "programRaw": "MD - Biochemistry",
+    "totalSeats": 2,
+    "categorySeats": {
+      "8": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882957,
+    "instituteId": 91,
+    "courseId": 37,
+    "quotaId": 54,
+    "instituteCode": "",
+    "instituteName": "SGT Medical College & Research Institute Budhera, Gurugram",
+    "programRaw": "MD - Biochemistry",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382486,
+    "instituteId": 91,
+    "courseId": 63,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "SGT Medical College & Research Institute Budhera, Gurugram",
+    "programRaw": "MD - Community Medicine",
+    "totalSeats": 3,
+    "categorySeats": {
+      "8": 3
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382485,
+    "instituteId": 91,
+    "courseId": 63,
+    "quotaId": 54,
+    "instituteCode": "",
+    "instituteName": "SGT Medical College & Research Institute Budhera, Gurugram",
+    "programRaw": "MD - Community Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382474,
+    "instituteId": 91,
+    "courseId": 42,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "SGT Medical College & Research Institute Budhera, Gurugram",
+    "programRaw": "MD - Dermatology, Venereology & Leprosy",
+    "totalSeats": 2,
+    "categorySeats": {
+      "8": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882958,
+    "instituteId": 91,
+    "courseId": 42,
+    "quotaId": 173,
+    "instituteCode": "",
+    "instituteName": "SGT Medical College & Research Institute Budhera, Gurugram",
+    "programRaw": "MD - Dermatology, Venereology & Leprosy",
+    "totalSeats": 1,
+    "categorySeats": {
+      "20": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - NRI Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 523754,
+    "instituteId": 91,
+    "courseId": 43,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "SGT Medical College & Research Institute Budhera, Gurugram",
+    "programRaw": "MD - Emergency Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "8": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 523753,
+    "instituteId": 91,
+    "courseId": 43,
+    "quotaId": 54,
+    "instituteCode": "",
+    "instituteName": "SGT Medical College & Research Institute Budhera, Gurugram",
+    "programRaw": "MD - Emergency Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "27": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 404197,
+    "instituteId": 91,
+    "courseId": 45,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "SGT Medical College & Research Institute Budhera, Gurugram",
+    "programRaw": "MD - Forensic Medicine",
+    "totalSeats": 2,
+    "categorySeats": {
+      "8": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382476,
+    "instituteId": 91,
+    "courseId": 46,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "SGT Medical College & Research Institute Budhera, Gurugram",
+    "programRaw": "MD - General Medicine",
+    "totalSeats": 6,
+    "categorySeats": {
+      "8": 6
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382475,
+    "instituteId": 91,
+    "courseId": 46,
+    "quotaId": 54,
+    "instituteCode": "",
+    "instituteName": "SGT Medical College & Research Institute Budhera, Gurugram",
+    "programRaw": "MD - General Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 429205,
+    "instituteId": 91,
+    "courseId": 46,
+    "quotaId": 173,
+    "instituteCode": "",
+    "instituteName": "SGT Medical College & Research Institute Budhera, Gurugram",
+    "programRaw": "MD - General Medicine",
+    "totalSeats": 2,
+    "categorySeats": {
+      "20": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - NRI Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 404198,
+    "instituteId": 91,
+    "courseId": 51,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "SGT Medical College & Research Institute Budhera, Gurugram",
+    "programRaw": "MD - Microbiology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "8": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382478,
+    "instituteId": 91,
+    "courseId": 53,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "SGT Medical College & Research Institute Budhera, Gurugram",
+    "programRaw": "MD - Paediatric Medicine",
+    "totalSeats": 3,
+    "categorySeats": {
+      "8": 3
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382477,
+    "instituteId": 91,
+    "courseId": 53,
+    "quotaId": 54,
+    "instituteCode": "",
+    "instituteName": "SGT Medical College & Research Institute Budhera, Gurugram",
+    "programRaw": "MD - Paediatric Medicine",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "15": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 442276,
+    "instituteId": 91,
+    "courseId": 53,
+    "quotaId": 173,
+    "instituteCode": "",
+    "instituteName": "SGT Medical College & Research Institute Budhera, Gurugram",
+    "programRaw": "MD - Paediatric Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "20": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - NRI Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382480,
+    "instituteId": 91,
+    "courseId": 55,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "SGT Medical College & Research Institute Budhera, Gurugram",
+    "programRaw": "MD - Pathology",
+    "totalSeats": 3,
+    "categorySeats": {
+      "8": 3
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 516659,
+    "instituteId": 91,
+    "courseId": 55,
+    "quotaId": 173,
+    "instituteCode": "",
+    "instituteName": "SGT Medical College & Research Institute Budhera, Gurugram",
+    "programRaw": "MD - Pathology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "20": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - NRI Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382479,
+    "instituteId": 91,
+    "courseId": 55,
+    "quotaId": 54,
+    "instituteCode": "",
+    "instituteName": "SGT Medical College & Research Institute Budhera, Gurugram",
+    "programRaw": "MD - Pathology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "11": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382481,
+    "instituteId": 91,
+    "courseId": 57,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "SGT Medical College & Research Institute Budhera, Gurugram",
+    "programRaw": "MD - Pharmacology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "8": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882962,
+    "instituteId": 91,
+    "courseId": 57,
+    "quotaId": 54,
+    "instituteCode": "",
+    "instituteName": "SGT Medical College & Research Institute Budhera, Gurugram",
+    "programRaw": "MD - Pharmacology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 404200,
+    "instituteId": 91,
+    "courseId": 59,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "SGT Medical College & Research Institute Budhera, Gurugram",
+    "programRaw": "MD - Physiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "8": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882963,
+    "instituteId": 91,
+    "courseId": 59,
+    "quotaId": 54,
+    "instituteCode": "",
+    "instituteName": "SGT Medical College & Research Institute Budhera, Gurugram",
+    "programRaw": "MD - Physiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382482,
+    "instituteId": 91,
+    "courseId": 60,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "SGT Medical College & Research Institute Budhera, Gurugram",
+    "programRaw": "MD - Psychiatry",
+    "totalSeats": 3,
+    "categorySeats": {
+      "8": 3
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882964,
+    "instituteId": 91,
+    "courseId": 60,
+    "quotaId": 54,
+    "instituteCode": "",
+    "instituteName": "SGT Medical College & Research Institute Budhera, Gurugram",
+    "programRaw": "MD - Psychiatry",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 516660,
+    "instituteId": 91,
+    "courseId": 60,
+    "quotaId": 173,
+    "instituteCode": "",
+    "instituteName": "SGT Medical College & Research Institute Budhera, Gurugram",
+    "programRaw": "MD - Psychiatry",
+    "totalSeats": 1,
+    "categorySeats": {
+      "20": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - NRI Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382484,
+    "instituteId": 91,
+    "courseId": 62,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "SGT Medical College & Research Institute Budhera, Gurugram",
+    "programRaw": "MD - Radio Diagnosis",
+    "totalSeats": 4,
+    "categorySeats": {
+      "8": 4
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382483,
+    "instituteId": 91,
+    "courseId": 62,
+    "quotaId": 54,
+    "instituteCode": "",
+    "instituteName": "SGT Medical College & Research Institute Budhera, Gurugram",
+    "programRaw": "MD - Radio Diagnosis",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882965,
+    "instituteId": 91,
+    "courseId": 62,
+    "quotaId": 173,
+    "instituteCode": "",
+    "instituteName": "SGT Medical College & Research Institute Budhera, Gurugram",
+    "programRaw": "MD - Radio Diagnosis",
+    "totalSeats": 2,
+    "categorySeats": {
+      "20": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - NRI Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382487,
+    "instituteId": 91,
+    "courseId": 67,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "SGT Medical College & Research Institute Budhera, Gurugram",
+    "programRaw": "MD - Respiratory Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "8": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382490,
+    "instituteId": 91,
+    "courseId": 69,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "SGT Medical College & Research Institute Budhera, Gurugram",
+    "programRaw": "MS - General Surgery",
+    "totalSeats": 2,
+    "categorySeats": {
+      "8": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382489,
+    "instituteId": 91,
+    "courseId": 69,
+    "quotaId": 54,
+    "instituteCode": "",
+    "instituteName": "SGT Medical College & Research Institute Budhera, Gurugram",
+    "programRaw": "MS - General Surgery",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382491,
+    "instituteId": 91,
+    "courseId": 69,
+    "quotaId": 173,
+    "instituteCode": "",
+    "instituteName": "SGT Medical College & Research Institute Budhera, Gurugram",
+    "programRaw": "MS - General Surgery",
+    "totalSeats": 1,
+    "categorySeats": {
+      "20": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - NRI Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382493,
+    "instituteId": 91,
+    "courseId": 70,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "SGT Medical College & Research Institute Budhera, Gurugram",
+    "programRaw": "MS - Obstetrics & Gynecology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "8": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882966,
+    "instituteId": 91,
+    "courseId": 70,
+    "quotaId": 173,
+    "instituteCode": "",
+    "instituteName": "SGT Medical College & Research Institute Budhera, Gurugram",
+    "programRaw": "MS - Obstetrics & Gynecology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "20": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - NRI Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382495,
+    "instituteId": 91,
+    "courseId": 71,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "SGT Medical College & Research Institute Budhera, Gurugram",
+    "programRaw": "MS - Ophthalmology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "8": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382498,
+    "instituteId": 91,
+    "courseId": 72,
+    "quotaId": 173,
+    "instituteCode": "",
+    "instituteName": "SGT Medical College & Research Institute Budhera, Gurugram",
+    "programRaw": "MS - Orthopaedics",
+    "totalSeats": 1,
+    "categorySeats": {
+      "20": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - NRI Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382488,
+    "instituteId": 91,
+    "courseId": 68,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "SGT Medical College & Research Institute Budhera, Gurugram",
+    "programRaw": "MS - Otorhinolaryngology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "8": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 404203,
+    "instituteId": 91,
+    "courseId": 68,
+    "quotaId": 54,
+    "instituteCode": "",
+    "instituteName": "SGT Medical College & Research Institute Budhera, Gurugram",
+    "programRaw": "MS - Otorhinolaryngology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "27": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882968,
+    "instituteId": 90,
+    "courseId": 34,
+    "quotaId": 52,
+    "instituteCode": "",
+    "instituteName": "SHKM, GMC, NALHAR, NUH",
+    "programRaw": "MD - Anatomy",
+    "totalSeats": 1,
+    "categorySeats": {
+      "7": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota - Institutional Preference",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 501057,
+    "instituteId": 90,
+    "courseId": 34,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "SHKM, GMC, NALHAR, NUH",
+    "programRaw": "MD - Anatomy",
+    "totalSeats": 1,
+    "categorySeats": {
+      "46": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 382468,
+    "instituteId": 90,
+    "courseId": 63,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "SHKM, GMC, NALHAR, NUH",
+    "programRaw": "MD - Community Medicine",
+    "totalSeats": 2,
+    "categorySeats": {
+      "18": 1,
+      "23": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 505137,
+    "instituteId": 90,
+    "courseId": 45,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "SHKM, GMC, NALHAR, NUH",
+    "programRaw": "MD - Forensic Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "44": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 404193,
+    "instituteId": 90,
+    "courseId": 51,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "SHKM, GMC, NALHAR, NUH",
+    "programRaw": "MD - Microbiology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 516657,
+    "instituteId": 90,
+    "courseId": 55,
+    "quotaId": 52,
+    "instituteCode": "",
+    "instituteName": "SHKM, GMC, NALHAR, NUH",
+    "programRaw": "MD - Pathology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota - Institutional Preference",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 525151,
+    "instituteId": 90,
+    "courseId": 57,
+    "quotaId": 52,
+    "instituteCode": "",
+    "instituteName": "SHKM, GMC, NALHAR, NUH",
+    "programRaw": "MD - Pharmacology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "13": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota - Institutional Preference",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 404194,
+    "instituteId": 90,
+    "courseId": 59,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "SHKM, GMC, NALHAR, NUH",
+    "programRaw": "MD - Physiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882977,
+    "instituteId": 90,
+    "courseId": 149,
+    "quotaId": 53,
+    "instituteCode": "",
+    "instituteName": "SHKM, GMC, NALHAR, NUH",
+    "programRaw": "Post MBBS Diploma - Obstetrics and Gynaecology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "36": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 442386,
+    "instituteId": 3436,
+    "courseId": 32,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "World College of Med Sci.& Res, Jhajjar",
+    "programRaw": "MD - Anaesthesiology",
+    "totalSeats": 4,
+    "categorySeats": {
+      "8": 4
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882978,
+    "instituteId": 3436,
+    "courseId": 32,
+    "quotaId": 173,
+    "instituteCode": "",
+    "instituteName": "World College of Med Sci.& Res, Jhajjar",
+    "programRaw": "MD - Anaesthesiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "20": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - NRI Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 442261,
+    "instituteId": 3436,
+    "courseId": 32,
+    "quotaId": 54,
+    "instituteCode": "",
+    "instituteName": "World College of Med Sci.& Res, Jhajjar",
+    "programRaw": "MD - Anaesthesiology",
+    "totalSeats": 4,
+    "categorySeats": {
+      "27": 1,
+      "10": 1,
+      "22": 1,
+      "21": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 442305,
+    "instituteId": 3436,
+    "courseId": 42,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "World College of Med Sci.& Res, Jhajjar",
+    "programRaw": "MD - Dermatology, Venereology & Leprosy",
+    "totalSeats": 1,
+    "categorySeats": {
+      "8": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 516738,
+    "instituteId": 3436,
+    "courseId": 42,
+    "quotaId": 54,
+    "instituteCode": "",
+    "instituteName": "World College of Med Sci.& Res, Jhajjar",
+    "programRaw": "MD - Dermatology, Venereology & Leprosy",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 442340,
+    "instituteId": 3436,
+    "courseId": 43,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "World College of Med Sci.& Res, Jhajjar",
+    "programRaw": "MD - Emergency Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "8": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 501130,
+    "instituteId": 3436,
+    "courseId": 43,
+    "quotaId": 54,
+    "instituteCode": "",
+    "instituteName": "World College of Med Sci.& Res, Jhajjar",
+    "programRaw": "MD - Emergency Medicine",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 442331,
+    "instituteId": 3436,
+    "courseId": 46,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "World College of Med Sci.& Res, Jhajjar",
+    "programRaw": "MD - General Medicine",
+    "totalSeats": 2,
+    "categorySeats": {
+      "8": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 450202,
+    "instituteId": 3436,
+    "courseId": 46,
+    "quotaId": 54,
+    "instituteCode": "",
+    "instituteName": "World College of Med Sci.& Res, Jhajjar",
+    "programRaw": "MD - General Medicine",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882985,
+    "instituteId": 3436,
+    "courseId": 46,
+    "quotaId": 173,
+    "instituteCode": "",
+    "instituteName": "World College of Med Sci.& Res, Jhajjar",
+    "programRaw": "MD - General Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "20": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - NRI Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 442377,
+    "instituteId": 3436,
+    "courseId": 53,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "World College of Med Sci.& Res, Jhajjar",
+    "programRaw": "MD - Paediatric Medicine",
+    "totalSeats": 4,
+    "categorySeats": {
+      "8": 4
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 442371,
+    "instituteId": 3436,
+    "courseId": 53,
+    "quotaId": 54,
+    "instituteCode": "",
+    "instituteName": "World College of Med Sci.& Res, Jhajjar",
+    "programRaw": "MD - Paediatric Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "36": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 882987,
+    "instituteId": 3436,
+    "courseId": 60,
+    "quotaId": 173,
+    "instituteCode": "",
+    "instituteName": "World College of Med Sci.& Res, Jhajjar",
+    "programRaw": "MD - Psychiatry",
+    "totalSeats": 1,
+    "categorySeats": {
+      "20": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - NRI Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 450154,
+    "instituteId": 3436,
+    "courseId": 60,
+    "quotaId": 54,
+    "instituteCode": "",
+    "instituteName": "World College of Med Sci.& Res, Jhajjar",
+    "programRaw": "MD - Psychiatry",
+    "totalSeats": 1,
+    "categorySeats": {
+      "12": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 442324,
+    "instituteId": 3436,
+    "courseId": 62,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "World College of Med Sci.& Res, Jhajjar",
+    "programRaw": "MD - Radio Diagnosis",
+    "totalSeats": 3,
+    "categorySeats": {
+      "8": 3
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 446238,
+    "instituteId": 3436,
+    "courseId": 67,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "World College of Med Sci.& Res, Jhajjar",
+    "programRaw": "MD - Respiratory Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "8": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 501135,
+    "instituteId": 3436,
+    "courseId": 67,
+    "quotaId": 54,
+    "instituteCode": "",
+    "instituteName": "World College of Med Sci.& Res, Jhajjar",
+    "programRaw": "MD - Respiratory Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 442385,
+    "instituteId": 3436,
+    "courseId": 69,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "World College of Med Sci.& Res, Jhajjar",
+    "programRaw": "MS - General Surgery",
+    "totalSeats": 4,
+    "categorySeats": {
+      "8": 4
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 446230,
+    "instituteId": 3436,
+    "courseId": 69,
+    "quotaId": 54,
+    "instituteCode": "",
+    "instituteName": "World College of Med Sci.& Res, Jhajjar",
+    "programRaw": "MS - General Surgery",
+    "totalSeats": 5,
+    "categorySeats": {
+      "2": 1,
+      "15": 1,
+      "4": 1,
+      "10": 1,
+      "18": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 442326,
+    "instituteId": 3436,
+    "courseId": 70,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "World College of Med Sci.& Res, Jhajjar",
+    "programRaw": "MS - Obstetrics & Gynecology",
+    "totalSeats": 3,
+    "categorySeats": {
+      "8": 3
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 442369,
+    "instituteId": 3436,
+    "courseId": 70,
+    "quotaId": 54,
+    "instituteCode": "",
+    "instituteName": "World College of Med Sci.& Res, Jhajjar",
+    "programRaw": "MS - Obstetrics & Gynecology",
+    "totalSeats": 3,
+    "categorySeats": {
+      "1": 2,
+      "16": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 516746,
+    "instituteId": 3436,
+    "courseId": 70,
+    "quotaId": 173,
+    "instituteCode": "",
+    "instituteName": "World College of Med Sci.& Res, Jhajjar",
+    "programRaw": "MS - Obstetrics & Gynecology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "20": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - NRI Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 451255,
+    "instituteId": 3436,
+    "courseId": 71,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "World College of Med Sci.& Res, Jhajjar",
+    "programRaw": "MS - Ophthalmology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "8": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 523810,
+    "instituteId": 3436,
+    "courseId": 71,
+    "quotaId": 54,
+    "instituteCode": "",
+    "instituteName": "World College of Med Sci.& Res, Jhajjar",
+    "programRaw": "MS - Ophthalmology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "7": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 442351,
+    "instituteId": 3436,
+    "courseId": 72,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "World College of Med Sci.& Res, Jhajjar",
+    "programRaw": "MS - Orthopaedics",
+    "totalSeats": 2,
+    "categorySeats": {
+      "8": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 523812,
+    "instituteId": 3436,
+    "courseId": 72,
+    "quotaId": 54,
+    "instituteCode": "",
+    "instituteName": "World College of Med Sci.& Res, Jhajjar",
+    "programRaw": "MS - Orthopaedics",
+    "totalSeats": 4,
+    "categorySeats": {
+      "1": 1,
+      "2": 1,
+      "22": 1,
+      "13": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - State Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 442368,
+    "instituteId": 3436,
+    "courseId": 68,
+    "quotaId": 55,
+    "instituteCode": "",
+    "instituteName": "World College of Med Sci.& Res, Jhajjar",
+    "programRaw": "MS - Otorhinolaryngology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "8": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - Management Quota",
+    "source": "Haryana State Counselling"
+  },
+  {
+    "optionId": 505176,
+    "instituteId": 3436,
+    "courseId": 68,
+    "quotaId": 54,
+    "instituteCode": "",
+    "instituteName": "World College of Med Sci.& Res, Jhajjar",
+    "programRaw": "MS - Otorhinolaryngology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "11": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Haryana Private Seats - State Quota",
+    "source": "Haryana State Counselling"
+  }
+]

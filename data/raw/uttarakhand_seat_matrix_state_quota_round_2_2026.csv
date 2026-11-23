@@ -1,0 +1,347 @@
+state,college,college_type,quota,s_no,roster_no,subject,branch,category,seat_status,vacant_seats,filled_seats,total_seats
+Uttarakhand,"GOVERNMENT MEDICAL COLLEGE, HALDWANI",Government,State Quota,1,69,Anatomy-1,Anatomy,OBC (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"GOVERNMENT MEDICAL COLLEGE, HALDWANI",Government,State Quota,2,70,Anatomy-2,Anatomy,EWS (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"GOVERNMENT MEDICAL COLLEGE, HALDWANI",Government,State Quota,3,71,Biochemsitry -1,Biochemsitry,SC (UK WOMEN),Recognized (Vacant),1,0,1
+Uttarakhand,"GOVERNMENT MEDICAL COLLEGE, HALDWANI",Government,State Quota,4,72,Biochemsitry-2,Biochemsitry,ST (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"GOVERNMENT MEDICAL COLLEGE, HALDWANI",Government,State Quota,5,73,Physiology,Physiology,UR (UK WOMEN),Recognized (Vacant),1,0,1
+Uttarakhand,"GOVERNMENT MEDICAL COLLEGE, HALDWANI",Government,State Quota,6,74,Community Medicine,Community Medicine,UR (ORPHAN),Recognized (Vacant),1,0,1
+Uttarakhand,"GOVERNMENT MEDICAL COLLEGE, HALDWANI",Government,State Quota,7,75,Microbiology,Microbiology,UR (FF),Recognized (Vacant),1,0,1
+Uttarakhand,"GOVERNMENT MEDICAL COLLEGE, HALDWANI",Government,State Quota,8,76,Pathology-1,Pathology,SC (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"GOVERNMENT MEDICAL COLLEGE, HALDWANI",Government,State Quota,9,77,Pathology-2,Pathology,OBC (OPRN),Recognized (Vacant),1,0,1
+Uttarakhand,"GOVERNMENT MEDICAL COLLEGE, HALDWANI",Government,State Quota,10,78,Pathology-3,Pathology,UR (UK WOMEN),Recognized (Vacant),1,0,1
+Uttarakhand,"GOVERNMENT MEDICAL COLLEGE, HALDWANI",Government,State Quota,11,79,Pathology-4,Pathology,UR (PWD),Recognized (Vacant),1,0,1
+Uttarakhand,"GOVERNMENT MEDICAL COLLEGE, HALDWANI",Government,State Quota,12,80,Pharmacology-1,Pharmacology,EWS (UK WOMEN),Recognized (Vacant),1,0,1
+Uttarakhand,"GOVERNMENT MEDICAL COLLEGE, HALDWANI",Government,State Quota,13,81,Pharmacology-2,Pharmacology,SC (DPW),Recognized (Vacant),1,0,1
+Uttarakhand,"GOVERNMENT MEDICAL COLLEGE, HALDWANI",Government,State Quota,14,82,Pharmacology-3,Pharmacology,UR (DPW),Recognized (Filled),0,1,1
+Uttarakhand,"GOVERNMENT MEDICAL COLLEGE, HALDWANI",Government,State Quota,15,83,Anesthesia-1,Anesthesia,UR (UK WOMEN),Recognized (Filled),0,1,1
+Uttarakhand,"GOVERNMENT MEDICAL COLLEGE, HALDWANI",Government,State Quota,16,84,Anesthesia-2,Anesthesia,OBC (UK WOMEN),Recognized (Vacant),1,0,1
+Uttarakhand,"GOVERNMENT MEDICAL COLLEGE, HALDWANI",Government,State Quota,17,85,Anesthesia-3,Anesthesia,UR (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"GOVERNMENT MEDICAL COLLEGE, HALDWANI",Government,State Quota,18,86,Anesthesia-4,Anesthesia,SC (UK WOMEN),Recognized (Vacant),1,0,1
+Uttarakhand,"GOVERNMENT MEDICAL COLLEGE, HALDWANI",Government,State Quota,19,87,"Dermatology, Venereology & Leprosy","Dermatology, Venereology & Leprosy",UR (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"GOVERNMENT MEDICAL COLLEGE, HALDWANI",Government,State Quota,20,88,ENT-1,ENT,UR (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"GOVERNMENT MEDICAL COLLEGE, HALDWANI",Government,State Quota,21,89,ENT-2,ENT,UR (UK WOMEN),Recognized (Filled),0,1,1
+Uttarakhand,"GOVERNMENT MEDICAL COLLEGE, HALDWANI",Government,State Quota,22,90,General Medicine-1,General Medicine,EWS (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"GOVERNMENT MEDICAL COLLEGE, HALDWANI",Government,State Quota,23,91,General Medicine-2,General Medicine,OBC (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"GOVERNMENT MEDICAL COLLEGE, HALDWANI",Government,State Quota,24,92,General Medicine-3,General Medicine,UR (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"GOVERNMENT MEDICAL COLLEGE, HALDWANI",Government,State Quota,25,93,General Medicine-4,General Medicine,SC (ORPHAN),Recognized (Vacant),1,0,1
+Uttarakhand,"GOVERNMENT MEDICAL COLLEGE, HALDWANI",Government,State Quota,26,94,General Medicine-5,General Medicine,UR (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"GOVERNMENT MEDICAL COLLEGE, HALDWANI",Government,State Quota,27,95,General Medicine-6,General Medicine,UR (UK WOMEN),Recognized (Filled),0,1,1
+Uttarakhand,"GOVERNMENT MEDICAL COLLEGE, HALDWANI",Government,State Quota,28,96,General Surgery-1,General Surgery,ST (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"GOVERNMENT MEDICAL COLLEGE, HALDWANI",Government,State Quota,29,97,General Surgery-2,General Surgery,UR (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"GOVERNMENT MEDICAL COLLEGE, HALDWANI",Government,State Quota,30,98,General Surgery-3,General Surgery,OBC (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"GOVERNMENT MEDICAL COLLEGE, HALDWANI",Government,State Quota,31,99,General Surgery-4,General Surgery,UR (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"GOVERNMENT MEDICAL COLLEGE, HALDWANI",Government,State Quota,32,100,Obst. & Gyane-1,Obst. & Gyane,EWS (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"GOVERNMENT MEDICAL COLLEGE, HALDWANI",Government,State Quota,33,01,Obst. & Gyane-2,Obst. & Gyane,SC (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"GOVERNMENT MEDICAL COLLEGE, HALDWANI",Government,State Quota,34,02,Obst. & Gyane-3,Obst. & Gyane,UR (UK WOMEN),Recognized (Filled),0,1,1
+Uttarakhand,"GOVERNMENT MEDICAL COLLEGE, HALDWANI",Government,State Quota,35,03,Obst. & Gyane-4,Obst. & Gyane,UR (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"GOVERNMENT MEDICAL COLLEGE, HALDWANI",Government,State Quota,36,04,Ophthalmology-1,Ophthalmology,UR (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"GOVERNMENT MEDICAL COLLEGE, HALDWANI",Government,State Quota,37,05,Orthopaedics,Orthopaedics,UR (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"GOVERNMENT MEDICAL COLLEGE, HALDWANI",Government,State Quota,38,06,Paediatrics-1,Paediatrics,SC (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"GOVERNMENT MEDICAL COLLEGE, HALDWANI",Government,State Quota,39,07,Paediatrics-2,Paediatrics,OBC (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"GOVERNMENT MEDICAL COLLEGE, HALDWANI",Government,State Quota,40,08,Paediatrics-3,Paediatrics,UR (UK WOMEN),Recognized (Filled),0,1,1
+Uttarakhand,"GOVERNMENT MEDICAL COLLEGE, HALDWANI",Government,State Quota,41,09,Radiation Oncology,Radiation Oncology,UR (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"GOVERNMENT MEDICAL COLLEGE, HALDWANI",Government,State Quota,42,10,Respiratory Medicine,Respiratory Medicine,EWS (UK WOMEN),Recognized (Filled),0,1,1
+Uttarakhand,"GOVERNMENT MEDICAL COLLEGE, HALDWANI",Government,State Quota,43,11,Community Medicine,Community Medicine,SC (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"GOVERNMENT MEDICAL COLLEGE, HALDWANI",Government,State Quota,44,12,Community Medicine,Community Medicine,UR (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"GOVERNMENT MEDICAL COLLEGE, HALDWANI",Government,State Quota,45,13,Microbiology,Microbiology,UR (UK WOMEN),Recognized (Vacant),1,0,1
+Uttarakhand,"GOVERNMENT MEDICAL COLLEGE, HALDWANI",Government,State Quota,46,14,Ophthalmology-1,Ophthalmology,OBC (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"GOVERNMENT MEDICAL COLLEGE, HALDWANI",Government,State Quota,47,15,Respiratory Medicine,Respiratory Medicine,UR (PWD),Recognized (Vacant),1,0,1
+Uttarakhand,"GOVERNMENT MEDICAL COLLEGE, HALDWANI",Government,State Quota,48,16,Respiratory Medicine,Respiratory Medicine,SC (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"VEER CHANDRA SINGH GARHWALI GOVT. INSTITUTE OF MEDICAL SCIENCE & RESEARCH, SRINAGAR (GARHWAL)",Government,State Quota,1,61,Anatomy-1,Anatomy,SC (UK WOMEN),Recognized (Vacant),1,0,1
+Uttarakhand,"VEER CHANDRA SINGH GARHWALI GOVT. INSTITUTE OF MEDICAL SCIENCE & RESEARCH, SRINAGAR (GARHWAL)",Government,State Quota,2,62,Anatomy-2,Anatomy,UR (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"VEER CHANDRA SINGH GARHWALI GOVT. INSTITUTE OF MEDICAL SCIENCE & RESEARCH, SRINAGAR (GARHWAL)",Government,State Quota,3,63,Physiology-1,Physiology,OBC (UK WOMEN),Recognized (Vacant),1,0,1
+Uttarakhand,"VEER CHANDRA SINGH GARHWALI GOVT. INSTITUTE OF MEDICAL SCIENCE & RESEARCH, SRINAGAR (GARHWAL)",Government,State Quota,4,64,Community Medicine-1,Community Medicine,UR (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"VEER CHANDRA SINGH GARHWALI GOVT. INSTITUTE OF MEDICAL SCIENCE & RESEARCH, SRINAGAR (GARHWAL)",Government,State Quota,5,65,Community Medicine-2,Community Medicine,UR (UK WOMEN),Recognized (Filled),0,1,1
+Uttarakhand,"VEER CHANDRA SINGH GARHWALI GOVT. INSTITUTE OF MEDICAL SCIENCE & RESEARCH, SRINAGAR (GARHWAL)",Government,State Quota,6,66,Forensic Medicine-1,Forensic Medicine,SC (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"VEER CHANDRA SINGH GARHWALI GOVT. INSTITUTE OF MEDICAL SCIENCE & RESEARCH, SRINAGAR (GARHWAL)",Government,State Quota,7,67,Forensic Medicine-II,Forensic Medicine-II,UR (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"VEER CHANDRA SINGH GARHWALI GOVT. INSTITUTE OF MEDICAL SCIENCE & RESEARCH, SRINAGAR (GARHWAL)",Government,State Quota,8,68,Microbiology-1,Microbiology,UR (DPW),Recognized (Vacant),1,0,1
+Uttarakhand,"VEER CHANDRA SINGH GARHWALI GOVT. INSTITUTE OF MEDICAL SCIENCE & RESEARCH, SRINAGAR (GARHWAL)",Government,State Quota,9,69,Pathology-1,Pathology,OBC (UK OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"VEER CHANDRA SINGH GARHWALI GOVT. INSTITUTE OF MEDICAL SCIENCE & RESEARCH, SRINAGAR (GARHWAL)",Government,State Quota,10,70,Pathology-2,Pathology,EWS (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"VEER CHANDRA SINGH GARHWALI GOVT. INSTITUTE OF MEDICAL SCIENCE & RESEARCH, SRINAGAR (GARHWAL)",Government,State Quota,11,71,Pharmacology,Pharmacology,SC (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"VEER CHANDRA SINGH GARHWALI GOVT. INSTITUTE OF MEDICAL SCIENCE & RESEARCH, SRINAGAR (GARHWAL)",Government,State Quota,12,72,Anaesthesiology-1,Anaesthesiology,ST (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"VEER CHANDRA SINGH GARHWALI GOVT. INSTITUTE OF MEDICAL SCIENCE & RESEARCH, SRINAGAR (GARHWAL)",Government,State Quota,13,73,Anaesthesiology-II,Anaesthesiology-II,UR (UK WOMEN),Recognized (Filled),0,1,1
+Uttarakhand,"VEER CHANDRA SINGH GARHWALI GOVT. INSTITUTE OF MEDICAL SCIENCE & RESEARCH, SRINAGAR (GARHWAL)",Government,State Quota,14,74,Obst. & Gyane-1,Obst. & Gyane,UR (ORPHAN),Recognized (Vacant),1,0,1
+Uttarakhand,"VEER CHANDRA SINGH GARHWALI GOVT. INSTITUTE OF MEDICAL SCIENCE & RESEARCH, SRINAGAR (GARHWAL)",Government,State Quota,15,75,Ophthalmology,Ophthalmology,UR (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"VEER CHANDRA SINGH GARHWALI GOVT. INSTITUTE OF MEDICAL SCIENCE & RESEARCH, SRINAGAR (GARHWAL)",Government,State Quota,16,76,Paediatrics-1,Paediatrics,SC (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"VEER CHANDRA SINGH GARHWALI GOVT. INSTITUTE OF MEDICAL SCIENCE & RESEARCH, SRINAGAR (GARHWAL)",Government,State Quota,17,77,Paediatrics-2,Paediatrics,OBC (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",Government,State Quota,1,28,Anatomy-1,Anatomy,OBC (DPW),Recognized (Vacant),1,0,1
+Uttarakhand,"GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",Government,State Quota,2,29,Biochemistry,Biochemistry,UR (OEPN),Recognized (Filled),0,1,1
+Uttarakhand,"GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",Government,State Quota,3,30,Physiology-1,Physiology,EWS (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",Government,State Quota,4,31,Physiology-2,Physiology,SC (PWD),Recognized (Vacant),1,0,1
+Uttarakhand,"GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",Government,State Quota,5,32,Community Medicine,Community Medicine,UR (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",Government,State Quota,6,33,Forensic Medicine-1,Forensic Medicine,UR ( UK WOMEN),Recognized (Filled),0,1,1
+Uttarakhand,"GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",Government,State Quota,7,34,Forensic Medicine-2,Forensic Medicine,UR (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",Government,State Quota,8,35,Microbiology-1,Microbiology,OBC (ORPHAN),Recognized (Vacant),1,0,1
+Uttarakhand,"GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",Government,State Quota,9,36,Microbiology-2,Microbiology,SC (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",Government,State Quota,10,37,Pathalogy-1,Pathalogy,UR (OPEN),Recognized(Filled),0,1,1
+Uttarakhand,"GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",Government,State Quota,11,38,Pathalogy-2,Pathalogy,UR (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",Government,State Quota,12,39,Pathalogy-3,Pathalogy,UR (UK WOMEN),Recognized (Vacant),1,0,1
+Uttarakhand,"GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",Government,State Quota,13,40,Pharmacology-1,Pharmacology,EWS (UK WOMEN),Recognized (Vacant),1,0,1
+Uttarakhand,"GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",Government,State Quota,14,41,Pharmacology-2,Pharmacology,SC (UK WOMEN),Recognized (Vacant),1,0,1
+Uttarakhand,"GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",Government,State Quota,15,42,Anaesthesiology-1,Anaesthesiology,OBC (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",Government,State Quota,16,43,Anaesthesiology-2,Anaesthesiology,UR (PWD),Recognized (Vacant),1,0,1
+Uttarakhand,"GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",Government,State Quota,17,44,Anaesthesiology-3,Anaesthesiology,UR (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",Government,State Quota,18,45,Anaesthesiology-4,Anaesthesiology,UR (UK WOMEN),Recognized (Filled),0,1,1
+Uttarakhand,"GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",Government,State Quota,19,46,Anaesthesiology-5,Anaesthesiology,SC (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",Government,State Quota,20,47,ENT,ENT,UR (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",Government,State Quota,21,48,General Medicine-1,General Medicine,ST (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",Government,State Quota,22,49,General Medicine-2,General Medicine,OBC (UK WOMEN),Recognized (Filled),0,1,1
+Uttarakhand,"GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",Government,State Quota,23,50,General Surgery-1,General Surgery,EWS (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",Government,State Quota,24,51,General Surgery-2,General Surgery,SC (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",Government,State Quota,25,52,General Surgery-3,General Surgery,UR (DPW),Recognized (Filled),0,1,1
+Uttarakhand,"GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",Government,State Quota,26,53,Obst. & Gyane-1,Obst. & Gyane,UR (UK WOMEN),Recognized (Filled),0,1,1
+Uttarakhand,"GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",Government,State Quota,27,54,Obst. & Gyane-2,Obst. & Gyane,OBC (PWD),Recognized (Vacant),1,0,1
+Uttarakhand,"GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",Government,State Quota,28,55,Obst. & Gyane-3,Obst. & Gyane,UR (ORPHAN),Recognized(Vacant),1,0,1
+Uttarakhand,"GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",Government,State Quota,29,56,Obst. & Gyane-4,Obst. & Gyane,SC(UK WOMEN),Recognized (Filled),0,1,1
+Uttarakhand,"GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",Government,State Quota,30,57,Obst. & Gyane-5,Obst. & Gyane,UR (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",Government,State Quota,31,58,Ophthalmology-1,Ophthalmology,UR (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",Government,State Quota,32,59,Ophthalmology-2,Ophthalmology,UR (UK WOMEN),Recognized (Filled),0,1,1
+Uttarakhand,"GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",Government,State Quota,33,60,Orthopaedics-1,Orthopaedics,EWS (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",Government,State Quota,34,61,Paediatrics-1,Paediatrics,SC (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",Government,State Quota,35,62,Paediatrics-2,Paediatrics,UR (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",Government,State Quota,36,63,Paediatrics-3,Paediatrics,OBC OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",Government,State Quota,37,64,Paediatrics-4,Paediatrics,UR (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",Government,State Quota,38,65,Respiratory Medicine,Respiratory Medicine,UR (UK WOMEN),Recognized (Filled),0,1,1
+Uttarakhand,"GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",Government,State Quota,39,66,Biochemisty,Biochemisty,SC (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",Government,State Quota,40,67,Community Medicine-I,Community Medicine-I,UR (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",Government,State Quota,41,68,Community Medicine-II,Community Medicine-II,UR (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",Government,State Quota,42,69,Community Medicine -III,Community Medicine -III,OBC (UK WOMEN),Recognized (Vacant),1,0,1
+Uttarakhand,"GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",Government,State Quota,43,70,Microbiology-1,Microbiology,EWS (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",Government,State Quota,44,71,"Dermatology, Venereology & Leprosy","Dermatology, Venereology & Leprosy",SC (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",Government,State Quota,45,72,ENT-1,ENT,ST (UK WOMEN),Recognized (Vacant),1,0,1
+Uttarakhand,"GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",Government,State Quota,46,73,General Medicine-1,General Medicine,UR (UK WOMEN),Recognized (Vacant),1,0,1
+Uttarakhand,"GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",Government,State Quota,47,74,General Medicine-1I,General Medicine-1I,UR (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",Government,State Quota,48,75,Orthopaedics-1,Orthopaedics,UR (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",Government,State Quota,49,76,Radiodiagnosis,Radiodiagnosis,SC (UK WOMEN),Recognized (Vacant),1,0,1
+Uttarakhand,"GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",Government,State Quota,50,77,Respiratory Medicine,Respiratory Medicine,OBC (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SOBHAN SINGH JEENA GOVT. INSTITUTE OF MEDICAL SCIENCE & RESEARCH, ALMORA",Government,State Quota,1,18,Anatomy-1,Anatomy,UR (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SOBHAN SINGH JEENA GOVT. INSTITUTE OF MEDICAL SCIENCE & RESEARCH, ALMORA",Government,State Quota,2,19,Anatomy-II,Anatomy-II,OBC (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SOBHAN SINGH JEENA GOVT. INSTITUTE OF MEDICAL SCIENCE & RESEARCH, ALMORA",Government,State Quota,3,20,Physiology,Physiology,EWS (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SOBHAN SINGH JEENA GOVT. INSTITUTE OF MEDICAL SCIENCE & RESEARCH, ALMORA",Government,State Quota,4,21,Forensic Medicine-I,Forensic Medicine-I,SC (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SOBHAN SINGH JEENA GOVT. INSTITUTE OF MEDICAL SCIENCE & RESEARCH, ALMORA",Government,State Quota,5,22,Forensic Medicine-II,Forensic Medicine-II,UR (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SOBHAN SINGH JEENA GOVT. INSTITUTE OF MEDICAL SCIENCE & RESEARCH, ALMORA",Government,State Quota,6,23,Microbiology-I,Microbiology-I,UR (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SOBHAN SINGH JEENA GOVT. INSTITUTE OF MEDICAL SCIENCE & RESEARCH, ALMORA",Government,State Quota,7,24,Microbiology-II,Microbiology-II,ST (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SOBHAN SINGH JEENA GOVT. INSTITUTE OF MEDICAL SCIENCE & RESEARCH, ALMORA",Government,State Quota,8,25,Pathology-1,Pathology,UR( UK WOMEN),Recognized (Filled),0,1,1
+Uttarakhand,"SOBHAN SINGH JEENA GOVT. INSTITUTE OF MEDICAL SCIENCE & RESEARCH, ALMORA",Government,State Quota,9,26,Pharmacology-I,Pharmacology-I,SC (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SOBHAN SINGH JEENA GOVT. INSTITUTE OF MEDICAL SCIENCE & RESEARCH, ALMORA",Government,State Quota,10,27,Pharmacology-II,Pharmacology-II,UR (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SOBHAN SINGH JEENA GOVT. INSTITUTE OF MEDICAL SCIENCE & RESEARCH, ALMORA",Government,State Quota,11,28,Anaesthesiology -1,Anaesthesiology,OBC (UK WOMEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SOBHAN SINGH JEENA GOVT. INSTITUTE OF MEDICAL SCIENCE & RESEARCH, ALMORA",Government,State Quota,12,29,General Medicine,General Medicine,UR (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SOBHAN SINGH JEENA GOVT. INSTITUTE OF MEDICAL SCIENCE & RESEARCH, ALMORA",Government,State Quota,13,30,Obst. & Gyane,Obst. & Gyane,EWS (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SOBHAN SINGH JEENA GOVT. INSTITUTE OF MEDICAL SCIENCE & RESEARCH, ALMORA",Government,State Quota,14,31,Ophthalmology,Ophthalmology,SC (UK WOMEN),Recognized (Filled),0,1,1
+Uttarakhand,"SOBHAN SINGH JEENA GOVT. INSTITUTE OF MEDICAL SCIENCE & RESEARCH, ALMORA",Government,State Quota,15,32,Orthopaedics,Orthopaedics,UR (UK WOMEN),Recognized (Filled),0,1,1
+Uttarakhand,"SOBHAN SINGH JEENA GOVT. INSTITUTE OF MEDICAL SCIENCE & RESEARCH, ALMORA",Government,State Quota,16,33,Paediatrics,Paediatrics,UR (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"SOBHAN SINGH JEENA GOVT. INSTITUTE OF MEDICAL SCIENCE & RESEARCH, ALMORA",Government,State Quota,17,34,Paediatrics,Paediatrics,UR (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"SOBHAN SINGH JEENA GOVT. INSTITUTE OF MEDICAL SCIENCE & RESEARCH, ALMORA",Government,State Quota,18,35,Respiratory Medicine,Respiratory Medicine,OBC (UK WOMEN),Recognized (Filled),0,1,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,1,10,Anatomy-1,Anatomy,UR (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,2,11,Anatomy-1,Anatomy,SC (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,3,12,Biochemistry-1,Biochemistry,UR (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,4,13,Physiology-1,Physiology,UR (UK WOMEN),Recognized (Vacant),1,0,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,5,14,Physiology-2,Physiology,OBC (UK WOMEN),Recognized (Vacant),1,0,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,6,15,Community Medicine -1,Community Medicine,UR (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,7,16,Community Medicine -2,Community Medicine,SC (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,8,17,Microbiology-1,Microbiology,UR (DPW),Recognized (Vacant),1,0,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,9,18,Pathology-1,Pathology,UR (UK WOMEN),Recognized (Vacant),1,0,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,10,19,Pathology-2,Pathology,OBC (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,11,20,Pathology-3,Pathology,UR (ORPHAN),Recognized (Vacant),1,0,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,12,21,Pathology-4,Pathology,SC (UK WOMEN),Recognized (Vacant),1,0,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,13,22,Pharmacology-1,Pharmacology,UR (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,14,23,Pharmacology-II,Pharmacology-II,UR (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,15,24,Anesthesiology-1,Anesthesiology,ST (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,16,25,Anesthesiology-2,Anesthesiology,UR (UK WOMEN),Recognized (Filled),0,1,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,17,26,Anesthesiology-3,Anesthesiology,SC (DPW),Recognized (Vacant),1,0,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,18,27,Anesthesiology-4,Anesthesiology,UR (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,19,28,Anesthesiology-5,Anesthesiology,OBC (OPEN)),Recognized (Vacant),1,0,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,20,29,Anesthesiology-6,Anesthesiology,UR (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,21,30,"Dermatology, Venereology &
+Leprosy-1","Dermatology, Venereology &
+Leprosy",UR (UK WOMEN),Recognized (Filled),0,1,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,22,31,Emergency Medicine,Emergency Medicine,SC (ORPHAN),Recognized (Vacant),1,0,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,23,32,ENT-1,ENT,UR (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,24,33,ENT-2,ENT,UR (PWD),Recognized (Vacant),1,0,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,25,34,"Immuno Hematology & Blood
+Transfusion-1","Immuno Hematology & Blood
+Transfusion",UR (UK WOMEN),Recognized (Vacant),1,0,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,26,35,General Medicine-1,General Medicine,OBC (UK WOMEN),Recognized (Filled),0,1,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,27,36,General Medicine-2,General Medicine,SC (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,28,37,General Medicine-3,General Medicine,UR (F.F),Recognized (Filled),0,1,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,29,38,General Medicine-4,General Medicine,UR (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,30,39,General Medicine-5,General Medicine,UR (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,31,40,General Medicine-6,General Medicine,UR (UK WOMEN),Recognized (Filled),0,1,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,32,41,General Medicine-7,General Medicine,SC (UK WOMEN),Recognized (Vacant),1,0,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,33,42,General Medicine-8,General Medicine,OBC (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,34,43,General Surgery-1,General Surgery,UR (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,35,44,General Surgery-2,General Surgery,UR (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,36,45,General Surgery-3,General Surgery,UR (UK WOMEN),Recognized (Filled),0,1,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,37,46,General Surgery-4,General Surgery,SC (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,38,47,General Surgery-5,General Surgery,UR (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,39,48,General Surgery-6,General Surgery,ST (UK WOMEN),Recognized (Vacant),1,0,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,40,49,General Surgery-7,General Surgery,OBC (PWD),Recognized (Vacant),1,0,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,41,50,Obst. & Gyane-1,Obst. & Gyane,UR (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,42,51,Obst. & Gyane-2,Obst. & Gyane,SC (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,43,52,Obst. & Gyane-3,Obst. & Gyane,UR (UK WOMEN),Recognized (Filled),0,1,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,44,53,Ophthalmology-1,Ophthalmology,UR (DPW),Recognized (Filled),0,1,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,45,54,Ophthalmology-2,Ophthalmology,OBC (UK WOMEN),Recognized (Filled),0,1,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,46,55,Orthopaedics-1,Orthopaedics,UR (ORPHAN),Recognized(Vacant),1,0,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,47,56,Orthopaedics-2,Orthopaedics,SC (UK WOMEN),Recognized (Vacant),1,0,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,48,57,Orthopaedics-3,Orthopaedics,UR (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,49,58,Paediatrics-1,Paediatrics,UR (UK WOMEN),Recognized (Vacant),1,0,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,50,59,Paediatrics-2,Paediatrics,UR (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,51,60,Paediatrics-3,Paediatrics,UR (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,52,61,Paediatrics-4,Paediatrics,SC (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,53,62,Paediatrics-5,Paediatrics,UR (UK WOMEN),Recognized (Filled),0,1,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,54,63,Paediatrics-6,Paediatrics,OBC (F.F),Recognized (Vacant),1,0,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,55,64,Paediatrics-7,Paediatrics,UR (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,56,65,Psychiatry-1,Psychiatry,UR (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,57,66,Psychiatry-2,Psychiatry,SC (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,58,67,Radiodiagnosis-1,Radiodiagnosis,UR (UK WOMEN),Recognized (Filled),0,1,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,59,68,Radiodiagnosis-2,Radiodiagnosis,UR (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,60,69,Radiodiagnosis-3,Radiodiagnosis,OBC (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,61,70,Radiodiagnosis-4,Radiodiagnosis,UR (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,62,71,Radiodiagnosis-5,Radiodiagnosis,SC (UK WOMEN),Recognized (Vacant),1,0,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,63,72,Radiation Oncology-1,Radiation Oncology,ST (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,64,73,Respiratory Medicine,Respiratory Medicine,UR (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",Private,State Quota,65,74,Respiratory Medicine,Respiratory Medicine,UR (UK WOMEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,1,50,Anatomy-1,Anatomy,UR (OEPN),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,2,51,Anatomy-2,Anatomy,SC (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,3,52,Anatomy-3,Anatomy,UR (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,4,53,Biochemistry-I,Biochemistry-I,UR (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,5,54,Biochemistry-II,Biochemistry-II,OBC (F.F),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,6,55,Physiology-1,Physiology,UR (UK WOMEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,7,56,Physiology-2,Physiology,SC (UK WOMEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,8,57,Physiology-3,Physiology,UR (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,9,58,Community Medicine-1,Community Medicine,UR (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,10,59,Community Medicine-2,Community Medicine,UR (UK WOMEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,11,60,Community Medicine-3,Community Medicine,UR (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,12,61,Community Medicine-4,Community Medicine,SC (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,13,62,Community Medicine-5,Community Medicine,UR (DPW),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,14,63,Microbiology-1,Microbiology,OBC (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,15,64,Microbiology-2,Microbiology,UR (UK WOMEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,16,65,Microbiology-3,Microbiology,UR (ORPHAN),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,17,66,Microbiology-4,Microbiology,SC (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,18,67,Pathology-1,Pathology,UR (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,19,68,Pathology-2,Pathology,UR (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,20,69,Pathology-3,Pathology,OBC (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,21,70,Pathology-4,Pathology,UR (UK WOMEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,22,71,Pathology-5,Pathology,SC (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,23,72,Pathology-6,Pathology,ST (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,24,73,Pathology-7,Pathology,UR (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,25,74,Pharmacology-1,Pharmacology,UR (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,26,75,Pharmacology-2,Pharmacology,UR (UK WOMEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,27,76,Pharmacology-3,Pharmacology,SC (UK WOMEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,28,77,Anaesthesiology-1,Anaesthesiology,OBC (UK WOMEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,29,78,Anaesthesiology-2,Anaesthesiology,UR (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,30,79,Anaesthesiology-3,Anaesthesiology,UR (PWD),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,31,80,Anaesthesiology-4,Anaesthesiology,UR (UK WOMEN),Recognized (Filled),0,1,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,32,81,Anaesthesiology-5,Anaesthesiology,SC (PWD),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,33,82,Anaesthesiology-6,Anaesthesiology,UR (F.F),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,34,83,Anaesthesiology-7,Anaesthesiology,UR (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,35,84,Anaesthesiology-8,Anaesthesiology,OBC (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,36,85,Anaesthesiology-9,Anaesthesiology,UR (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,37,86,Anaesthesiology-10,Anaesthesiology,SC (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,38,87,Anaesthesiology-11,Anaesthesiology,UR (UK WOMEN),Recognized (Filled),0,1,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,39,88,Anaesthesiology-12,Anaesthesiology,UR (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,40,89,Dermatolgy-1,Dermatolgy,UR (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,41,90,Dermatolgy-2,Dermatolgy,UR (UK WOMEN),Recognized (Filled),0,1,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,42,91,Emergency Medicine-I,Emergency Medicine-I,OBC (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,43,92,Emergency Medicine-II,Emergency Medicine-II,UR (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,44,93,ENT-1,ENT,SC (UK WOMEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,45,94,ENT-2,ENT,UR (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,46,95,ENT-3,ENT,UR (UK WOMEN),Recognized (Filled),0,1,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,47,96,ENT-4,ENT,ST (UK WOMEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,48,97,ENT-5,ENT,UR (DPW),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,49,98,General Medicine-1,General Medicine,OBC (UK WOMEN),Recognized (Filled),0,1,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,50,99,General Medicine-2,General Medicine,UR (ORPHAN),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,51,100,General Medicine-3,General Medicine,UR (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,52,01,GeneralMedicine-4,GeneralMedicine,SC (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,53,02,General Medicine-5,General Medicine,UR (UK WOMEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,54,03,General Medicine-6,General Medicine,UR (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,55,04,GeneralMedicine-7,GeneralMedicine,UR (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,56,05,General Medicine-8,General Medicine,UR (UK WOMEN),Recognized (Filled),0,1,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,57,06,General Medicine-9,General Medicine,SC (DPW),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,58,07,General Medicine-10,General Medicine,OBC (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,59,08,General Surgery-1,General Surgery,UR (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,60,09,General Surgery-2,General Surgery,UR (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,61,10,General Surgery-3,General Surgery,UR (UK WOMEN),Recognized (Filled),0,1,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,62,11,General Surgery-4,General Surgery,SC (UK WOMEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,63,12,General Surgery-5,General Surgery,UR (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,64,13,General Surgery-6,General Surgery,UR (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,65,14,General Surgery-7,General Surgery,OBC (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,66,15,General Surgery-8,General Surgery,UR (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,67,16,General Surgery-9,General Surgery,SC (ORPHAN),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,68,17,General Surgery-10,General Surgery,UR (UK WOMEN),Recognized (Filled),0,1,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,69,18,Obst. & Gyane-1,Obst. & Gyane,UR (PWD),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,70,19,Obst. & Gyane-2,Obst. & Gyane,OBC (UK WOMEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,71,20,Obst. & Gyane-3,Obst. & Gyane,UR (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,72,21,Obst. & Gyane-4,Obst. & Gyane,SC (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,73,22,Obst. & Gyane-5,Obst. & Gyane,UR (UK WOMEN),Recognized (Filled),0,1,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,74,23,Ophthalmology-1,Ophthalmology,UR (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,75,24,Ophthalmology-2,Ophthalmology,ST (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,76,25,Ophthalmology-3,Ophthalmology,UR (DPW),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,77,26,Ophthalmology-4,Ophthalmology,SC (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,78,27,Ophthalmology-5,Ophthalmology,UR (UK WOMEN),Recognized (Filled),0,1,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,79,28,Orthopaedics-1,Orthopaedics,OBC (DPW),"R i d (Fill d)
+Recognized (Vacant)",1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,80,29,Orthopaedics-2,Orthopaedics,UR (ORPHAN),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,81,30,Orthopaedics-3,Orthopaedics,UR (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,82,31,Orthopaedics-4,Orthopaedics,SC (UK WOMEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,83,32,Orthopaedics-5,Orthopaedics,UR (UK WOMEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,84,33,Pediatrics-1,Pediatrics,UR (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,85,34,Pediatrics-2,Pediatrics,UR (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,86,35,Pediatrics-3,Pediatrics,OBC (ORPHAN),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,87,36,Pediatrics-4,Pediatrics,SC (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,88,37,Pediatrics-5,Pediatrics,UR (UK WOMEN),Recognized (Filled),0,1,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,89,38,Psychiatry-1,Psychiatry,UR (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,90,39,Psychiatry-2,Psychiatry,UR (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,91,40,Psychiatry-3,Psychiatry,UR (UK WOMEN),Recognized (Filled),0,1,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,92,41,Psychiatry-4,Psychiatry,SC (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,93,42,Radiodiagnosis-1,Radiodiagnosis,OBC (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,94,43,Radiodiagnosis-2,Radiodiagnosis,UR (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,95,44,Radiodiagnosis-3,Radiodiagnosis,UR (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,96,45,Radiodiagnosis-4,Radiodiagnosis,UR(OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,97,46,Radiodiagnosis-5,Radiodiagnosis,SC (UK WOMEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,98,47,Radiodiagnosis-6,Radiodiagnosis,UR (UK WOMEN),Recognized (Filled),0,1,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,99,48,Radiodiagnosis-7,Radiodiagnosis,ST (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,100,49,Radiodiagnosis-8,Radiodiagnosis,OBC (UK WOMEN),Recognized (Filled),0,1,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,101,50,Radidtion Oncology,Radidtion Oncology,UR (ORPHAN),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,102,51,"TB & Respiratory
+Medicine/Pulmonary
+Medicine","TB & Respiratory
+Medicine/Pulmonary
+Medicine",SC (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,103,52,"TB & Respiratory
+Medicine/Pulmonary
+Medicine","TB & Respiratory
+Medicine/Pulmonary
+Medicine",UR (F.F),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,104,53,"Immuno Haematology &
+Blood Transfusion","Immuno Haematology &
+Blood Transfusion",UR (PWD),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,105,54,Obst. & Gyane,Obst. & Gyane,OBC (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,106,55,Orthopaedics,Orthopaedics,UR (DPW),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,107,56,Pediatrics,Pediatrics,SC (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,108,57,"TB & Respiratory
+Medicine/Pulmonary
+Medicine","TB & Respiratory
+Medicine/Pulmonary
+Medicine",UR (UK WOMEN),Recognized (Vacant),1,0,1
+Uttarakhand,"SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",Private,State Quota,109,58,"TB & Respiratory
+Medicine/Pulmonary
+Medicine","TB & Respiratory
+Medicine/Pulmonary
+Medicine",UR (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"GAUTAM BUDDHA CHIKITSA MAHAVIDYALAYA, DEHRADUN",Private,State Quota,1,16,Anesthesia-1,Anesthesia,SC (UK WOMEN),Recognized (Vacant),1,0,1
+Uttarakhand,"GAUTAM BUDDHA CHIKITSA MAHAVIDYALAYA, DEHRADUN",Private,State Quota,2,17,Anesthesia-2,Anesthesia,UR (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"GAUTAM BUDDHA CHIKITSA MAHAVIDYALAYA, DEHRADUN",Private,State Quota,3,18,"Dermatology, Venereology & Leprosy","Dermatology, Venereology & Leprosy",UR (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"GAUTAM BUDDHA CHIKITSA MAHAVIDYALAYA, DEHRADUN",Private,State Quota,4,19,General Medicine -I,General Medicine -I,OBC (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"GAUTAM BUDDHA CHIKITSA MAHAVIDYALAYA, DEHRADUN",Private,State Quota,5,20,General Medicine -II,General Medicine -II,UR (UK WOMEN),Recognized (Filled),0,1,1
+Uttarakhand,"GAUTAM BUDDHA CHIKITSA MAHAVIDYALAYA, DEHRADUN",Private,State Quota,6,21,General Surgery,General Surgery,SC (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"GAUTAM BUDDHA CHIKITSA MAHAVIDYALAYA, DEHRADUN",Private,State Quota,7,22,Obst. & Gyane-1,Obst. & Gyane,UR (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"GAUTAM BUDDHA CHIKITSA MAHAVIDYALAYA, DEHRADUN",Private,State Quota,8,23,Obst. & Gyane-2,Obst. & Gyane,UR (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"GAUTAM BUDDHA CHIKITSA MAHAVIDYALAYA, DEHRADUN",Private,State Quota,9,24,Ophthalmology-1,Ophthalmology,ST (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"GAUTAM BUDDHA CHIKITSA MAHAVIDYALAYA, DEHRADUN",Private,State Quota,10,25,Ophthalmology-1,Ophthalmology,UR (UK WOMEN),Recognized (Vacant),1,0,1
+Uttarakhand,"GAUTAM BUDDHA CHIKITSA MAHAVIDYALAYA, DEHRADUN",Private,State Quota,11,26,Orthopaedics,Orthopaedics,SC (OPEN),Recognized (Vacant),1,0,1
+Uttarakhand,"GAUTAM BUDDHA CHIKITSA MAHAVIDYALAYA, DEHRADUN",Private,State Quota,12,27,Orthopaedics,Orthopaedics,UR (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"GAUTAM BUDDHA CHIKITSA MAHAVIDYALAYA, DEHRADUN",Private,State Quota,13,28,Paediatrics-I,Paediatrics-I,OBC (UK WOMEN),Recognized (Vacant),1,0,1
+Uttarakhand,"GAUTAM BUDDHA CHIKITSA MAHAVIDYALAYA, DEHRADUN",Private,State Quota,14,29,Paediatrics-II,Paediatrics-II,UR (OPEN),Recognized (Filled),0,1,1
+Uttarakhand,"GAUTAM BUDDHA CHIKITSA MAHAVIDYALAYA, DEHRADUN",Private,State Quota,15,30,Paediatrics-III,Paediatrics-III,UR (UK WOMEN),Recognized (Vacant),1,0,1
+Uttarakhand,"GAUTAM BUDDHA CHIKITSA MAHAVIDYALAYA, DEHRADUN",Private,State Quota,16,31,Radiodiagnosis,Radiodiagnosis,SC (OPEN),Recognized (Filled),0,1,1

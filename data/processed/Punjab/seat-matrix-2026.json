@@ -1,0 +1,5246 @@
+[
+  {
+    "optionId": 512680,
+    "instituteId": 280,
+    "courseId": 32,
+    "quotaId": 559,
+    "instituteCode": "",
+    "instituteName": "Adesh Institute of Medical Sciences & Research, Bathinda",
+    "programRaw": "MD/MS Anaesthesia",
+    "totalSeats": 5,
+    "categorySeats": {
+      "3": 1,
+      "1": 2,
+      "4": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Open Quota (All India Basis)",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512679,
+    "instituteId": 280,
+    "courseId": 32,
+    "quotaId": 552,
+    "instituteCode": "",
+    "instituteName": "Adesh Institute of Medical Sciences & Research, Bathinda",
+    "programRaw": "MD/MS Anaesthesia",
+    "totalSeats": 2,
+    "categorySeats": {
+      "2": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Adesh Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882647,
+    "instituteId": 280,
+    "courseId": 34,
+    "quotaId": 552,
+    "instituteCode": "",
+    "instituteName": "Adesh Institute of Medical Sciences & Research, Bathinda",
+    "programRaw": "MD/MS Anatomy",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Adesh Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882648,
+    "instituteId": 280,
+    "courseId": 34,
+    "quotaId": 559,
+    "instituteCode": "",
+    "instituteName": "Adesh Institute of Medical Sciences & Research, Bathinda",
+    "programRaw": "MD/MS Anatomy",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Open Quota (All India Basis)",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882649,
+    "instituteId": 280,
+    "courseId": 37,
+    "quotaId": 552,
+    "instituteCode": "",
+    "instituteName": "Adesh Institute of Medical Sciences & Research, Bathinda",
+    "programRaw": "MD/MS Biochemistry",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Adesh Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882650,
+    "instituteId": 280,
+    "courseId": 37,
+    "quotaId": 559,
+    "instituteCode": "",
+    "instituteName": "Adesh Institute of Medical Sciences & Research, Bathinda",
+    "programRaw": "MD/MS Biochemistry",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Open Quota (All India Basis)",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512682,
+    "instituteId": 280,
+    "courseId": 42,
+    "quotaId": 552,
+    "instituteCode": "",
+    "instituteName": "Adesh Institute of Medical Sciences & Research, Bathinda",
+    "programRaw": "MD/MS Dermatology Venerology & Leprosy",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Adesh Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512708,
+    "instituteId": 280,
+    "courseId": 68,
+    "quotaId": 559,
+    "instituteCode": "",
+    "instituteName": "Adesh Institute of Medical Sciences & Research, Bathinda",
+    "programRaw": "MD/MS ENT",
+    "totalSeats": 1,
+    "categorySeats": {
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Open Quota (All India Basis)",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 516794,
+    "instituteId": 280,
+    "courseId": 46,
+    "quotaId": 559,
+    "instituteCode": "",
+    "instituteName": "Adesh Institute of Medical Sciences & Research, Bathinda",
+    "programRaw": "MD/MS General Medicine",
+    "totalSeats": 5,
+    "categorySeats": {
+      "3": 1,
+      "1": 2,
+      "4": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Open Quota (All India Basis)",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512685,
+    "instituteId": 280,
+    "courseId": 46,
+    "quotaId": 552,
+    "instituteCode": "",
+    "instituteName": "Adesh Institute of Medical Sciences & Research, Bathinda",
+    "programRaw": "MD/MS General Medicine",
+    "totalSeats": 2,
+    "categorySeats": {
+      "2": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Adesh Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512711,
+    "instituteId": 280,
+    "courseId": 69,
+    "quotaId": 552,
+    "instituteCode": "",
+    "instituteName": "Adesh Institute of Medical Sciences & Research, Bathinda",
+    "programRaw": "MD/MS General Surgery",
+    "totalSeats": 2,
+    "categorySeats": {
+      "3": 1,
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Adesh Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512712,
+    "instituteId": 280,
+    "courseId": 69,
+    "quotaId": 559,
+    "instituteCode": "",
+    "instituteName": "Adesh Institute of Medical Sciences & Research, Bathinda",
+    "programRaw": "MD/MS General Surgery",
+    "totalSeats": 4,
+    "categorySeats": {
+      "1": 2,
+      "9": 1,
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Open Quota (All India Basis)",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512687,
+    "instituteId": 280,
+    "courseId": 49,
+    "quotaId": 552,
+    "instituteCode": "",
+    "instituteName": "Adesh Institute of Medical Sciences & Research, Bathinda",
+    "programRaw": "MD/MS Immuno Haematology & Blood Transfusion",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Adesh Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512688,
+    "instituteId": 280,
+    "courseId": 49,
+    "quotaId": 559,
+    "instituteCode": "",
+    "instituteName": "Adesh Institute of Medical Sciences & Research, Bathinda",
+    "programRaw": "MD/MS Immuno Haematology & Blood Transfusion",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Open Quota (All India Basis)",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 516795,
+    "instituteId": 280,
+    "courseId": 51,
+    "quotaId": 552,
+    "instituteCode": "",
+    "instituteName": "Adesh Institute of Medical Sciences & Research, Bathinda",
+    "programRaw": "MD/MS Microbiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Adesh Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512809,
+    "instituteId": 280,
+    "courseId": 51,
+    "quotaId": 559,
+    "instituteCode": "",
+    "instituteName": "Adesh Institute of Medical Sciences & Research, Bathinda",
+    "programRaw": "MD/MS Microbiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Open Quota (All India Basis)",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512815,
+    "instituteId": 280,
+    "courseId": 70,
+    "quotaId": 559,
+    "instituteCode": "",
+    "instituteName": "Adesh Institute of Medical Sciences & Research, Bathinda",
+    "programRaw": "MD/MS Obst. & Gynae",
+    "totalSeats": 2,
+    "categorySeats": {
+      "4": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Open Quota (All India Basis)",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512715,
+    "instituteId": 280,
+    "courseId": 70,
+    "quotaId": 552,
+    "instituteCode": "",
+    "instituteName": "Adesh Institute of Medical Sciences & Research, Bathinda",
+    "programRaw": "MD/MS Obst. & Gynae",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Adesh Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882660,
+    "instituteId": 280,
+    "courseId": 71,
+    "quotaId": 559,
+    "instituteCode": "",
+    "instituteName": "Adesh Institute of Medical Sciences & Research, Bathinda",
+    "programRaw": "MD/MS Opthalmology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Open Quota (All India Basis)",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512720,
+    "instituteId": 280,
+    "courseId": 72,
+    "quotaId": 559,
+    "instituteCode": "",
+    "instituteName": "Adesh Institute of Medical Sciences & Research, Bathinda",
+    "programRaw": "MD/MS Orthopaedics",
+    "totalSeats": 3,
+    "categorySeats": {
+      "3": 1,
+      "1": 1,
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Open Quota (All India Basis)",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512719,
+    "instituteId": 280,
+    "courseId": 72,
+    "quotaId": 552,
+    "instituteCode": "",
+    "instituteName": "Adesh Institute of Medical Sciences & Research, Bathinda",
+    "programRaw": "MD/MS Orthopaedics",
+    "totalSeats": 3,
+    "categorySeats": {
+      "2": 3
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Adesh Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512810,
+    "instituteId": 280,
+    "courseId": 53,
+    "quotaId": 559,
+    "instituteCode": "",
+    "instituteName": "Adesh Institute of Medical Sciences & Research, Bathinda",
+    "programRaw": "MD/MS Paediatrics",
+    "totalSeats": 1,
+    "categorySeats": {
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Open Quota (All India Basis)",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512694,
+    "instituteId": 280,
+    "courseId": 55,
+    "quotaId": 559,
+    "instituteCode": "",
+    "instituteName": "Adesh Institute of Medical Sciences & Research, Bathinda",
+    "programRaw": "MD/MS Pathology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Open Quota (All India Basis)",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512693,
+    "instituteId": 280,
+    "courseId": 55,
+    "quotaId": 552,
+    "instituteCode": "",
+    "instituteName": "Adesh Institute of Medical Sciences & Research, Bathinda",
+    "programRaw": "MD/MS Pathology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "2": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Adesh Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882665,
+    "instituteId": 280,
+    "courseId": 57,
+    "quotaId": 552,
+    "instituteCode": "",
+    "instituteName": "Adesh Institute of Medical Sciences & Research, Bathinda",
+    "programRaw": "MD/MS Pharmacology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Adesh Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 516797,
+    "instituteId": 280,
+    "courseId": 57,
+    "quotaId": 559,
+    "instituteCode": "",
+    "instituteName": "Adesh Institute of Medical Sciences & Research, Bathinda",
+    "programRaw": "MD/MS Pharmacology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Open Quota (All India Basis)",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882667,
+    "instituteId": 280,
+    "courseId": 59,
+    "quotaId": 552,
+    "instituteCode": "",
+    "instituteName": "Adesh Institute of Medical Sciences & Research, Bathinda",
+    "programRaw": "MD/MS Physiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Adesh Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882668,
+    "instituteId": 280,
+    "courseId": 59,
+    "quotaId": 559,
+    "instituteCode": "",
+    "instituteName": "Adesh Institute of Medical Sciences & Research, Bathinda",
+    "programRaw": "MD/MS Physiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Open Quota (All India Basis)",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512703,
+    "instituteId": 280,
+    "courseId": 63,
+    "quotaId": 559,
+    "instituteCode": "",
+    "instituteName": "Adesh Institute of Medical Sciences & Research, Bathinda",
+    "programRaw": "MD/MS Preventive & social Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Open Quota (All India Basis)",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512702,
+    "instituteId": 280,
+    "courseId": 63,
+    "quotaId": 552,
+    "instituteCode": "",
+    "instituteName": "Adesh Institute of Medical Sciences & Research, Bathinda",
+    "programRaw": "MD/MS Preventive & social Medicine",
+    "totalSeats": 2,
+    "categorySeats": {
+      "2": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Adesh Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512696,
+    "instituteId": 280,
+    "courseId": 60,
+    "quotaId": 559,
+    "instituteCode": "",
+    "instituteName": "Adesh Institute of Medical Sciences & Research, Bathinda",
+    "programRaw": "MD/MS Psychiatry",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Open Quota (All India Basis)",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512700,
+    "instituteId": 280,
+    "courseId": 62,
+    "quotaId": 559,
+    "instituteCode": "",
+    "instituteName": "Adesh Institute of Medical Sciences & Research, Bathinda",
+    "programRaw": "MD/MS Radio-diagnosis",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Open Quota (All India Basis)",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 516798,
+    "instituteId": 280,
+    "courseId": 67,
+    "quotaId": 559,
+    "instituteCode": "",
+    "instituteName": "Adesh Institute of Medical Sciences & Research, Bathinda",
+    "programRaw": "MD/MS Tuberculosis & Respiratory Medicine",
+    "totalSeats": 2,
+    "categorySeats": {
+      "9": 1,
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Open Quota (All India Basis)",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512591,
+    "instituteId": 277,
+    "courseId": 32,
+    "quotaId": 555,
+    "instituteCode": "",
+    "instituteName": "Christian Medical College, Ludhiana",
+    "programRaw": "MD/MS Anaesthesia",
+    "totalSeats": 3,
+    "categorySeats": {
+      "1": 3
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab CMC Minority Quota (Category B)",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512590,
+    "instituteId": 277,
+    "courseId": 32,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Christian Medical College, Ludhiana",
+    "programRaw": "MD/MS Anaesthesia",
+    "totalSeats": 4,
+    "categorySeats": {
+      "2": 4
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 516779,
+    "instituteId": 277,
+    "courseId": 32,
+    "quotaId": 557,
+    "instituteCode": "",
+    "instituteName": "Christian Medical College, Ludhiana",
+    "programRaw": "MD/MS Anaesthesia",
+    "totalSeats": 1,
+    "categorySeats": {
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab NRI Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512589,
+    "instituteId": 277,
+    "courseId": 32,
+    "quotaId": 551,
+    "instituteCode": "",
+    "instituteName": "Christian Medical College, Ludhiana",
+    "programRaw": "MD/MS Anaesthesia",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Domicile Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882673,
+    "instituteId": 277,
+    "courseId": 34,
+    "quotaId": 555,
+    "instituteCode": "",
+    "instituteName": "Christian Medical College, Ludhiana",
+    "programRaw": "MD/MS Anatomy",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab CMC Minority Quota (Category B)",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882674,
+    "instituteId": 277,
+    "courseId": 34,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Christian Medical College, Ludhiana",
+    "programRaw": "MD/MS Anatomy",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882675,
+    "instituteId": 277,
+    "courseId": 37,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Christian Medical College, Ludhiana",
+    "programRaw": "MD/MS Biochemistry",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882676,
+    "instituteId": 277,
+    "courseId": 42,
+    "quotaId": 557,
+    "instituteCode": "",
+    "instituteName": "Christian Medical College, Ludhiana",
+    "programRaw": "MD/MS Dermatology Venerology & Leprosy",
+    "totalSeats": 1,
+    "categorySeats": {
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab NRI Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882677,
+    "instituteId": 277,
+    "courseId": 68,
+    "quotaId": 557,
+    "instituteCode": "",
+    "instituteName": "Christian Medical College, Ludhiana",
+    "programRaw": "MD/MS ENT",
+    "totalSeats": 1,
+    "categorySeats": {
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab NRI Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882678,
+    "instituteId": 277,
+    "courseId": 68,
+    "quotaId": 551,
+    "instituteCode": "",
+    "instituteName": "Christian Medical College, Ludhiana",
+    "programRaw": "MD/MS ENT",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Domicile Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512595,
+    "instituteId": 277,
+    "courseId": 46,
+    "quotaId": 555,
+    "instituteCode": "",
+    "instituteName": "Christian Medical College, Ludhiana",
+    "programRaw": "MD/MS General Medicine",
+    "totalSeats": 3,
+    "categorySeats": {
+      "1": 3
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab CMC Minority Quota (Category B)",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512782,
+    "instituteId": 277,
+    "courseId": 46,
+    "quotaId": 557,
+    "instituteCode": "",
+    "instituteName": "Christian Medical College, Ludhiana",
+    "programRaw": "MD/MS General Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab NRI Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512619,
+    "instituteId": 277,
+    "courseId": 69,
+    "quotaId": 555,
+    "instituteCode": "",
+    "instituteName": "Christian Medical College, Ludhiana",
+    "programRaw": "MD/MS General Surgery",
+    "totalSeats": 3,
+    "categorySeats": {
+      "1": 3
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab CMC Minority Quota (Category B)",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512618,
+    "instituteId": 277,
+    "courseId": 69,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Christian Medical College, Ludhiana",
+    "programRaw": "MD/MS General Surgery",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 516785,
+    "instituteId": 277,
+    "courseId": 69,
+    "quotaId": 557,
+    "instituteCode": "",
+    "instituteName": "Christian Medical College, Ludhiana",
+    "programRaw": "MD/MS General Surgery",
+    "totalSeats": 1,
+    "categorySeats": {
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab NRI Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512617,
+    "instituteId": 277,
+    "courseId": 69,
+    "quotaId": 551,
+    "instituteCode": "",
+    "instituteName": "Christian Medical College, Ludhiana",
+    "programRaw": "MD/MS General Surgery",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Domicile Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 516781,
+    "instituteId": 277,
+    "courseId": 51,
+    "quotaId": 555,
+    "instituteCode": "",
+    "instituteName": "Christian Medical College, Ludhiana",
+    "programRaw": "MD/MS Microbiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab CMC Minority Quota (Category B)",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512598,
+    "instituteId": 277,
+    "courseId": 51,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Christian Medical College, Ludhiana",
+    "programRaw": "MD/MS Microbiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882679,
+    "instituteId": 277,
+    "courseId": 51,
+    "quotaId": 557,
+    "instituteCode": "",
+    "instituteName": "Christian Medical College, Ludhiana",
+    "programRaw": "MD/MS Microbiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab NRI Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512622,
+    "instituteId": 277,
+    "courseId": 70,
+    "quotaId": 555,
+    "instituteCode": "",
+    "instituteName": "Christian Medical College, Ludhiana",
+    "programRaw": "MD/MS Obst. & Gynae",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab CMC Minority Quota (Category B)",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512621,
+    "instituteId": 277,
+    "courseId": 70,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Christian Medical College, Ludhiana",
+    "programRaw": "MD/MS Obst. & Gynae",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 516786,
+    "instituteId": 277,
+    "courseId": 70,
+    "quotaId": 557,
+    "instituteCode": "",
+    "instituteName": "Christian Medical College, Ludhiana",
+    "programRaw": "MD/MS Obst. & Gynae",
+    "totalSeats": 1,
+    "categorySeats": {
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab NRI Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512625,
+    "instituteId": 277,
+    "courseId": 71,
+    "quotaId": 555,
+    "instituteCode": "",
+    "instituteName": "Christian Medical College, Ludhiana",
+    "programRaw": "MD/MS Opthalmology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab CMC Minority Quota (Category B)",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512624,
+    "instituteId": 277,
+    "courseId": 71,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Christian Medical College, Ludhiana",
+    "programRaw": "MD/MS Opthalmology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512627,
+    "instituteId": 277,
+    "courseId": 72,
+    "quotaId": 555,
+    "instituteCode": "",
+    "instituteName": "Christian Medical College, Ludhiana",
+    "programRaw": "MD/MS Orthopaedics",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab CMC Minority Quota (Category B)",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512628,
+    "instituteId": 277,
+    "courseId": 72,
+    "quotaId": 557,
+    "instituteCode": "",
+    "instituteName": "Christian Medical College, Ludhiana",
+    "programRaw": "MD/MS Orthopaedics",
+    "totalSeats": 1,
+    "categorySeats": {
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab NRI Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512602,
+    "instituteId": 277,
+    "courseId": 53,
+    "quotaId": 555,
+    "instituteCode": "",
+    "instituteName": "Christian Medical College, Ludhiana",
+    "programRaw": "MD/MS Paediatrics",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab CMC Minority Quota (Category B)",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512601,
+    "instituteId": 277,
+    "courseId": 53,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Christian Medical College, Ludhiana",
+    "programRaw": "MD/MS Paediatrics",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882680,
+    "instituteId": 277,
+    "courseId": 53,
+    "quotaId": 557,
+    "instituteCode": "",
+    "instituteName": "Christian Medical College, Ludhiana",
+    "programRaw": "MD/MS Paediatrics",
+    "totalSeats": 1,
+    "categorySeats": {
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab NRI Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512783,
+    "instituteId": 277,
+    "courseId": 55,
+    "quotaId": 555,
+    "instituteCode": "",
+    "instituteName": "Christian Medical College, Ludhiana",
+    "programRaw": "MD/MS Pathology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab CMC Minority Quota (Category B)",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512603,
+    "instituteId": 277,
+    "courseId": 55,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Christian Medical College, Ludhiana",
+    "programRaw": "MD/MS Pathology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 516783,
+    "instituteId": 277,
+    "courseId": 57,
+    "quotaId": 555,
+    "instituteCode": "",
+    "instituteName": "Christian Medical College, Ludhiana",
+    "programRaw": "MD/MS Pharmacology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab CMC Minority Quota (Category B)",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512604,
+    "instituteId": 277,
+    "courseId": 57,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Christian Medical College, Ludhiana",
+    "programRaw": "MD/MS Pharmacology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882681,
+    "instituteId": 277,
+    "courseId": 57,
+    "quotaId": 551,
+    "instituteCode": "",
+    "instituteName": "Christian Medical College, Ludhiana",
+    "programRaw": "MD/MS Pharmacology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Domicile Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882682,
+    "instituteId": 277,
+    "courseId": 59,
+    "quotaId": 551,
+    "instituteCode": "",
+    "instituteName": "Christian Medical College, Ludhiana",
+    "programRaw": "MD/MS Physiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Domicile Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512612,
+    "instituteId": 277,
+    "courseId": 63,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Christian Medical College, Ludhiana",
+    "programRaw": "MD/MS Preventive & social Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512611,
+    "instituteId": 277,
+    "courseId": 63,
+    "quotaId": 551,
+    "instituteCode": "",
+    "instituteName": "Christian Medical College, Ludhiana",
+    "programRaw": "MD/MS Preventive & social Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Domicile Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512609,
+    "instituteId": 277,
+    "courseId": 62,
+    "quotaId": 555,
+    "instituteCode": "",
+    "instituteName": "Christian Medical College, Ludhiana",
+    "programRaw": "MD/MS Radio-diagnosis",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab CMC Minority Quota (Category B)",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 516784,
+    "instituteId": 277,
+    "courseId": 62,
+    "quotaId": 557,
+    "instituteCode": "",
+    "instituteName": "Christian Medical College, Ludhiana",
+    "programRaw": "MD/MS Radio-diagnosis",
+    "totalSeats": 1,
+    "categorySeats": {
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab NRI Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512606,
+    "instituteId": 277,
+    "courseId": 61,
+    "quotaId": 555,
+    "instituteCode": "",
+    "instituteName": "Christian Medical College, Ludhiana",
+    "programRaw": "MD/MS Radiotherapy",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab CMC Minority Quota (Category B)",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512605,
+    "instituteId": 277,
+    "courseId": 61,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Christian Medical College, Ludhiana",
+    "programRaw": "MD/MS Radiotherapy",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882683,
+    "instituteId": 277,
+    "courseId": 61,
+    "quotaId": 557,
+    "instituteCode": "",
+    "instituteName": "Christian Medical College, Ludhiana",
+    "programRaw": "MD/MS Radiotherapy",
+    "totalSeats": 1,
+    "categorySeats": {
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab NRI Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 439651,
+    "instituteId": 3506,
+    "courseId": 149,
+    "quotaId": 177,
+    "instituteCode": "",
+    "instituteName": "CIVIL HOSPITAL GURDASPUR NEAR BY PASS JEEVANWAL BABRI, GURDASPUR PUNJAB-143521",
+    "programRaw": "Post MBBS Diploma Obst. & Gynae",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab DNB Inservice Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 523341,
+    "instituteId": 3506,
+    "courseId": 146,
+    "quotaId": 177,
+    "instituteCode": "",
+    "instituteName": "CIVIL HOSPITAL GURDASPUR NEAR BY PASS JEEVANWAL BABRI, GURDASPUR PUNJAB-143521",
+    "programRaw": "Post MBBS Diploma Anaesthesiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab DNB Inservice Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 439660,
+    "instituteId": 3506,
+    "courseId": 151,
+    "quotaId": 177,
+    "instituteCode": "",
+    "instituteName": "CIVIL HOSPITAL GURDASPUR NEAR BY PASS JEEVANWAL BABRI, GURDASPUR PUNJAB-143521",
+    "programRaw": "Post MBBS Diploma Paediatrics",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab DNB Inservice Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 502016,
+    "instituteId": 3506,
+    "courseId": 97,
+    "quotaId": 177,
+    "instituteCode": "",
+    "instituteName": "CIVIL HOSPITAL GURDASPUR NEAR BY PASS JEEVANWAL BABRI, GURDASPUR PUNJAB-143521",
+    "programRaw": "Post MBBS DNB Paediatrics",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab DNB Inservice Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 523342,
+    "instituteId": 6233,
+    "courseId": 149,
+    "quotaId": 177,
+    "instituteCode": "",
+    "instituteName": "CIVIL HOSPITAL MALERKOTLA, RAILWAY ROAD, PUNJAB",
+    "programRaw": "Post MBBS Diploma Obst. & Gynae",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab DNB Inservice Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 439658,
+    "instituteId": 3612,
+    "courseId": 149,
+    "quotaId": 177,
+    "instituteCode": "",
+    "instituteName": "CIVIL HOSPITAL PATHANKOT, PUNJAB",
+    "programRaw": "Post MBBS Diploma Obst. & Gynae",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab DNB Inservice Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 439632,
+    "instituteId": 3509,
+    "courseId": 151,
+    "quotaId": 177,
+    "instituteCode": "",
+    "instituteName": "CIVIL HOSPITAL, JALANDAHAR ROAD, HOSHIARPUR",
+    "programRaw": "Post MBBS Diploma Paediatrics",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab DNB Inservice Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882688,
+    "instituteId": 6745,
+    "courseId": 149,
+    "quotaId": 177,
+    "instituteCode": "",
+    "instituteName": "Civil Hospital, Muktsar Sahib",
+    "programRaw": "Post MBBS Diploma Obst. & Gynae",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab DNB Inservice Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882689,
+    "instituteId": 6236,
+    "courseId": 149,
+    "quotaId": 177,
+    "instituteCode": "",
+    "instituteName": "CIVIL HOSPITAL, WATER WORKS ROAD, MANSA, PUNJAB",
+    "programRaw": "Post MBBS Diploma Obst. & Gynae",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab DNB Inservice Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512504,
+    "instituteId": 275,
+    "courseId": 32,
+    "quotaId": 559,
+    "instituteCode": "",
+    "instituteName": "Dayanand Medical College and Hospital Ludhiana",
+    "programRaw": "MD/MS Anaesthesia",
+    "totalSeats": 3,
+    "categorySeats": {
+      "1": 2,
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Open Quota (All India Basis)",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512503,
+    "instituteId": 275,
+    "courseId": 32,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Dayanand Medical College and Hospital Ludhiana",
+    "programRaw": "MD/MS Anaesthesia",
+    "totalSeats": 3,
+    "categorySeats": {
+      "2": 3
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882691,
+    "instituteId": 275,
+    "courseId": 32,
+    "quotaId": 557,
+    "instituteCode": "",
+    "instituteName": "Dayanand Medical College and Hospital Ludhiana",
+    "programRaw": "MD/MS Anaesthesia",
+    "totalSeats": 2,
+    "categorySeats": {
+      "6": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab NRI Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882692,
+    "instituteId": 275,
+    "courseId": 34,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Dayanand Medical College and Hospital Ludhiana",
+    "programRaw": "MD/MS Anatomy",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882693,
+    "instituteId": 275,
+    "courseId": 34,
+    "quotaId": 559,
+    "instituteCode": "",
+    "instituteName": "Dayanand Medical College and Hospital Ludhiana",
+    "programRaw": "MD/MS Anatomy",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Open Quota (All India Basis)",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882694,
+    "instituteId": 275,
+    "courseId": 37,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Dayanand Medical College and Hospital Ludhiana",
+    "programRaw": "MD/MS Biochemistry",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882695,
+    "instituteId": 275,
+    "courseId": 37,
+    "quotaId": 557,
+    "instituteCode": "",
+    "instituteName": "Dayanand Medical College and Hospital Ludhiana",
+    "programRaw": "MD/MS Biochemistry",
+    "totalSeats": 1,
+    "categorySeats": {
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab NRI Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512755,
+    "instituteId": 275,
+    "courseId": 46,
+    "quotaId": 551,
+    "instituteCode": "",
+    "instituteName": "Dayanand Medical College and Hospital Ludhiana",
+    "programRaw": "MD/MS General Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "3": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Domicile Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512511,
+    "instituteId": 275,
+    "courseId": 46,
+    "quotaId": 559,
+    "instituteCode": "",
+    "instituteName": "Dayanand Medical College and Hospital Ludhiana",
+    "programRaw": "MD/MS General Medicine",
+    "totalSeats": 2,
+    "categorySeats": {
+      "3": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Open Quota (All India Basis)",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512509,
+    "instituteId": 275,
+    "courseId": 46,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Dayanand Medical College and Hospital Ludhiana",
+    "programRaw": "MD/MS General Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512546,
+    "instituteId": 275,
+    "courseId": 69,
+    "quotaId": 559,
+    "instituteCode": "",
+    "instituteName": "Dayanand Medical College and Hospital Ludhiana",
+    "programRaw": "MD/MS General Surgery",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Open Quota (All India Basis)",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512544,
+    "instituteId": 275,
+    "courseId": 69,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Dayanand Medical College and Hospital Ludhiana",
+    "programRaw": "MD/MS General Surgery",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512545,
+    "instituteId": 275,
+    "courseId": 69,
+    "quotaId": 557,
+    "instituteCode": "",
+    "instituteName": "Dayanand Medical College and Hospital Ludhiana",
+    "programRaw": "MD/MS General Surgery",
+    "totalSeats": 1,
+    "categorySeats": {
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab NRI Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512758,
+    "instituteId": 275,
+    "courseId": 49,
+    "quotaId": 559,
+    "instituteCode": "",
+    "instituteName": "Dayanand Medical College and Hospital Ludhiana",
+    "programRaw": "MD/MS Immuno Haematology & Blood Transfusion",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Open Quota (All India Basis)",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512514,
+    "instituteId": 275,
+    "courseId": 49,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Dayanand Medical College and Hospital Ludhiana",
+    "programRaw": "MD/MS Immuno Haematology & Blood Transfusion",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512517,
+    "instituteId": 275,
+    "courseId": 51,
+    "quotaId": 559,
+    "instituteCode": "",
+    "instituteName": "Dayanand Medical College and Hospital Ludhiana",
+    "programRaw": "MD/MS Microbiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "3": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Open Quota (All India Basis)",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512515,
+    "instituteId": 275,
+    "courseId": 51,
+    "quotaId": 551,
+    "instituteCode": "",
+    "instituteName": "Dayanand Medical College and Hospital Ludhiana",
+    "programRaw": "MD/MS Microbiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Domicile Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512548,
+    "instituteId": 275,
+    "courseId": 70,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Dayanand Medical College and Hospital Ludhiana",
+    "programRaw": "MD/MS Obst. & Gynae",
+    "totalSeats": 1,
+    "categorySeats": {
+      "8": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 516766,
+    "instituteId": 275,
+    "courseId": 70,
+    "quotaId": 557,
+    "instituteCode": "",
+    "instituteName": "Dayanand Medical College and Hospital Ludhiana",
+    "programRaw": "MD/MS Obst. & Gynae",
+    "totalSeats": 1,
+    "categorySeats": {
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab NRI Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882701,
+    "instituteId": 275,
+    "courseId": 71,
+    "quotaId": 559,
+    "instituteCode": "",
+    "instituteName": "Dayanand Medical College and Hospital Ludhiana",
+    "programRaw": "MD/MS Opthalmology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Open Quota (All India Basis)",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512768,
+    "instituteId": 275,
+    "courseId": 72,
+    "quotaId": 557,
+    "instituteCode": "",
+    "instituteName": "Dayanand Medical College and Hospital Ludhiana",
+    "programRaw": "MD/MS Orthopaedics",
+    "totalSeats": 1,
+    "categorySeats": {
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab NRI Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512759,
+    "instituteId": 275,
+    "courseId": 53,
+    "quotaId": 559,
+    "instituteCode": "",
+    "instituteName": "Dayanand Medical College and Hospital Ludhiana",
+    "programRaw": "MD/MS Paediatrics",
+    "totalSeats": 1,
+    "categorySeats": {
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Open Quota (All India Basis)",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512525,
+    "instituteId": 275,
+    "courseId": 55,
+    "quotaId": 559,
+    "instituteCode": "",
+    "instituteName": "Dayanand Medical College and Hospital Ludhiana",
+    "programRaw": "MD/MS Pathology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Open Quota (All India Basis)",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512524,
+    "instituteId": 275,
+    "courseId": 55,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Dayanand Medical College and Hospital Ludhiana",
+    "programRaw": "MD/MS Pathology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882703,
+    "instituteId": 275,
+    "courseId": 55,
+    "quotaId": 557,
+    "instituteCode": "",
+    "instituteName": "Dayanand Medical College and Hospital Ludhiana",
+    "programRaw": "MD/MS Pathology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "6": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab NRI Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512760,
+    "instituteId": 275,
+    "courseId": 55,
+    "quotaId": 551,
+    "instituteCode": "",
+    "instituteName": "Dayanand Medical College and Hospital Ludhiana",
+    "programRaw": "MD/MS Pathology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Domicile Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882704,
+    "instituteId": 275,
+    "courseId": 57,
+    "quotaId": 557,
+    "instituteCode": "",
+    "instituteName": "Dayanand Medical College and Hospital Ludhiana",
+    "programRaw": "MD/MS Pharmacology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab NRI Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512526,
+    "instituteId": 275,
+    "courseId": 57,
+    "quotaId": 551,
+    "instituteCode": "",
+    "instituteName": "Dayanand Medical College and Hospital Ludhiana",
+    "programRaw": "MD/MS Pharmacology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Domicile Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512527,
+    "instituteId": 275,
+    "courseId": 57,
+    "quotaId": 559,
+    "instituteCode": "",
+    "instituteName": "Dayanand Medical College and Hospital Ludhiana",
+    "programRaw": "MD/MS Pharmacology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Open Quota (All India Basis)",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882707,
+    "instituteId": 275,
+    "courseId": 59,
+    "quotaId": 557,
+    "instituteCode": "",
+    "instituteName": "Dayanand Medical College and Hospital Ludhiana",
+    "programRaw": "MD/MS Physiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab NRI Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882708,
+    "instituteId": 275,
+    "courseId": 59,
+    "quotaId": 551,
+    "instituteCode": "",
+    "instituteName": "Dayanand Medical College and Hospital Ludhiana",
+    "programRaw": "MD/MS Physiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Domicile Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512537,
+    "instituteId": 275,
+    "courseId": 63,
+    "quotaId": 551,
+    "instituteCode": "",
+    "instituteName": "Dayanand Medical College and Hospital Ludhiana",
+    "programRaw": "MD/MS Preventive & social Medicine",
+    "totalSeats": 2,
+    "categorySeats": {
+      "3": 1,
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Domicile Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512539,
+    "instituteId": 275,
+    "courseId": 63,
+    "quotaId": 559,
+    "instituteCode": "",
+    "instituteName": "Dayanand Medical College and Hospital Ludhiana",
+    "programRaw": "MD/MS Preventive & social Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Open Quota (All India Basis)",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882711,
+    "instituteId": 275,
+    "courseId": 60,
+    "quotaId": 559,
+    "instituteCode": "",
+    "instituteName": "Dayanand Medical College and Hospital Ludhiana",
+    "programRaw": "MD/MS Psychiatry",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Open Quota (All India Basis)",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 516765,
+    "instituteId": 275,
+    "courseId": 60,
+    "quotaId": 551,
+    "instituteCode": "",
+    "instituteName": "Dayanand Medical College and Hospital Ludhiana",
+    "programRaw": "MD/MS Psychiatry",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Domicile Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512533,
+    "instituteId": 275,
+    "courseId": 62,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Dayanand Medical College and Hospital Ludhiana",
+    "programRaw": "MD/MS Radio-diagnosis",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512535,
+    "instituteId": 275,
+    "courseId": 62,
+    "quotaId": 557,
+    "instituteCode": "",
+    "instituteName": "Dayanand Medical College and Hospital Ludhiana",
+    "programRaw": "MD/MS Radio-diagnosis",
+    "totalSeats": 1,
+    "categorySeats": {
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab NRI Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 516813,
+    "instituteId": 6237,
+    "courseId": 151,
+    "quotaId": 177,
+    "instituteCode": "",
+    "instituteName": "DISRICT HOSPITAL FAZILKA, SULLEMANI BORDER ROAD, NEAR COURT COMPLEX FAZILKA",
+    "programRaw": "Post MBBS Diploma Paediatrics",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab DNB Inservice Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 523344,
+    "instituteId": 6238,
+    "courseId": 151,
+    "quotaId": 177,
+    "instituteCode": "",
+    "instituteName": "DISRICT HOSPITAL TARNTARAN",
+    "programRaw": "Post MBBS Diploma Paediatrics",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab DNB Inservice Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 516814,
+    "instituteId": 6239,
+    "courseId": 151,
+    "quotaId": 177,
+    "instituteCode": "",
+    "instituteName": "DISRICT HOSPITAL, MAIN BAZAAR MOGA, PUNJAB",
+    "programRaw": "Post MBBS Diploma Paediatrics",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab DNB Inservice Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 523340,
+    "instituteId": 3109,
+    "courseId": 149,
+    "quotaId": 177,
+    "instituteCode": "",
+    "instituteName": "DISTRICT HOSPITAL FARIDKOT, CIVIL HOSPITAL FARIDKOT, PUNJAB-151203",
+    "programRaw": "Post MBBS Diploma Obst. & Gynae",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab DNB Inservice Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 407508,
+    "instituteId": 3109,
+    "courseId": 146,
+    "quotaId": 177,
+    "instituteCode": "",
+    "instituteName": "DISTRICT HOSPITAL FARIDKOT, CIVIL HOSPITAL FARIDKOT, PUNJAB-151203",
+    "programRaw": "Post MBBS Diploma Anaesthesiology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab DNB Inservice Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 407509,
+    "instituteId": 3109,
+    "courseId": 153,
+    "quotaId": 177,
+    "instituteCode": "",
+    "instituteName": "DISTRICT HOSPITAL FARIDKOT, CIVIL HOSPITAL FARIDKOT, PUNJAB-151203",
+    "programRaw": "Post MBBS Diploma Tuberculosis and chest Disease",
+    "totalSeats": 3,
+    "categorySeats": {
+      "1": 3
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab DNB Inservice Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 439663,
+    "instituteId": 3514,
+    "courseId": 151,
+    "quotaId": 177,
+    "instituteCode": "",
+    "instituteName": "DISTRICT HOSPITAL, PHASE-6, SAS NAGAR, MOHALI, PUNJAB",
+    "programRaw": "Post MBBS Diploma Paediatrics",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab DNB Inservice Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882713,
+    "instituteId": 3517,
+    "courseId": 34,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Dr.B.R Ambedkar State Institute of Medical Sciences S.A.S Nagar,Mohali",
+    "programRaw": "MD/MS Anatomy",
+    "totalSeats": 2,
+    "categorySeats": {
+      "2": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882714,
+    "instituteId": 3517,
+    "courseId": 37,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Dr.B.R Ambedkar State Institute of Medical Sciences S.A.S Nagar,Mohali",
+    "programRaw": "MD/MS Biochemistry",
+    "totalSeats": 2,
+    "categorySeats": {
+      "2": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882715,
+    "instituteId": 3517,
+    "courseId": 51,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Dr.B.R Ambedkar State Institute of Medical Sciences S.A.S Nagar,Mohali",
+    "programRaw": "MD/MS Microbiology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "2": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882716,
+    "instituteId": 3517,
+    "courseId": 55,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Dr.B.R Ambedkar State Institute of Medical Sciences S.A.S Nagar,Mohali",
+    "programRaw": "MD/MS Pathology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "2": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882717,
+    "instituteId": 3517,
+    "courseId": 59,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Dr.B.R Ambedkar State Institute of Medical Sciences S.A.S Nagar,Mohali",
+    "programRaw": "MD/MS Physiology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "2": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882718,
+    "instituteId": 3517,
+    "courseId": 94,
+    "quotaId": 551,
+    "instituteCode": "",
+    "instituteName": "Dr.B.R Ambedkar State Institute of Medical Sciences S.A.S Nagar,Mohali",
+    "programRaw": "Post MBBS DNB Orthopaedics",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Domicile Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882719,
+    "instituteId": 3517,
+    "courseId": 97,
+    "quotaId": 551,
+    "instituteCode": "",
+    "instituteName": "Dr.B.R Ambedkar State Institute of Medical Sciences S.A.S Nagar,Mohali",
+    "programRaw": "Post MBBS DNB Paediatrics",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Domicile Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882720,
+    "instituteId": 281,
+    "courseId": 34,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Gian Sagar Medical College & Hospital, Banur",
+    "programRaw": "MD/MS Anatomy",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882721,
+    "instituteId": 281,
+    "courseId": 34,
+    "quotaId": 557,
+    "instituteCode": "",
+    "instituteName": "Gian Sagar Medical College & Hospital, Banur",
+    "programRaw": "MD/MS Anatomy",
+    "totalSeats": 1,
+    "categorySeats": {
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab NRI Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882722,
+    "instituteId": 281,
+    "courseId": 34,
+    "quotaId": 551,
+    "instituteCode": "",
+    "instituteName": "Gian Sagar Medical College & Hospital, Banur",
+    "programRaw": "MD/MS Anatomy",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Domicile Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882723,
+    "instituteId": 281,
+    "courseId": 34,
+    "quotaId": 559,
+    "instituteCode": "",
+    "instituteName": "Gian Sagar Medical College & Hospital, Banur",
+    "programRaw": "MD/MS Anatomy",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Open Quota (All India Basis)",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882724,
+    "instituteId": 281,
+    "courseId": 51,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Gian Sagar Medical College & Hospital, Banur",
+    "programRaw": "MD/MS Microbiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882725,
+    "instituteId": 281,
+    "courseId": 70,
+    "quotaId": 557,
+    "instituteCode": "",
+    "instituteName": "Gian Sagar Medical College & Hospital, Banur",
+    "programRaw": "MD/MS Obst. & Gynae",
+    "totalSeats": 1,
+    "categorySeats": {
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab NRI Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512724,
+    "instituteId": 281,
+    "courseId": 70,
+    "quotaId": 559,
+    "instituteCode": "",
+    "instituteName": "Gian Sagar Medical College & Hospital, Banur",
+    "programRaw": "MD/MS Obst. & Gynae",
+    "totalSeats": 1,
+    "categorySeats": {
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Open Quota (All India Basis)",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 522164,
+    "instituteId": 281,
+    "courseId": 71,
+    "quotaId": 559,
+    "instituteCode": "",
+    "instituteName": "Gian Sagar Medical College & Hospital, Banur",
+    "programRaw": "MD/MS Opthalmology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Open Quota (All India Basis)",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 522163,
+    "instituteId": 281,
+    "courseId": 71,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Gian Sagar Medical College & Hospital, Banur",
+    "programRaw": "MD/MS Opthalmology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 522165,
+    "instituteId": 281,
+    "courseId": 72,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Gian Sagar Medical College & Hospital, Banur",
+    "programRaw": "MD/MS Orthopaedics",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882727,
+    "instituteId": 281,
+    "courseId": 72,
+    "quotaId": 557,
+    "instituteCode": "",
+    "instituteName": "Gian Sagar Medical College & Hospital, Banur",
+    "programRaw": "MD/MS Orthopaedics",
+    "totalSeats": 1,
+    "categorySeats": {
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab NRI Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512722,
+    "instituteId": 281,
+    "courseId": 55,
+    "quotaId": 559,
+    "instituteCode": "",
+    "instituteName": "Gian Sagar Medical College & Hospital, Banur",
+    "programRaw": "MD/MS Pathology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Open Quota (All India Basis)",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512721,
+    "instituteId": 281,
+    "courseId": 55,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Gian Sagar Medical College & Hospital, Banur",
+    "programRaw": "MD/MS Pathology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 516799,
+    "instituteId": 281,
+    "courseId": 55,
+    "quotaId": 551,
+    "instituteCode": "",
+    "instituteName": "Gian Sagar Medical College & Hospital, Banur",
+    "programRaw": "MD/MS Pathology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Domicile Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882729,
+    "instituteId": 281,
+    "courseId": 59,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Gian Sagar Medical College & Hospital, Banur",
+    "programRaw": "MD/MS Physiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882730,
+    "instituteId": 281,
+    "courseId": 59,
+    "quotaId": 557,
+    "instituteCode": "",
+    "instituteName": "Gian Sagar Medical College & Hospital, Banur",
+    "programRaw": "MD/MS Physiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab NRI Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882731,
+    "instituteId": 281,
+    "courseId": 59,
+    "quotaId": 551,
+    "instituteCode": "",
+    "instituteName": "Gian Sagar Medical College & Hospital, Banur",
+    "programRaw": "MD/MS Physiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Domicile Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882732,
+    "instituteId": 281,
+    "courseId": 59,
+    "quotaId": 559,
+    "instituteCode": "",
+    "instituteName": "Gian Sagar Medical College & Hospital, Banur",
+    "programRaw": "MD/MS Physiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Open Quota (All India Basis)",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512409,
+    "instituteId": 273,
+    "courseId": 32,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Government Medical College, Amritsar",
+    "programRaw": "MD/MS Anaesthesia",
+    "totalSeats": 2,
+    "categorySeats": {
+      "2": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882733,
+    "instituteId": 273,
+    "courseId": 34,
+    "quotaId": 551,
+    "instituteCode": "",
+    "instituteName": "Government Medical College, Amritsar",
+    "programRaw": "MD/MS Anatomy",
+    "totalSeats": 2,
+    "categorySeats": {
+      "3": 1,
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Domicile Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512410,
+    "instituteId": 273,
+    "courseId": 34,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Government Medical College, Amritsar",
+    "programRaw": "MD/MS Anatomy",
+    "totalSeats": 2,
+    "categorySeats": {
+      "2": 1,
+      "8": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512405,
+    "instituteId": 273,
+    "courseId": 1,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Government Medical College, Amritsar",
+    "programRaw": "MD/MS DA",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512731,
+    "instituteId": 273,
+    "courseId": 42,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Government Medical College, Amritsar",
+    "programRaw": "MD/MS Dermatology Venerology & Leprosy",
+    "totalSeats": 2,
+    "categorySeats": {
+      "2": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512415,
+    "instituteId": 273,
+    "courseId": 45,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Government Medical College, Amritsar",
+    "programRaw": "MD/MS Forensic Medicine",
+    "totalSeats": 2,
+    "categorySeats": {
+      "2": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512418,
+    "instituteId": 273,
+    "courseId": 46,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Government Medical College, Amritsar",
+    "programRaw": "MD/MS General Medicine",
+    "totalSeats": 2,
+    "categorySeats": {
+      "2": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512443,
+    "instituteId": 273,
+    "courseId": 69,
+    "quotaId": 551,
+    "instituteCode": "",
+    "instituteName": "Government Medical College, Amritsar",
+    "programRaw": "MD/MS General Surgery",
+    "totalSeats": 1,
+    "categorySeats": {
+      "3": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Domicile Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512444,
+    "instituteId": 273,
+    "courseId": 69,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Government Medical College, Amritsar",
+    "programRaw": "MD/MS General Surgery",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512420,
+    "instituteId": 273,
+    "courseId": 51,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Government Medical College, Amritsar",
+    "programRaw": "MD/MS Microbiology",
+    "totalSeats": 3,
+    "categorySeats": {
+      "5": 1,
+      "2": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512446,
+    "instituteId": 273,
+    "courseId": 70,
+    "quotaId": 551,
+    "instituteCode": "",
+    "instituteName": "Government Medical College, Amritsar",
+    "programRaw": "MD/MS Obst. & Gynae",
+    "totalSeats": 1,
+    "categorySeats": {
+      "3": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Domicile Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512447,
+    "instituteId": 273,
+    "courseId": 70,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Government Medical College, Amritsar",
+    "programRaw": "MD/MS Obst. & Gynae",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512451,
+    "instituteId": 273,
+    "courseId": 71,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Government Medical College, Amritsar",
+    "programRaw": "MD/MS Opthalmology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "8": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512453,
+    "instituteId": 273,
+    "courseId": 72,
+    "quotaId": 551,
+    "instituteCode": "",
+    "instituteName": "Government Medical College, Amritsar",
+    "programRaw": "MD/MS Orthopaedics",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Domicile Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512455,
+    "instituteId": 273,
+    "courseId": 72,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Government Medical College, Amritsar",
+    "programRaw": "MD/MS Orthopaedics",
+    "totalSeats": 2,
+    "categorySeats": {
+      "5": 1,
+      "8": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512425,
+    "instituteId": 273,
+    "courseId": 55,
+    "quotaId": 551,
+    "instituteCode": "",
+    "instituteName": "Government Medical College, Amritsar",
+    "programRaw": "MD/MS Pathology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "3": 1,
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Domicile Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512426,
+    "instituteId": 273,
+    "courseId": 55,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Government Medical College, Amritsar",
+    "programRaw": "MD/MS Pathology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "5": 1,
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512429,
+    "instituteId": 273,
+    "courseId": 57,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Government Medical College, Amritsar",
+    "programRaw": "MD/MS Pharmacology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512428,
+    "instituteId": 273,
+    "courseId": 57,
+    "quotaId": 551,
+    "instituteCode": "",
+    "instituteName": "Government Medical College, Amritsar",
+    "programRaw": "MD/MS Pharmacology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Domicile Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882740,
+    "instituteId": 273,
+    "courseId": 59,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Government Medical College, Amritsar",
+    "programRaw": "MD/MS Physiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512430,
+    "instituteId": 273,
+    "courseId": 59,
+    "quotaId": 551,
+    "instituteCode": "",
+    "instituteName": "Government Medical College, Amritsar",
+    "programRaw": "MD/MS Physiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Domicile Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512437,
+    "instituteId": 273,
+    "courseId": 63,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Government Medical College, Amritsar",
+    "programRaw": "MD/MS Preventive & social Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "5": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 516761,
+    "instituteId": 273,
+    "courseId": 61,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Government Medical College, Amritsar",
+    "programRaw": "MD/MS Radiotherapy",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512439,
+    "instituteId": 273,
+    "courseId": 67,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Government Medical College, Amritsar",
+    "programRaw": "MD/MS Tuberculosis & Respiratory Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512633,
+    "instituteId": 278,
+    "courseId": 32,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Government Medical College, Patiala",
+    "programRaw": "MD/MS Anaesthesia",
+    "totalSeats": 5,
+    "categorySeats": {
+      "5": 1,
+      "2": 4
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 516789,
+    "instituteId": 278,
+    "courseId": 34,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Government Medical College, Patiala",
+    "programRaw": "MD/MS Anatomy",
+    "totalSeats": 3,
+    "categorySeats": {
+      "5": 1,
+      "2": 1,
+      "8": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882744,
+    "instituteId": 278,
+    "courseId": 34,
+    "quotaId": 551,
+    "instituteCode": "",
+    "instituteName": "Government Medical College, Patiala",
+    "programRaw": "MD/MS Anatomy",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Domicile Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512634,
+    "instituteId": 278,
+    "courseId": 37,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Government Medical College, Patiala",
+    "programRaw": "MD/MS Biochemistry",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512630,
+    "instituteId": 278,
+    "courseId": 1,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Government Medical College, Patiala",
+    "programRaw": "MD/MS DA",
+    "totalSeats": 2,
+    "categorySeats": {
+      "2": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512629,
+    "instituteId": 278,
+    "courseId": 1,
+    "quotaId": 551,
+    "instituteCode": "",
+    "instituteName": "Government Medical College, Patiala",
+    "programRaw": "MD/MS DA",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Domicile Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512789,
+    "instituteId": 278,
+    "courseId": 42,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Government Medical College, Patiala",
+    "programRaw": "MD/MS Dermatology Venerology & Leprosy",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512636,
+    "instituteId": 278,
+    "courseId": 42,
+    "quotaId": 551,
+    "instituteCode": "",
+    "instituteName": "Government Medical College, Patiala",
+    "programRaw": "MD/MS Dermatology Venerology & Leprosy",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Domicile Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512663,
+    "instituteId": 278,
+    "courseId": 68,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Government Medical College, Patiala",
+    "programRaw": "MD/MS ENT",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512662,
+    "instituteId": 278,
+    "courseId": 68,
+    "quotaId": 551,
+    "instituteCode": "",
+    "instituteName": "Government Medical College, Patiala",
+    "programRaw": "MD/MS ENT",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Domicile Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512792,
+    "instituteId": 278,
+    "courseId": 45,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Government Medical College, Patiala",
+    "programRaw": "MD/MS Forensic Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512640,
+    "instituteId": 278,
+    "courseId": 46,
+    "quotaId": 551,
+    "instituteCode": "",
+    "instituteName": "Government Medical College, Patiala",
+    "programRaw": "MD/MS General Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Domicile Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512641,
+    "instituteId": 278,
+    "courseId": 46,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Government Medical College, Patiala",
+    "programRaw": "MD/MS General Medicine",
+    "totalSeats": 2,
+    "categorySeats": {
+      "2": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512665,
+    "instituteId": 278,
+    "courseId": 69,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Government Medical College, Patiala",
+    "programRaw": "MD/MS General Surgery",
+    "totalSeats": 5,
+    "categorySeats": {
+      "2": 4,
+      "8": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512667,
+    "instituteId": 278,
+    "courseId": 70,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Government Medical College, Patiala",
+    "programRaw": "MD/MS Obst. & Gynae",
+    "totalSeats": 2,
+    "categorySeats": {
+      "2": 1,
+      "8": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512804,
+    "instituteId": 278,
+    "courseId": 70,
+    "quotaId": 551,
+    "instituteCode": "",
+    "instituteName": "Government Medical College, Patiala",
+    "programRaw": "MD/MS Obst. & Gynae",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Domicile Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512673,
+    "instituteId": 278,
+    "courseId": 72,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Government Medical College, Patiala",
+    "programRaw": "MD/MS Orthopaedics",
+    "totalSeats": 1,
+    "categorySeats": {
+      "5": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512647,
+    "instituteId": 278,
+    "courseId": 55,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Government Medical College, Patiala",
+    "programRaw": "MD/MS Pathology",
+    "totalSeats": 3,
+    "categorySeats": {
+      "5": 1,
+      "2": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512796,
+    "instituteId": 278,
+    "courseId": 55,
+    "quotaId": 551,
+    "instituteCode": "",
+    "instituteName": "Government Medical College, Patiala",
+    "programRaw": "MD/MS Pathology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Domicile Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512649,
+    "instituteId": 278,
+    "courseId": 57,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Government Medical College, Patiala",
+    "programRaw": "MD/MS Pharmacology",
+    "totalSeats": 3,
+    "categorySeats": {
+      "2": 3
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882747,
+    "instituteId": 278,
+    "courseId": 59,
+    "quotaId": 551,
+    "instituteCode": "",
+    "instituteName": "Government Medical College, Patiala",
+    "programRaw": "MD/MS Physiology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "3": 1,
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Domicile Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512798,
+    "instituteId": 278,
+    "courseId": 59,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Government Medical College, Patiala",
+    "programRaw": "MD/MS Physiology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "5": 1,
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512655,
+    "instituteId": 278,
+    "courseId": 62,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Government Medical College, Patiala",
+    "programRaw": "MD/MS Radio-diagnosis",
+    "totalSeats": 2,
+    "categorySeats": {
+      "2": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512659,
+    "instituteId": 278,
+    "courseId": 67,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Government Medical College, Patiala",
+    "programRaw": "MD/MS Tuberculosis & Respiratory Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512802,
+    "instituteId": 278,
+    "courseId": 67,
+    "quotaId": 551,
+    "instituteCode": "",
+    "instituteName": "Government Medical College, Patiala",
+    "programRaw": "MD/MS Tuberculosis & Respiratory Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Domicile Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512557,
+    "instituteId": 276,
+    "courseId": 32,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Guru Gobind Singh Medical College Faridkot",
+    "programRaw": "MD/MS Anaesthesia",
+    "totalSeats": 3,
+    "categorySeats": {
+      "2": 3
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882750,
+    "instituteId": 276,
+    "courseId": 34,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Guru Gobind Singh Medical College Faridkot",
+    "programRaw": "MD/MS Anatomy",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882751,
+    "instituteId": 276,
+    "courseId": 37,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Guru Gobind Singh Medical College Faridkot",
+    "programRaw": "MD/MS Biochemistry",
+    "totalSeats": 2,
+    "categorySeats": {
+      "2": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 516768,
+    "instituteId": 276,
+    "courseId": 42,
+    "quotaId": 551,
+    "instituteCode": "",
+    "instituteName": "Guru Gobind Singh Medical College Faridkot",
+    "programRaw": "MD/MS Dermatology Venerology & Leprosy",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Domicile Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 516769,
+    "instituteId": 276,
+    "courseId": 43,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Guru Gobind Singh Medical College Faridkot",
+    "programRaw": "MD/MS Emergency Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 516777,
+    "instituteId": 276,
+    "courseId": 68,
+    "quotaId": 551,
+    "instituteCode": "",
+    "instituteName": "Guru Gobind Singh Medical College Faridkot",
+    "programRaw": "MD/MS ENT",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Domicile Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512579,
+    "instituteId": 276,
+    "courseId": 68,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Guru Gobind Singh Medical College Faridkot",
+    "programRaw": "MD/MS ENT",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 516770,
+    "instituteId": 276,
+    "courseId": 44,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Guru Gobind Singh Medical College Faridkot",
+    "programRaw": "MD/MS Family Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512560,
+    "instituteId": 276,
+    "courseId": 45,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Guru Gobind Singh Medical College Faridkot",
+    "programRaw": "MD/MS Forensic Medicine",
+    "totalSeats": 3,
+    "categorySeats": {
+      "5": 1,
+      "2": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512562,
+    "instituteId": 276,
+    "courseId": 46,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Guru Gobind Singh Medical College Faridkot",
+    "programRaw": "MD/MS General Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "8": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512580,
+    "instituteId": 276,
+    "courseId": 69,
+    "quotaId": 551,
+    "instituteCode": "",
+    "instituteName": "Guru Gobind Singh Medical College Faridkot",
+    "programRaw": "MD/MS General Surgery",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Domicile Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512581,
+    "instituteId": 276,
+    "courseId": 69,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Guru Gobind Singh Medical College Faridkot",
+    "programRaw": "MD/MS General Surgery",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 516772,
+    "instituteId": 276,
+    "courseId": 49,
+    "quotaId": 551,
+    "instituteCode": "",
+    "instituteName": "Guru Gobind Singh Medical College Faridkot",
+    "programRaw": "MD/MS Immuno Haematology & Blood Transfusion",
+    "totalSeats": 1,
+    "categorySeats": {
+      "3": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Domicile Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512563,
+    "instituteId": 276,
+    "courseId": 49,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Guru Gobind Singh Medical College Faridkot",
+    "programRaw": "MD/MS Immuno Haematology & Blood Transfusion",
+    "totalSeats": 2,
+    "categorySeats": {
+      "2": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512564,
+    "instituteId": 276,
+    "courseId": 51,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Guru Gobind Singh Medical College Faridkot",
+    "programRaw": "MD/MS Microbiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512584,
+    "instituteId": 276,
+    "courseId": 70,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Guru Gobind Singh Medical College Faridkot",
+    "programRaw": "MD/MS Obst. & Gynae",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882755,
+    "instituteId": 276,
+    "courseId": 72,
+    "quotaId": 551,
+    "instituteCode": "",
+    "instituteName": "Guru Gobind Singh Medical College Faridkot",
+    "programRaw": "MD/MS Orthopaedics",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Domicile Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512588,
+    "instituteId": 276,
+    "courseId": 72,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Guru Gobind Singh Medical College Faridkot",
+    "programRaw": "MD/MS Orthopaedics",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512566,
+    "instituteId": 276,
+    "courseId": 53,
+    "quotaId": 551,
+    "instituteCode": "",
+    "instituteName": "Guru Gobind Singh Medical College Faridkot",
+    "programRaw": "MD/MS Paediatrics",
+    "totalSeats": 1,
+    "categorySeats": {
+      "3": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Domicile Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512568,
+    "instituteId": 276,
+    "courseId": 53,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Guru Gobind Singh Medical College Faridkot",
+    "programRaw": "MD/MS Paediatrics",
+    "totalSeats": 2,
+    "categorySeats": {
+      "5": 1,
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882757,
+    "instituteId": 276,
+    "courseId": 55,
+    "quotaId": 551,
+    "instituteCode": "",
+    "instituteName": "Guru Gobind Singh Medical College Faridkot",
+    "programRaw": "MD/MS Pathology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Domicile Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512774,
+    "instituteId": 276,
+    "courseId": 57,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Guru Gobind Singh Medical College Faridkot",
+    "programRaw": "MD/MS Pharmacology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "5": 1,
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512570,
+    "instituteId": 276,
+    "courseId": 57,
+    "quotaId": 551,
+    "instituteCode": "",
+    "instituteName": "Guru Gobind Singh Medical College Faridkot",
+    "programRaw": "MD/MS Pharmacology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Domicile Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512572,
+    "instituteId": 276,
+    "courseId": 59,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Guru Gobind Singh Medical College Faridkot",
+    "programRaw": "MD/MS Physiology",
+    "totalSeats": 3,
+    "categorySeats": {
+      "2": 3
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882759,
+    "instituteId": 276,
+    "courseId": 59,
+    "quotaId": 551,
+    "instituteCode": "",
+    "instituteName": "Guru Gobind Singh Medical College Faridkot",
+    "programRaw": "MD/MS Physiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Domicile Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512576,
+    "instituteId": 276,
+    "courseId": 63,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Guru Gobind Singh Medical College Faridkot",
+    "programRaw": "MD/MS Preventive & social Medicine",
+    "totalSeats": 2,
+    "categorySeats": {
+      "5": 1,
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 516773,
+    "instituteId": 276,
+    "courseId": 60,
+    "quotaId": 551,
+    "instituteCode": "",
+    "instituteName": "Guru Gobind Singh Medical College Faridkot",
+    "programRaw": "MD/MS Psychiatry",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Domicile Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882761,
+    "instituteId": 276,
+    "courseId": 62,
+    "quotaId": 551,
+    "instituteCode": "",
+    "instituteName": "Guru Gobind Singh Medical College Faridkot",
+    "programRaw": "MD/MS Radio-diagnosis",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Domicile Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512818,
+    "instituteId": 1941,
+    "courseId": 61,
+    "quotaId": 551,
+    "instituteCode": "",
+    "instituteName": "Homi Bhabha Cancer Hospital,Sangrur",
+    "programRaw": "MD/MS Radiotherapy",
+    "totalSeats": 1,
+    "categorySeats": {
+      "3": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Domicile Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512725,
+    "instituteId": 1941,
+    "courseId": 61,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Homi Bhabha Cancer Hospital,Sangrur",
+    "programRaw": "MD/MS Radiotherapy",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 407493,
+    "instituteId": 836,
+    "courseId": 149,
+    "quotaId": 177,
+    "instituteCode": "",
+    "instituteName": "JBMM DISTRICT HOSPITAL RAM BAGH PHATAK, NANDARI CINEMA CHOWK, AMRITSAR",
+    "programRaw": "Post MBBS Diploma Obst. & Gynae",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab DNB Inservice Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 439633,
+    "instituteId": 836,
+    "courseId": 146,
+    "quotaId": 177,
+    "instituteCode": "",
+    "instituteName": "JBMM DISTRICT HOSPITAL RAM BAGH PHATAK, NANDARI CINEMA CHOWK, AMRITSAR",
+    "programRaw": "Post MBBS Diploma Anaesthesiology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab DNB Inservice Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 439631,
+    "instituteId": 902,
+    "courseId": 146,
+    "quotaId": 177,
+    "instituteCode": "",
+    "instituteName": "LORD MAHAVIR CIVIL HOSPITAL, OLD JAIL ROAD, LUDHIANA",
+    "programRaw": "Post MBBS Diploma Anaesthesiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab DNB Inservice Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 407499,
+    "instituteId": 902,
+    "courseId": 153,
+    "quotaId": 177,
+    "instituteCode": "",
+    "instituteName": "LORD MAHAVIR CIVIL HOSPITAL, OLD JAIL ROAD, LUDHIANA",
+    "programRaw": "Post MBBS Diploma Tuberculosis and chest Disease",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab DNB Inservice Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 502011,
+    "instituteId": 938,
+    "courseId": 97,
+    "quotaId": 177,
+    "instituteCode": "",
+    "instituteName": "MATA KAUSHALYA GOVT. HOSPITAL, NEAR COURT COMPLEX LAHORI GATE, PATIALA",
+    "programRaw": "Post MBBS DNB Paediatrics",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab DNB Inservice Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 516803,
+    "instituteId": 938,
+    "courseId": 106,
+    "quotaId": 177,
+    "instituteCode": "",
+    "instituteName": "MATA KAUSHALYA GOVT. HOSPITAL, NEAR COURT COMPLEX LAHORI GATE, PATIALA",
+    "programRaw": "Post MBBS DNB Respiratory Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab DNB Inservice Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512675,
+    "instituteId": 279,
+    "courseId": 28,
+    "quotaId": 553,
+    "instituteCode": "",
+    "instituteName": "Netaji Subhas National Institute of Sports, Patiala",
+    "programRaw": "MD/MS Post Graduation Diploma in Sports Medicine",
+    "totalSeats": 3,
+    "categorySeats": {
+      "2": 3
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab BFUHS Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 407503,
+    "instituteId": 1120,
+    "courseId": 149,
+    "quotaId": 177,
+    "instituteCode": "",
+    "instituteName": "SBLS CIVIL HOSPITAL, JAIL ROAD, NEAR JYOTI CHOWK, JALANDHAR",
+    "programRaw": "Post MBBS Diploma Obst. & Gynae",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab DNB Inservice Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 439637,
+    "instituteId": 1120,
+    "courseId": 151,
+    "quotaId": 177,
+    "instituteCode": "",
+    "instituteName": "SBLS CIVIL HOSPITAL, JAIL ROAD, NEAR JYOTI CHOWK, JALANDHAR",
+    "programRaw": "Post MBBS Diploma Paediatrics",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab DNB Inservice Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 523339,
+    "instituteId": 1120,
+    "courseId": 83,
+    "quotaId": 177,
+    "instituteCode": "",
+    "instituteName": "SBLS CIVIL HOSPITAL, JAIL ROAD, NEAR JYOTI CHOWK, JALANDHAR",
+    "programRaw": "Post MBBS DNB Family Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab DNB Inservice Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 407502,
+    "instituteId": 1120,
+    "courseId": 86,
+    "quotaId": 177,
+    "instituteCode": "",
+    "instituteName": "SBLS CIVIL HOSPITAL, JAIL ROAD, NEAR JYOTI CHOWK, JALANDHAR",
+    "programRaw": "Post MBBS DNB General Surgery",
+    "totalSeats": 1,
+    "categorySeats": {
+      "3": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab DNB Inservice Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 523346,
+    "instituteId": 6395,
+    "courseId": 151,
+    "quotaId": 177,
+    "instituteCode": "",
+    "instituteName": "SDH Phagwara",
+    "programRaw": "Post MBBS Diploma Paediatrics",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab DNB Inservice Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 523345,
+    "instituteId": 6240,
+    "courseId": 151,
+    "quotaId": 177,
+    "instituteCode": "",
+    "instituteName": "SDH RAJPURA, RAJPURA TOWN PUNJAB",
+    "programRaw": "Post MBBS Diploma Paediatrics",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab DNB Inservice Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 407506,
+    "instituteId": 1125,
+    "courseId": 151,
+    "quotaId": 177,
+    "instituteCode": "",
+    "instituteName": "SHAHEED BHAI MANI SINGH DISTRICT HOSPITAL, OPP. POLICE LINE, MANSA ROAD, BATHINDA",
+    "programRaw": "Post MBBS Diploma Paediatrics",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab DNB Inservice Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512456,
+    "instituteId": 274,
+    "courseId": 32,
+    "quotaId": 551,
+    "instituteCode": "",
+    "instituteName": "Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar",
+    "programRaw": "MD/MS Anaesthesia",
+    "totalSeats": 3,
+    "categorySeats": {
+      "3": 1,
+      "4": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Domicile Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512458,
+    "instituteId": 274,
+    "courseId": 32,
+    "quotaId": 556,
+    "instituteCode": "",
+    "instituteName": "Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar",
+    "programRaw": "MD/MS Anaesthesia",
+    "totalSeats": 4,
+    "categorySeats": {
+      "1": 4
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab SGRD Sikh Minority Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512457,
+    "instituteId": 274,
+    "courseId": 32,
+    "quotaId": 554,
+    "instituteCode": "",
+    "instituteName": "Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar",
+    "programRaw": "MD/MS Anaesthesia",
+    "totalSeats": 2,
+    "categorySeats": {
+      "2": 1,
+      "8": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab SGRD Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882765,
+    "instituteId": 274,
+    "courseId": 32,
+    "quotaId": 557,
+    "instituteCode": "",
+    "instituteName": "Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar",
+    "programRaw": "MD/MS Anaesthesia",
+    "totalSeats": 1,
+    "categorySeats": {
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab NRI Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882766,
+    "instituteId": 274,
+    "courseId": 32,
+    "quotaId": 558,
+    "instituteCode": "",
+    "instituteName": "Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar",
+    "programRaw": "MD/MS Anaesthesia",
+    "totalSeats": 1,
+    "categorySeats": {
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Sikh Minority NRI Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882767,
+    "instituteId": 274,
+    "courseId": 34,
+    "quotaId": 556,
+    "instituteCode": "",
+    "instituteName": "Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar",
+    "programRaw": "MD/MS Anatomy",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab SGRD Sikh Minority Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882768,
+    "instituteId": 274,
+    "courseId": 34,
+    "quotaId": 554,
+    "instituteCode": "",
+    "instituteName": "Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar",
+    "programRaw": "MD/MS Anatomy",
+    "totalSeats": 1,
+    "categorySeats": {
+      "8": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab SGRD Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882769,
+    "instituteId": 274,
+    "courseId": 37,
+    "quotaId": 556,
+    "instituteCode": "",
+    "instituteName": "Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar",
+    "programRaw": "MD/MS Biochemistry",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab SGRD Sikh Minority Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882770,
+    "instituteId": 274,
+    "courseId": 37,
+    "quotaId": 554,
+    "instituteCode": "",
+    "instituteName": "Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar",
+    "programRaw": "MD/MS Biochemistry",
+    "totalSeats": 2,
+    "categorySeats": {
+      "2": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab SGRD Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512459,
+    "instituteId": 274,
+    "courseId": 42,
+    "quotaId": 551,
+    "instituteCode": "",
+    "instituteName": "Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar",
+    "programRaw": "MD/MS Dermatology Venerology & Leprosy",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Domicile Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 522156,
+    "instituteId": 274,
+    "courseId": 43,
+    "quotaId": 554,
+    "instituteCode": "",
+    "instituteName": "Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar",
+    "programRaw": "MD/MS Emergency Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab SGRD Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512487,
+    "instituteId": 274,
+    "courseId": 68,
+    "quotaId": 556,
+    "instituteCode": "",
+    "instituteName": "Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar",
+    "programRaw": "MD/MS ENT",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab SGRD Sikh Minority Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512751,
+    "instituteId": 274,
+    "courseId": 68,
+    "quotaId": 554,
+    "instituteCode": "",
+    "instituteName": "Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar",
+    "programRaw": "MD/MS ENT",
+    "totalSeats": 2,
+    "categorySeats": {
+      "2": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab SGRD Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512465,
+    "instituteId": 274,
+    "courseId": 46,
+    "quotaId": 556,
+    "instituteCode": "",
+    "instituteName": "Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar",
+    "programRaw": "MD/MS General Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab SGRD Sikh Minority Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512464,
+    "instituteId": 274,
+    "courseId": 46,
+    "quotaId": 554,
+    "instituteCode": "",
+    "instituteName": "Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar",
+    "programRaw": "MD/MS General Medicine",
+    "totalSeats": 2,
+    "categorySeats": {
+      "2": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab SGRD Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 523331,
+    "instituteId": 274,
+    "courseId": 46,
+    "quotaId": 557,
+    "instituteCode": "",
+    "instituteName": "Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar",
+    "programRaw": "MD/MS General Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab NRI Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882771,
+    "instituteId": 274,
+    "courseId": 46,
+    "quotaId": 558,
+    "instituteCode": "",
+    "instituteName": "Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar",
+    "programRaw": "MD/MS General Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Sikh Minority NRI Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512489,
+    "instituteId": 274,
+    "courseId": 69,
+    "quotaId": 551,
+    "instituteCode": "",
+    "instituteName": "Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar",
+    "programRaw": "MD/MS General Surgery",
+    "totalSeats": 3,
+    "categorySeats": {
+      "3": 1,
+      "4": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Domicile Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512491,
+    "instituteId": 274,
+    "courseId": 69,
+    "quotaId": 556,
+    "instituteCode": "",
+    "instituteName": "Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar",
+    "programRaw": "MD/MS General Surgery",
+    "totalSeats": 3,
+    "categorySeats": {
+      "1": 3
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab SGRD Sikh Minority Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512490,
+    "instituteId": 274,
+    "courseId": 69,
+    "quotaId": 554,
+    "instituteCode": "",
+    "instituteName": "Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar",
+    "programRaw": "MD/MS General Surgery",
+    "totalSeats": 2,
+    "categorySeats": {
+      "2": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab SGRD Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882772,
+    "instituteId": 274,
+    "courseId": 69,
+    "quotaId": 557,
+    "instituteCode": "",
+    "instituteName": "Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar",
+    "programRaw": "MD/MS General Surgery",
+    "totalSeats": 2,
+    "categorySeats": {
+      "6": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab NRI Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882773,
+    "instituteId": 274,
+    "courseId": 69,
+    "quotaId": 558,
+    "instituteCode": "",
+    "instituteName": "Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar",
+    "programRaw": "MD/MS General Surgery",
+    "totalSeats": 2,
+    "categorySeats": {
+      "6": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Sikh Minority NRI Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882774,
+    "instituteId": 274,
+    "courseId": 51,
+    "quotaId": 556,
+    "instituteCode": "",
+    "instituteName": "Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar",
+    "programRaw": "MD/MS Microbiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab SGRD Sikh Minority Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882775,
+    "instituteId": 274,
+    "courseId": 51,
+    "quotaId": 554,
+    "instituteCode": "",
+    "instituteName": "Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar",
+    "programRaw": "MD/MS Microbiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab SGRD Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882776,
+    "instituteId": 274,
+    "courseId": 51,
+    "quotaId": 557,
+    "instituteCode": "",
+    "instituteName": "Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar",
+    "programRaw": "MD/MS Microbiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab NRI Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512752,
+    "instituteId": 274,
+    "courseId": 70,
+    "quotaId": 551,
+    "instituteCode": "",
+    "instituteName": "Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar",
+    "programRaw": "MD/MS Obst. & Gynae",
+    "totalSeats": 1,
+    "categorySeats": {
+      "3": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Domicile Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512492,
+    "instituteId": 274,
+    "courseId": 70,
+    "quotaId": 554,
+    "instituteCode": "",
+    "instituteName": "Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar",
+    "programRaw": "MD/MS Obst. & Gynae",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab SGRD Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512496,
+    "instituteId": 274,
+    "courseId": 71,
+    "quotaId": 556,
+    "instituteCode": "",
+    "instituteName": "Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar",
+    "programRaw": "MD/MS Opthalmology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab SGRD Sikh Minority Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512495,
+    "instituteId": 274,
+    "courseId": 71,
+    "quotaId": 554,
+    "instituteCode": "",
+    "instituteName": "Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar",
+    "programRaw": "MD/MS Opthalmology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "8": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab SGRD Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512499,
+    "instituteId": 274,
+    "courseId": 72,
+    "quotaId": 554,
+    "instituteCode": "",
+    "instituteName": "Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar",
+    "programRaw": "MD/MS Orthopaedics",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab SGRD Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 523335,
+    "instituteId": 274,
+    "courseId": 72,
+    "quotaId": 557,
+    "instituteCode": "",
+    "instituteName": "Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar",
+    "programRaw": "MD/MS Orthopaedics",
+    "totalSeats": 1,
+    "categorySeats": {
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab NRI Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882779,
+    "instituteId": 274,
+    "courseId": 72,
+    "quotaId": 558,
+    "instituteCode": "",
+    "instituteName": "Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar",
+    "programRaw": "MD/MS Orthopaedics",
+    "totalSeats": 1,
+    "categorySeats": {
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Sikh Minority NRI Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512498,
+    "instituteId": 274,
+    "courseId": 72,
+    "quotaId": 551,
+    "instituteCode": "",
+    "instituteName": "Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar",
+    "programRaw": "MD/MS Orthopaedics",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Domicile Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512469,
+    "instituteId": 274,
+    "courseId": 53,
+    "quotaId": 551,
+    "instituteCode": "",
+    "instituteName": "Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar",
+    "programRaw": "MD/MS Paediatrics",
+    "totalSeats": 2,
+    "categorySeats": {
+      "3": 1,
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Domicile Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512471,
+    "instituteId": 274,
+    "courseId": 53,
+    "quotaId": 556,
+    "instituteCode": "",
+    "instituteName": "Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar",
+    "programRaw": "MD/MS Paediatrics",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab SGRD Sikh Minority Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512475,
+    "instituteId": 274,
+    "courseId": 55,
+    "quotaId": 556,
+    "instituteCode": "",
+    "instituteName": "Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar",
+    "programRaw": "MD/MS Pathology",
+    "totalSeats": 3,
+    "categorySeats": {
+      "1": 3
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab SGRD Sikh Minority Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512474,
+    "instituteId": 274,
+    "courseId": 55,
+    "quotaId": 554,
+    "instituteCode": "",
+    "instituteName": "Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar",
+    "programRaw": "MD/MS Pathology",
+    "totalSeats": 3,
+    "categorySeats": {
+      "2": 3
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab SGRD Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882781,
+    "instituteId": 274,
+    "courseId": 55,
+    "quotaId": 557,
+    "instituteCode": "",
+    "instituteName": "Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar",
+    "programRaw": "MD/MS Pathology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab NRI Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882782,
+    "instituteId": 274,
+    "courseId": 55,
+    "quotaId": 558,
+    "instituteCode": "",
+    "instituteName": "Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar",
+    "programRaw": "MD/MS Pathology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Sikh Minority NRI Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512472,
+    "instituteId": 274,
+    "courseId": 55,
+    "quotaId": 551,
+    "instituteCode": "",
+    "instituteName": "Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar",
+    "programRaw": "MD/MS Pathology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Domicile Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882783,
+    "instituteId": 274,
+    "courseId": 57,
+    "quotaId": 556,
+    "instituteCode": "",
+    "instituteName": "Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar",
+    "programRaw": "MD/MS Pharmacology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab SGRD Sikh Minority Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 523333,
+    "instituteId": 274,
+    "courseId": 57,
+    "quotaId": 554,
+    "instituteCode": "",
+    "instituteName": "Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar",
+    "programRaw": "MD/MS Pharmacology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab SGRD Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882784,
+    "instituteId": 274,
+    "courseId": 57,
+    "quotaId": 551,
+    "instituteCode": "",
+    "instituteName": "Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar",
+    "programRaw": "MD/MS Pharmacology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Domicile Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882785,
+    "instituteId": 274,
+    "courseId": 59,
+    "quotaId": 556,
+    "instituteCode": "",
+    "instituteName": "Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar",
+    "programRaw": "MD/MS Physiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab SGRD Sikh Minority Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882786,
+    "instituteId": 274,
+    "courseId": 59,
+    "quotaId": 557,
+    "instituteCode": "",
+    "instituteName": "Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar",
+    "programRaw": "MD/MS Physiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab NRI Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882787,
+    "instituteId": 274,
+    "courseId": 59,
+    "quotaId": 558,
+    "instituteCode": "",
+    "instituteName": "Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar",
+    "programRaw": "MD/MS Physiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Sikh Minority NRI Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512748,
+    "instituteId": 274,
+    "courseId": 63,
+    "quotaId": 556,
+    "instituteCode": "",
+    "instituteName": "Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar",
+    "programRaw": "MD/MS Preventive & social Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab SGRD Sikh Minority Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 516763,
+    "instituteId": 274,
+    "courseId": 63,
+    "quotaId": 554,
+    "instituteCode": "",
+    "instituteName": "Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar",
+    "programRaw": "MD/MS Preventive & social Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab SGRD Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882788,
+    "instituteId": 274,
+    "courseId": 63,
+    "quotaId": 557,
+    "instituteCode": "",
+    "instituteName": "Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar",
+    "programRaw": "MD/MS Preventive & social Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab NRI Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 522159,
+    "instituteId": 274,
+    "courseId": 60,
+    "quotaId": 556,
+    "instituteCode": "",
+    "instituteName": "Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar",
+    "programRaw": "MD/MS Psychiatry",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab SGRD Sikh Minority Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 522158,
+    "instituteId": 274,
+    "courseId": 60,
+    "quotaId": 554,
+    "instituteCode": "",
+    "instituteName": "Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar",
+    "programRaw": "MD/MS Psychiatry",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab SGRD Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 522161,
+    "instituteId": 274,
+    "courseId": 61,
+    "quotaId": 556,
+    "instituteCode": "",
+    "instituteName": "Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar",
+    "programRaw": "MD/MS Radiation Oncology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab SGRD Sikh Minority Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 882789,
+    "instituteId": 274,
+    "courseId": 61,
+    "quotaId": 551,
+    "instituteCode": "",
+    "instituteName": "Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar",
+    "programRaw": "MD/MS Radiation Oncology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Domicile Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512477,
+    "instituteId": 274,
+    "courseId": 62,
+    "quotaId": 554,
+    "instituteCode": "",
+    "instituteName": "Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar",
+    "programRaw": "MD/MS Radio-diagnosis",
+    "totalSeats": 2,
+    "categorySeats": {
+      "2": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab SGRD Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512479,
+    "instituteId": 274,
+    "courseId": 62,
+    "quotaId": 557,
+    "instituteCode": "",
+    "instituteName": "Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar",
+    "programRaw": "MD/MS Radio-diagnosis",
+    "totalSeats": 1,
+    "categorySeats": {
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab NRI Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512480,
+    "instituteId": 274,
+    "courseId": 62,
+    "quotaId": 558,
+    "instituteCode": "",
+    "instituteName": "Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar",
+    "programRaw": "MD/MS Radio-diagnosis",
+    "totalSeats": 1,
+    "categorySeats": {
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Sikh Minority NRI Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512746,
+    "instituteId": 274,
+    "courseId": 62,
+    "quotaId": 551,
+    "instituteCode": "",
+    "instituteName": "Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar",
+    "programRaw": "MD/MS Radio-diagnosis",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Domicile Seats",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512485,
+    "instituteId": 274,
+    "courseId": 67,
+    "quotaId": 556,
+    "instituteCode": "",
+    "instituteName": "Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar",
+    "programRaw": "MD/MS Tuberculosis & Respiratory Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab SGRD Sikh Minority Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512484,
+    "instituteId": 274,
+    "courseId": 67,
+    "quotaId": 554,
+    "instituteCode": "",
+    "instituteName": "Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar",
+    "programRaw": "MD/MS Tuberculosis & Respiratory Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab SGRD Institutional Preference Quota",
+    "source": "Punjab State Counselling"
+  },
+  {
+    "optionId": 512483,
+    "instituteId": 274,
+    "courseId": 67,
+    "quotaId": 551,
+    "instituteCode": "",
+    "instituteName": "Sri Guru Ram Das Institute of Medical Sciences and Research Amritsar",
+    "programRaw": "MD/MS Tuberculosis & Respiratory Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Punjab Domicile Seats",
+    "source": "Punjab State Counselling"
+  }
+]

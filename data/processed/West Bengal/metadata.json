@@ -1,7 +1,7 @@
 {
   "datasetVersion": "1.0.0",
   "source": "West Bengal.json",
-  "retrievedAt": "2026-11-13T07:23:19.826Z",
+  "retrievedAt": "2026-11-23T06:49:07.879Z",
   "recordCount": 1510,
   "historicalYears": [
     2024,
@@ -15,5 +15,5 @@
     4.5,
     5
   ],
-  "generatedAt": "2026-11-13T07:23:19.828Z"
+  "generatedAt": "2026-11-23T06:49:07.882Z"
 }

@@ -1,0 +1,682 @@
+state,college,college_type,course,degree_type,quota,category,vacant_seats,seats
+Rajasthan,Dr SNMC Jodhpur,Government,MD (ANAESTHESIOLOGY),MD/MS,State Quota,State Quota,11,11
+Rajasthan,GMC Kota,Government,MD (ANAESTHESIOLOGY),MD/MS,State Quota,State Quota,8,8
+Rajasthan,JLN MC Ajmer,Government,MD (ANAESTHESIOLOGY),MD/MS,State Quota,State Quota,5,5
+Rajasthan,RNT MC Udaipur,Government,MD (ANAESTHESIOLOGY),MD/MS,State Quota,State Quota,1,1
+Rajasthan,SMS MC Jaipur,Government,MD (ANAESTHESIOLOGY),MD/MS,State Quota,State Quota,22,22
+Rajasthan,SPMC Bikaner,Government,MD (ANAESTHESIOLOGY),MD/MS,State Quota,State Quota,7,7
+Rajasthan,RUHS CMS Jaipur,RUHS-CMS,MD (ANAESTHESIOLOGY),MD/MS,State Quota (Management),State Quota,1,1
+Rajasthan,GMC Bharatpur,Society,MD (ANAESTHESIOLOGY),MD/MS,State Quota (Govt),State Quota,1,1
+Rajasthan,GMC Bhilwara,Society,MD (ANAESTHESIOLOGY),MD/MS,State Quota (Govt),State Quota,1,1
+Rajasthan,GMC Bhilwara,Society,MD (ANAESTHESIOLOGY),MD/MS,State Quota (Management),State Quota,1,1
+Rajasthan,GMC Pali,Society,MD (ANAESTHESIOLOGY),MD/MS,State Quota (Govt),State Quota,2,2
+Rajasthan,GMC Pali,Society,MD (ANAESTHESIOLOGY),MD/MS,State Quota (Management),State Quota,2,2
+Rajasthan,GMC Sikar,Society,MD (ANAESTHESIOLOGY),MD/MS,State Quota (Govt),State Quota,1,1
+Rajasthan,GMC Sikar,Society,MD (ANAESTHESIOLOGY),MD/MS,State Quota (Management),State Quota,1,1
+Rajasthan,Dr SNMC Jodhpur,Government,MD/MS (ANATOMY),MD/MS,State Quota,State Quota,1,1
+Rajasthan,GMC Kota,Government,MD/MS (ANATOMY),MD/MS,State Quota,State Quota,3,3
+Rajasthan,JLN MC Ajmer,Government,MD/MS (ANATOMY),MD/MS,State Quota,State Quota,3,3
+Rajasthan,RNT MC Udaipur,Government,MD/MS (ANATOMY),MD/MS,State Quota,State Quota,1,1
+Rajasthan,SPMC Bikaner,Government,MD/MS (ANATOMY),MD/MS,State Quota,State Quota,2,2
+Rajasthan,ESIC Alwar,Government,MD/MS (ANATOMY),MD/MS,State Quota,State Quota,2,2
+Rajasthan,RUHS CMS Jaipur,RUHS-CMS,MD/MS (ANATOMY),MD/MS,State Quota (Govt),State Quota,1,1
+Rajasthan,RUHS CMS Jaipur,RUHS-CMS,MD/MS (ANATOMY),MD/MS,State Quota (Management),State Quota,1,1
+Rajasthan,GMC Bharatpur,Society,MD/MS (ANATOMY),MD/MS,State Quota (Management),State Quota,1,1
+Rajasthan,GMC Bhilwara,Society,MD/MS (ANATOMY),MD/MS,State Quota (Govt),State Quota,1,1
+Rajasthan,GMC Bhilwara,Society,MD/MS (ANATOMY),MD/MS,State Quota (Management),State Quota,1,1
+Rajasthan,GMC Pali,Society,MD/MS (ANATOMY),MD/MS,State Quota (Govt),State Quota,1,1
+Rajasthan,GMC Pali,Society,MD/MS (ANATOMY),MD/MS,State Quota (Management),State Quota,1,1
+Rajasthan,GMC Sikar,Society,MD/MS (ANATOMY),MD/MS,State Quota (Govt),State Quota,1,1
+Rajasthan,JMC Jhalawar,Society,MD/MS (ANATOMY),MD/MS,State Quota (Govt),State Quota,1,1
+Rajasthan,JMC Jhalawar,Society,MD/MS (ANATOMY),MD/MS,State Quota (Management),State Quota,1,1
+Rajasthan,Dr SNMC Jodhpur,Government,MD (BIOCHEMISTRY),MD/MS,State Quota,State Quota,1,1
+Rajasthan,GMC Kota,Government,MD (BIOCHEMISTRY),MD/MS,State Quota,State Quota,3,3
+Rajasthan,JLN MC Ajmer,Government,MD (BIOCHEMISTRY),MD/MS,State Quota,State Quota,1,1
+Rajasthan,RNT MC Udaipur,Government,MD (BIOCHEMISTRY),MD/MS,State Quota,State Quota,1,1
+Rajasthan,SMS MC Jaipur,Government,MD (BIOCHEMISTRY),MD/MS,State Quota,State Quota,5,5
+Rajasthan,SPMC Bikaner,Government,MD (BIOCHEMISTRY),MD/MS,State Quota,State Quota,4,4
+Rajasthan,RUHS CMS Jaipur,RUHS-CMS,MD (BIOCHEMISTRY),MD/MS,State Quota (Management),State Quota,1,1
+Rajasthan,GMC Bhilwara,Society,MD (BIOCHEMISTRY),MD/MS,State Quota (Govt),State Quota,2,2
+Rajasthan,GMC Bhilwara,Society,MD (BIOCHEMISTRY),MD/MS,State Quota (Management),State Quota,1,1
+Rajasthan,GMC Pali,Society,MD (BIOCHEMISTRY),MD/MS,State Quota (Govt),State Quota,1,1
+Rajasthan,GMC Sikar,Society,MD (BIOCHEMISTRY),MD/MS,State Quota (Govt),State Quota,1,1
+Rajasthan,JMC Jhalawar,Society,MD (BIOCHEMISTRY),MD/MS,State Quota (Govt),State Quota,1,1
+Rajasthan,Dr SNMC Jodhpur,Government,MD (EMERGENCY MEDICINE),MD/MS,State Quota,State Quota,1,1
+Rajasthan,SMS MC Jaipur,Government,MD (EMERGENCY MEDICINE),MD/MS,State Quota,State Quota,1,1
+Rajasthan,Dr SNMC Jodhpur,Government,MD (FORENSIC MEDICINE),MD/MS,State Quota,State Quota,1,1
+Rajasthan,SMS MC Jaipur,Government,MD (FORENSIC MEDICINE),MD/MS,State Quota,State Quota,3,3
+Rajasthan,SPMC Bikaner,Government,MD (FORENSIC MEDICINE),MD/MS,State Quota,State Quota,2,2
+Rajasthan,RUHS CMS Jaipur,RUHS-CMS,MD (FORENSIC MEDICINE),MD/MS,State Quota (Govt),State Quota,1,1
+Rajasthan,GMC Bhilwara,Society,MD (FORENSIC MEDICINE),MD/MS,State Quota (Management),State Quota,1,1
+Rajasthan,Dr SNMC Jodhpur,Government,MD (GENERAL MEDICINE),MD/MS,State Quota,State Quota,1,1
+Rajasthan,GMC Kota,Government,MD (GENERAL MEDICINE),MD/MS,State Quota,State Quota,3,3
+Rajasthan,RNT MC Udaipur,Government,MD (GENERAL MEDICINE),MD/MS,State Quota,State Quota,2,2
+Rajasthan,SMS MC Jaipur,Government,MD (GENERAL MEDICINE),MD/MS,State Quota,State Quota,1,1
+Rajasthan,SPMC Bikaner,Government,MD (GENERAL MEDICINE),MD/MS,State Quota,State Quota,1,1
+Rajasthan,GMC Bharatpur,Society,MD (GENERAL MEDICINE),MD/MS,State Quota (Govt),State Quota,1,1
+Rajasthan,GMC Bhilwara,Society,MD (GENERAL MEDICINE),MD/MS,State Quota (Govt),State Quota,1,1
+Rajasthan,GMC Bhilwara,Society,MD (GENERAL MEDICINE),MD/MS,State Quota (Management),State Quota,1,1
+Rajasthan,GMC Sikar,Society,MD (GENERAL MEDICINE),MD/MS,State Quota (Govt),State Quota,1,1
+Rajasthan,GMC Sikar,Society,MD (GENERAL MEDICINE),MD/MS,State Quota (Management),State Quota,1,1
+Rajasthan,SPMC Bikaner,Government,MD (GERIATRICS/GERIATRIC MEDICINE),MD/MS,State Quota,State Quota,1,1
+Rajasthan,Dr SNMC Jodhpur,Government,MD (IMMUNOHAEMATOLOGY & BLOOD TRANSFUSION/ TRANSFUSION MEDICINE),MD/MS,State Quota,State Quota,1,1
+Rajasthan,GMC Kota,Government,MD (IMMUNOHAEMATOLOGY & BLOOD TRANSFUSION/ TRANSFUSION MEDICINE),MD/MS,State Quota,State Quota,1,1
+Rajasthan,JLN MC Ajmer,Government,MD (IMMUNOHAEMATOLOGY & BLOOD TRANSFUSION/ TRANSFUSION MEDICINE),MD/MS,State Quota,State Quota,3,3
+Rajasthan,RNT MC Udaipur,Government,MD (IMMUNOHAEMATOLOGY & BLOOD TRANSFUSION/ TRANSFUSION MEDICINE),MD/MS,State Quota,State Quota,1,1
+Rajasthan,SMS MC Jaipur,Government,MD (IMMUNOHAEMATOLOGY & BLOOD TRANSFUSION/ TRANSFUSION MEDICINE),MD/MS,State Quota,State Quota,3,3
+Rajasthan,Dr SNMC Jodhpur,Government,MD (MICROBIOLOGY),MD/MS,State Quota,State Quota,3,3
+Rajasthan,GMC Kota,Government,MD (MICROBIOLOGY),MD/MS,State Quota,State Quota,3,3
+Rajasthan,JLN MC Ajmer,Government,MD (MICROBIOLOGY),MD/MS,State Quota,State Quota,2,2
+Rajasthan,SMS MC Jaipur,Government,MD (MICROBIOLOGY),MD/MS,State Quota,State Quota,2,2
+Rajasthan,SPMC Bikaner,Government,MD (MICROBIOLOGY),MD/MS,State Quota,State Quota,3,3
+Rajasthan,GMC Bhilwara,Society,MD (MICROBIOLOGY),MD/MS,State Quota (Management),State Quota,1,1
+Rajasthan,GMC Pali,Society,MD (MICROBIOLOGY),MD/MS,State Quota (Management),State Quota,1,1
+Rajasthan,JLN MC Ajmer,Government,MD (PALLIATIVE MEDICINE),MD/MS,State Quota,State Quota,1,1
+Rajasthan,SMS MC Jaipur,Government,MD (PALLIATIVE MEDICINE),MD/MS,State Quota,State Quota,2,2
+Rajasthan,Dr SNMC Jodhpur,Government,MD (PAEDIATRICS),MD/MS,State Quota,State Quota,5,5
+Rajasthan,GMC Kota,Government,MD (PAEDIATRICS),MD/MS,State Quota,State Quota,1,1
+Rajasthan,JLN MC Ajmer,Government,MD (PAEDIATRICS),MD/MS,State Quota,State Quota,2,2
+Rajasthan,RNT MC Udaipur,Government,MD (PAEDIATRICS),MD/MS,State Quota,State Quota,2,2
+Rajasthan,SMS MC Jaipur,Government,MD (PAEDIATRICS),MD/MS,State Quota,State Quota,3,3
+Rajasthan,SPMC Bikaner,Government,MD (PAEDIATRICS),MD/MS,State Quota,State Quota,2,2
+Rajasthan,ESIC Alwar,Government,MD (PAEDIATRICS),MD/MS,State Quota,State Quota,1,1
+Rajasthan,GMC Alwar,Society,MD (PAEDIATRICS),MD/MS,State Quota (Govt),State Quota,1,1
+Rajasthan,GMC Bhilwara,Society,MD (PAEDIATRICS),MD/MS,State Quota (Govt),State Quota,1,1
+Rajasthan,GMC Bhilwara,Society,MD (PAEDIATRICS),MD/MS,State Quota (Management),State Quota,1,1
+Rajasthan,GMC Pali,Society,MD (PAEDIATRICS),MD/MS,State Quota (Govt),State Quota,1,1
+Rajasthan,GMC Pali,Society,MD (PAEDIATRICS),MD/MS,State Quota (Management),State Quota,1,1
+Rajasthan,Dr SNMC Jodhpur,Government,MD (PATHOLOGY),MD/MS,State Quota,State Quota,4,4
+Rajasthan,GMC Kota,Government,MD (PATHOLOGY),MD/MS,State Quota,State Quota,3,3
+Rajasthan,JLN MC Ajmer,Government,MD (PATHOLOGY),MD/MS,State Quota,State Quota,2,2
+Rajasthan,RNT MC Udaipur,Government,MD (PATHOLOGY),MD/MS,State Quota,State Quota,3,3
+Rajasthan,SMS MC Jaipur,Government,MD (PATHOLOGY),MD/MS,State Quota,State Quota,7,7
+Rajasthan,SPMC Bikaner,Government,MD (PATHOLOGY),MD/MS,State Quota,State Quota,5,5
+Rajasthan,ESIC Alwar,Government,MD (PATHOLOGY),MD/MS,State Quota,State Quota,1,1
+Rajasthan,GMC Alwar,Society,MD (PATHOLOGY),MD/MS,State Quota (Govt),State Quota,1,1
+Rajasthan,GMC Bhilwara,Society,MD (PATHOLOGY),MD/MS,State Quota (Govt),State Quota,1,1
+Rajasthan,GMC Churu,Society,MD (PATHOLOGY),MD/MS,State Quota (Govt),State Quota,1,1
+Rajasthan,GMC Churu,Society,MD (PATHOLOGY),MD/MS,State Quota (Management),State Quota,1,1
+Rajasthan,GMC Pali,Society,MD (PATHOLOGY),MD/MS,State Quota (Govt),State Quota,2,2
+Rajasthan,GMC Pali,Society,MD (PATHOLOGY),MD/MS,State Quota (Management),State Quota,1,1
+Rajasthan,GMC Sikar,Society,MD (PATHOLOGY),MD/MS,State Quota (Govt),State Quota,1,1
+Rajasthan,JMC Jhalawar,Society,MD (PATHOLOGY),MD/MS,State Quota (Govt),State Quota,2,2
+Rajasthan,Dr SNMC Jodhpur,Government,MD (PHARMACOLOGY),MD/MS,State Quota,State Quota,1,1
+Rajasthan,JLN MC Ajmer,Government,MD (PHARMACOLOGY),MD/MS,State Quota,State Quota,2,2
+Rajasthan,RNT MC Udaipur,Government,MD (PHARMACOLOGY),MD/MS,State Quota,State Quota,3,3
+Rajasthan,SMS MC Jaipur,Government,MD (PHARMACOLOGY),MD/MS,State Quota,State Quota,3,3
+Rajasthan,SPMC Bikaner,Government,MD (PHARMACOLOGY),MD/MS,State Quota,State Quota,2,2
+Rajasthan,RUHS CMS Jaipur,RUHS-CMS,MD (PHARMACOLOGY),MD/MS,State Quota (Govt),State Quota,1,1
+Rajasthan,RUHS CMS Jaipur,RUHS-CMS,MD (PHARMACOLOGY),MD/MS,State Quota (Management),State Quota,1,1
+Rajasthan,GMC Dungarpur,Society,MD (PHARMACOLOGY),MD/MS,State Quota (Management),State Quota,1,1
+Rajasthan,GMC Pali,Society,MD (PHARMACOLOGY),MD/MS,State Quota (Govt),State Quota,1,1
+Rajasthan,GMC Pali,Society,MD (PHARMACOLOGY),MD/MS,State Quota (Management),State Quota,1,1
+Rajasthan,Dr SNMC Jodhpur,Government,MD (PHYSIOLOGY),MD/MS,State Quota,State Quota,2,2
+Rajasthan,JLN MC Ajmer,Government,MD (PHYSIOLOGY),MD/MS,State Quota,State Quota,4,4
+Rajasthan,SPMC Bikaner,Government,MD (PHYSIOLOGY),MD/MS,State Quota,State Quota,1,1
+Rajasthan,ESIC Alwar,Government,MD (PHYSIOLOGY),MD/MS,State Quota,State Quota,1,1
+Rajasthan,RUHS CMS Jaipur,RUHS-CMS,MD (PHYSIOLOGY),MD/MS,State Quota (Management),State Quota,1,1
+Rajasthan,GMC Alwar,Society,MD (PHYSIOLOGY),MD/MS,State Quota (Govt),State Quota,1,1
+Rajasthan,GMC Bhilwara,Society,MD (PHYSIOLOGY),MD/MS,State Quota (Govt),State Quota,1,1
+Rajasthan,GMC Bhilwara,Society,MD (PHYSIOLOGY),MD/MS,State Quota (Management),State Quota,1,1
+Rajasthan,GMC Pali,Society,MD (PHYSIOLOGY),MD/MS,State Quota (Govt),State Quota,2,2
+Rajasthan,GMC Pali,Society,MD (PHYSIOLOGY),MD/MS,State Quota (Management),State Quota,2,2
+Rajasthan,JMC Jhalawar,Society,MD (PHYSIOLOGY),MD/MS,State Quota (Management),State Quota,1,1
+Rajasthan,JLN MC Ajmer,Government,MD (PREVENTIVE & SOCIAL MEDICINE (PSM)/ COMMUNITY MEDICINE),MD/MS,State Quota,State Quota,2,2
+Rajasthan,RNT MC Udaipur,Government,MD (PREVENTIVE & SOCIAL MEDICINE (PSM)/ COMMUNITY MEDICINE),MD/MS,State Quota,State Quota,1,1
+Rajasthan,SMS MC Jaipur,Government,MD (PREVENTIVE & SOCIAL MEDICINE (PSM)/ COMMUNITY MEDICINE),MD/MS,State Quota,State Quota,5,5
+Rajasthan,SPMC Bikaner,Government,MD (PREVENTIVE & SOCIAL MEDICINE (PSM)/ COMMUNITY MEDICINE),MD/MS,State Quota,State Quota,1,1
+Rajasthan,ESIC Alwar,Government,MD (PREVENTIVE & SOCIAL MEDICINE (PSM)/ COMMUNITY MEDICINE),MD/MS,State Quota,State Quota,2,2
+Rajasthan,RUHS CMS Jaipur,RUHS-CMS,MD (PREVENTIVE & SOCIAL MEDICINE (PSM)/ COMMUNITY MEDICINE),MD/MS,State Quota (Govt),State Quota,1,1
+Rajasthan,GMC Bharatpur,Society,MD (PREVENTIVE & SOCIAL MEDICINE (PSM)/ COMMUNITY MEDICINE),MD/MS,State Quota (Govt),State Quota,1,1
+Rajasthan,GMC Bhilwara,Society,MD (PREVENTIVE & SOCIAL MEDICINE (PSM)/ COMMUNITY MEDICINE),MD/MS,State Quota (Govt),State Quota,1,1
+Rajasthan,GMC Bhilwara,Society,MD (PREVENTIVE & SOCIAL MEDICINE (PSM)/ COMMUNITY MEDICINE),MD/MS,State Quota (Management),State Quota,1,1
+Rajasthan,GMC Churu,Society,MD (PREVENTIVE & SOCIAL MEDICINE (PSM)/ COMMUNITY MEDICINE),MD/MS,State Quota (Management),State Quota,1,1
+Rajasthan,GMC Dungarpur,Society,MD (PREVENTIVE & SOCIAL MEDICINE (PSM)/ COMMUNITY MEDICINE),MD/MS,State Quota (Govt),State Quota,1,1
+Rajasthan,GMC Pali,Society,MD (PREVENTIVE & SOCIAL MEDICINE (PSM)/ COMMUNITY MEDICINE),MD/MS,State Quota (Govt),State Quota,1,1
+Rajasthan,GMC Pali,Society,MD (PREVENTIVE & SOCIAL MEDICINE (PSM)/ COMMUNITY MEDICINE),MD/MS,State Quota (Management),State Quota,1,1
+Rajasthan,JMC Jhalawar,Society,MD (PREVENTIVE & SOCIAL MEDICINE (PSM)/ COMMUNITY MEDICINE),MD/MS,State Quota (Management),State Quota,1,1
+Rajasthan,Dr SNMC Jodhpur,Government,MD (PSYCHIATRY),MD/MS,State Quota,State Quota,2,2
+Rajasthan,GMC Kota,Government,MD (PSYCHIATRY),MD/MS,State Quota,State Quota,1,1
+Rajasthan,JLN MC Ajmer,Government,MD (PSYCHIATRY),MD/MS,State Quota,State Quota,1,1
+Rajasthan,SMS MC Jaipur,Government,MD (PSYCHIATRY),MD/MS,State Quota,State Quota,1,1
+Rajasthan,GMC Pali,Society,MD (PSYCHIATRY),MD/MS,State Quota (Management),State Quota,1,1
+Rajasthan,GMC Kota,Government,MD (RADIO-DIAGNOSIS/ RADIOLOGY),MD/MS,State Quota,State Quota,2,2
+Rajasthan,SMS MC Jaipur,Government,MD (RADIOTHERAPY/ RADIATION ONCOLOGY),MD/MS,State Quota,State Quota,3,3
+Rajasthan,SPMC Bikaner,Government,MD (RADIOTHERAPY/ RADIATION ONCOLOGY),MD/MS,State Quota,State Quota,1,1
+Rajasthan,RNT MC Udaipur,Government,MD (RESPIRATORY MEDICINE/T.B. & CHEST/ TUBERCULOSIS & RESPIRATORY DISEASES),MD/MS,State Quota,State Quota,1,1
+Rajasthan,SMS MC Jaipur,Government,MD (RESPIRATORY MEDICINE/T.B. & CHEST/ TUBERCULOSIS & RESPIRATORY DISEASES),MD/MS,State Quota,State Quota,1,1
+Rajasthan,SPMC Bikaner,Government,MD (RESPIRATORY MEDICINE/T.B. & CHEST/ TUBERCULOSIS & RESPIRATORY DISEASES),MD/MS,State Quota,State Quota,3,3
+Rajasthan,RUHS CMS Jaipur,RUHS-CMS,MD (RESPIRATORY MEDICINE/T.B. & CHEST/ TUBERCULOSIS & RESPIRATORY DISEASES),MD/MS,State Quota (Govt),State Quota,1,1
+Rajasthan,GMC Bharatpur,Society,MD (RESPIRATORY MEDICINE/T.B. & CHEST/ TUBERCULOSIS & RESPIRATORY DISEASES),MD/MS,State Quota (Govt),State Quota,1,1
+Rajasthan,GMC Pali,Society,MD (RESPIRATORY MEDICINE/T.B. & CHEST/ TUBERCULOSIS & RESPIRATORY DISEASES),MD/MS,State Quota (Management),State Quota,1,1
+Rajasthan,Dr SNMC Jodhpur,Government,MD (SKIN & V.D./DERMATOLOGY VEN. & LEPROSY),MD/MS,State Quota,State Quota,1,1
+Rajasthan,SPMC Bikaner,Government,MD (SKIN & V.D./DERMATOLOGY VEN. & LEPROSY),MD/MS,State Quota,State Quota,1,1
+Rajasthan,GMC Pali,Society,MD (SKIN & V.D./DERMATOLOGY VEN. & LEPROSY),MD/MS,State Quota (Management),State Quota,1,1
+Rajasthan,Dr SNMC Jodhpur,Government,MS (E.N.T./ OTORHINOLARYNGOLOGY),MD/MS,State Quota,State Quota,1,1
+Rajasthan,GMC Kota,Government,MS (E.N.T./ OTORHINOLARYNGOLOGY),MD/MS,State Quota,State Quota,1,1
+Rajasthan,JLN MC Ajmer,Government,MS (E.N.T./ OTORHINOLARYNGOLOGY),MD/MS,State Quota,State Quota,1,1
+Rajasthan,RNT MC Udaipur,Government,MS (E.N.T./ OTORHINOLARYNGOLOGY),MD/MS,State Quota,State Quota,1,1
+Rajasthan,SMS MC Jaipur,Government,MS (E.N.T./ OTORHINOLARYNGOLOGY),MD/MS,State Quota,State Quota,2,2
+Rajasthan,SPMC Bikaner,Government,MS (E.N.T./ OTORHINOLARYNGOLOGY),MD/MS,State Quota,State Quota,1,1
+Rajasthan,RUHS CMS Jaipur,RUHS-CMS,MS (E.N.T./ OTORHINOLARYNGOLOGY),MD/MS,State Quota (Govt),State Quota,1,1
+Rajasthan,RUHS CMS Jaipur,RUHS-CMS,MS (E.N.T./ OTORHINOLARYNGOLOGY),MD/MS,State Quota (Management),State Quota,1,1
+Rajasthan,GMC Bhilwara,Society,MS (E.N.T./ OTORHINOLARYNGOLOGY),MD/MS,State Quota (Govt),State Quota,1,1
+Rajasthan,GMC Bhilwara,Society,MS (E.N.T./ OTORHINOLARYNGOLOGY),MD/MS,State Quota (Management),State Quota,1,1
+Rajasthan,GMC Pali,Society,MS (E.N.T./ OTORHINOLARYNGOLOGY),MD/MS,State Quota (Management),State Quota,1,1
+Rajasthan,Dr SNMC Jodhpur,Government,MS (GENERAL SURGERY),MD/MS,State Quota,State Quota,4,4
+Rajasthan,GMC Kota,Government,MS (GENERAL SURGERY),MD/MS,State Quota,State Quota,1,1
+Rajasthan,JLN MC Ajmer,Government,MS (GENERAL SURGERY),MD/MS,State Quota,State Quota,1,1
+Rajasthan,SMS MC Jaipur,Government,MS (GENERAL SURGERY),MD/MS,State Quota,State Quota,1,1
+Rajasthan,SPMC Bikaner,Government,MS (GENERAL SURGERY),MD/MS,State Quota,State Quota,2,2
+Rajasthan,GMC Bharatpur,Society,MS (GENERAL SURGERY),MD/MS,State Quota (Govt),State Quota,1,1
+Rajasthan,GMC Bhilwara,Society,MS (GENERAL SURGERY),MD/MS,State Quota (Management),State Quota,1,1
+Rajasthan,GMC Pali,Society,MS (GENERAL SURGERY),MD/MS,State Quota (Govt),State Quota,1,1
+Rajasthan,GMC Pali,Society,MS (GENERAL SURGERY),MD/MS,State Quota (Management),State Quota,2,2
+Rajasthan,Dr SNMC Jodhpur,Government,MS (OBSTETRICS & GYNAECOLOGY),MD/MS,State Quota,State Quota,4,4
+Rajasthan,GMC Kota,Government,MS (OBSTETRICS & GYNAECOLOGY),MD/MS,State Quota,State Quota,4,4
+Rajasthan,JLN MC Ajmer,Government,MS (OBSTETRICS & GYNAECOLOGY),MD/MS,State Quota,State Quota,1,1
+Rajasthan,SMS MC Jaipur,Government,MS (OBSTETRICS & GYNAECOLOGY),MD/MS,State Quota,State Quota,4,4
+Rajasthan,SPMC Bikaner,Government,MS (OBSTETRICS & GYNAECOLOGY),MD/MS,State Quota,State Quota,1,1
+Rajasthan,ESIC Alwar,Government,MS (OBSTETRICS & GYNAECOLOGY),MD/MS,State Quota,State Quota,1,1
+Rajasthan,GMC Alwar,Society,MS (OBSTETRICS & GYNAECOLOGY),MD/MS,State Quota (Govt),State Quota,1,1
+Rajasthan,GMC Pali,Society,MS (OBSTETRICS & GYNAECOLOGY),MD/MS,State Quota (Govt),State Quota,2,2
+Rajasthan,GMC Pali,Society,MS (OBSTETRICS & GYNAECOLOGY),MD/MS,State Quota (Management),State Quota,1,1
+Rajasthan,JLN MC Ajmer,Government,MS (OPHTHALMOLOGY),MD/MS,State Quota,State Quota,1,1
+Rajasthan,RNT MC Udaipur,Government,MS (OPHTHALMOLOGY),MD/MS,State Quota,State Quota,1,1
+Rajasthan,SMS MC Jaipur,Government,MS (OPHTHALMOLOGY),MD/MS,State Quota,State Quota,2,2
+Rajasthan,GMC Pali,Society,MS (OPHTHALMOLOGY),MD/MS,State Quota (Govt),State Quota,1,1
+Rajasthan,GMC Pali,Society,MS (OPHTHALMOLOGY),MD/MS,State Quota (Management),State Quota,1,1
+Rajasthan,Dr SNMC Jodhpur,Government,MS (ORTHOPAEDICS),MD/MS,State Quota,State Quota,1,1
+Rajasthan,JLN MC Ajmer,Government,MS (ORTHOPAEDICS),MD/MS,State Quota,State Quota,1,1
+Rajasthan,SMS MC Jaipur,Government,MS (ORTHOPAEDICS),MD/MS,State Quota,State Quota,2,2
+Rajasthan,RUHS CMS Jaipur,RUHS-CMS,MS (ORTHOPAEDICS),MD/MS,State Quota (Management),State Quota,1,1
+Rajasthan,GMC Bhilwara,Society,MS (ORTHOPAEDICS),MD/MS,State Quota (Govt),State Quota,1,1
+Rajasthan,GMC Bhilwara,Society,MS (ORTHOPAEDICS),MD/MS,State Quota (Management),State Quota,1,1
+Rajasthan,GMC Pali,Society,MS (ORTHOPAEDICS),MD/MS,State Quota (Management),State Quota,1,1
+Rajasthan,"American International Institute of Medical Sciences, Bedwas",Private,MD (ANAESTHESIOLOGY),MD/MS,All India Nature,Management/AI Nature,3,3
+Rajasthan,"American International Institute of Medical Sciences, Bedwas",Private,MD (ANAESTHESIOLOGY),MD/MS,State Quota,State Quota,4,4
+Rajasthan,"Ananta Institute of Medical Sciences & Research Centre, Rajsamand",Private,MD (ANAESTHESIOLOGY),MD/MS,All India Nature,Management/AI Nature,6,6
+Rajasthan,"Ananta Institute of Medical Sciences & Research Centre, Rajsamand",Private,MD (ANAESTHESIOLOGY),MD/MS,State Quota,State Quota,9,9
+Rajasthan,"Ananta Institute of Medical Sciences & Research Centre, Rajsamand",Private,MD (ANAESTHESIOLOGY),MD/MS,Management Quota,Management Quota,2,2
+Rajasthan,"Dr S S Tantia Medical College Hospital & Research Centre, Sri Ganganagar",Private,MD (ANAESTHESIOLOGY),MD/MS,All India Nature,Management/AI Nature,3,3
+Rajasthan,"Dr S S Tantia Medical College Hospital & Research Centre, Sri Ganganagar",Private,MD (ANAESTHESIOLOGY),MD/MS,State Quota,State Quota,4,4
+Rajasthan,"Dr S S Tantia Medical College Hospital & Research Centre, Sri Ganganagar",Private,MD (ANAESTHESIOLOGY),MD/MS,Management Quota,Management Quota,1,1
+Rajasthan,"Geetanjali Medical College & Hospital, Udaipur",Private,MD (ANAESTHESIOLOGY),MD/MS,All India Nature,Management/AI Nature,10,10
+Rajasthan,"Geetanjali Medical College & Hospital, Udaipur",Private,MD (ANAESTHESIOLOGY),MD/MS,State Quota,State Quota,10,10
+Rajasthan,"Jaipur National University Institute of Medical Sciences and Resarch Centre, Jaipur",Private,MD (ANAESTHESIOLOGY),MD/MS,All India Nature,Management/AI Nature,7,7
+Rajasthan,"Jaipur National University Institute of Medical Sciences and Resarch Centre, Jaipur",Private,MD (ANAESTHESIOLOGY),MD/MS,State Quota,State Quota,7,7
+Rajasthan,"JIET Medical College and Hospital, Jodhpur",Private,MD (ANAESTHESIOLOGY),MD/MS,All India Nature,Management/AI Nature,2,2
+Rajasthan,"JIET Medical College and Hospital, Jodhpur",Private,MD (ANAESTHESIOLOGY),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"Mahatma Gandhi Medical College and Hospital, Jaipur",Private,MD (ANAESTHESIOLOGY),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"Mahatma Gandhi Medical College and Hospital, Jaipur",Private,MD (ANAESTHESIOLOGY),MD/MS,State Quota,State Quota,4,4
+Rajasthan,"Mahatma Gandhi Medical College and Hospital, Jaipur",Private,MD (ANAESTHESIOLOGY),MD/MS,Management Quota,Management Quota,1,1
+Rajasthan,"National Institute of Medical Sciences & Research, (NIMS) Jaipur",Private,MD (ANAESTHESIOLOGY),MD/MS,All India Nature,Management/AI Nature,10,10
+Rajasthan,"National Institute of Medical Sciences & Research, (NIMS) Jaipur",Private,MD (ANAESTHESIOLOGY),MD/MS,State Quota,State Quota,10,10
+Rajasthan,"Pacific Institute of Medical Sciences, Umarda, Udaipur",Private,MD (ANAESTHESIOLOGY),MD/MS,All India Nature,Management/AI Nature,9,9
+Rajasthan,"Pacific Institute of Medical Sciences, Umarda, Udaipur",Private,MD (ANAESTHESIOLOGY),MD/MS,State Quota,State Quota,10,10
+Rajasthan,"Pacific Institute of Medical Sciences, Umarda, Udaipur",Private,MD (ANAESTHESIOLOGY),MD/MS,Management Quota,Management Quota,1,1
+Rajasthan,"Pacific Medical College & Hospital, Udaipur",Private,MD (ANAESTHESIOLOGY),MD/MS,All India Nature,Management/AI Nature,10,10
+Rajasthan,"Pacific Medical College & Hospital, Udaipur",Private,MD (ANAESTHESIOLOGY),MD/MS,State Quota,State Quota,10,10
+Rajasthan,"Vyas Medical College, Jodhpur",Private,MD (ANAESTHESIOLOGY),MD/MS,All India Nature,Management/AI Nature,2,2
+Rajasthan,"Vyas Medical College, Jodhpur",Private,MD (ANAESTHESIOLOGY),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"Dr S S Tantia Medical College Hospital & Research Centre, Sri Ganganagar",Private,MD/MS (ANATOMY),MD/MS,All India Nature,Management/AI Nature,2,2
+Rajasthan,"Dr S S Tantia Medical College Hospital & Research Centre, Sri Ganganagar",Private,MD/MS (ANATOMY),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"Geetanjali Medical College & Hospital, Udaipur",Private,MD/MS (ANATOMY),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"Geetanjali Medical College & Hospital, Udaipur",Private,MD/MS (ANATOMY),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"Jaipur National University Institute of Medical Sciences and Resarch Centre, Jaipur",Private,MD/MS (ANATOMY),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"Jaipur National University Institute of Medical Sciences and Resarch Centre, Jaipur",Private,MD/MS (ANATOMY),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"JIET Medical College and Hospital, Jodhpur",Private,MD/MS (ANATOMY),MD/MS,All India Nature,Management/AI Nature,2,2
+Rajasthan,"JIET Medical College and Hospital, Jodhpur",Private,MD/MS (ANATOMY),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"Mahatma Gandhi Medical College and Hospital, Jaipur",Private,MD/MS (ANATOMY),MD/MS,All India Nature,Management/AI Nature,4,4
+Rajasthan,"Mahatma Gandhi Medical College and Hospital, Jaipur",Private,MD/MS (ANATOMY),MD/MS,State Quota,State Quota,4,4
+Rajasthan,"National Institute of Medical Sciences & Research, (NIMS) Jaipur",Private,MD/MS (ANATOMY),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"National Institute of Medical Sciences & Research, (NIMS) Jaipur",Private,MD/MS (ANATOMY),MD/MS,State Quota,State Quota,1,1
+Rajasthan,"Pacific Institute of Medical Sciences, Umarda, Udaipur",Private,MD/MS (ANATOMY),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"Pacific Institute of Medical Sciences, Umarda, Udaipur",Private,MD/MS (ANATOMY),MD/MS,State Quota,State Quota,3,3
+Rajasthan,"Pacific Medical College & Hospital, Udaipur",Private,MD/MS (ANATOMY),MD/MS,All India Nature,Management/AI Nature,2,2
+Rajasthan,"Pacific Medical College & Hospital, Udaipur",Private,MD/MS (ANATOMY),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"Dr S S Tantia Medical College Hospital & Research Centre, Sri Ganganagar",Private,MD (BIOCHEMISTRY),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"Dr S S Tantia Medical College Hospital & Research Centre, Sri Ganganagar",Private,MD (BIOCHEMISTRY),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"Geetanjali Medical College & Hospital, Udaipur",Private,MD (BIOCHEMISTRY),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"Geetanjali Medical College & Hospital, Udaipur",Private,MD (BIOCHEMISTRY),MD/MS,State Quota,State Quota,1,1
+Rajasthan,"Jaipur National University Institute of Medical Sciences and Resarch Centre, Jaipur",Private,MD (BIOCHEMISTRY),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"Jaipur National University Institute of Medical Sciences and Resarch Centre, Jaipur",Private,MD (BIOCHEMISTRY),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"Mahatma Gandhi Medical College and Hospital, Jaipur",Private,MD (BIOCHEMISTRY),MD/MS,All India Nature,Management/AI Nature,3,3
+Rajasthan,"Mahatma Gandhi Medical College and Hospital, Jaipur",Private,MD (BIOCHEMISTRY),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"National Institute of Medical Sciences & Research, (NIMS) Jaipur",Private,MD (BIOCHEMISTRY),MD/MS,State Quota,State Quota,1,1
+Rajasthan,"Pacific Institute of Medical Sciences, Umarda, Udaipur",Private,MD (BIOCHEMISTRY),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"Pacific Institute of Medical Sciences, Umarda, Udaipur",Private,MD (BIOCHEMISTRY),MD/MS,State Quota,State Quota,3,3
+Rajasthan,"Pacific Medical College & Hospital, Udaipur",Private,MD (BIOCHEMISTRY),MD/MS,All India Nature,Management/AI Nature,2,2
+Rajasthan,"Pacific Medical College & Hospital, Udaipur",Private,MD (BIOCHEMISTRY),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"Vyas Medical College, Jodhpur",Private,MD (BIOCHEMISTRY),MD/MS,All India Nature,Management/AI Nature,2,2
+Rajasthan,"Vyas Medical College, Jodhpur",Private,MD (BIOCHEMISTRY),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"American International Institute of Medical Sciences, Bedwas",Private,MD (EMERGENCY MEDICINE),MD/MS,All India Nature,Management/AI Nature,2,2
+Rajasthan,"American International Institute of Medical Sciences, Bedwas",Private,MD (EMERGENCY MEDICINE),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"Dr S S Tantia Medical College Hospital & Research Centre, Sri Ganganagar",Private,MD (EMERGENCY MEDICINE),MD/MS,All India Nature,Management/AI Nature,2,2
+Rajasthan,"Dr S S Tantia Medical College Hospital & Research Centre, Sri Ganganagar",Private,MD (EMERGENCY MEDICINE),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"Geetanjali Medical College & Hospital, Udaipur",Private,MD (EMERGENCY MEDICINE),MD/MS,All India Nature,Management/AI Nature,2,2
+Rajasthan,"Geetanjali Medical College & Hospital, Udaipur",Private,MD (EMERGENCY MEDICINE),MD/MS,State Quota,State Quota,1,1
+Rajasthan,"Jaipur National University Institute of Medical Sciences and Resarch Centre, Jaipur",Private,MD (EMERGENCY MEDICINE),MD/MS,All India Nature,Management/AI Nature,2,2
+Rajasthan,"Jaipur National University Institute of Medical Sciences and Resarch Centre, Jaipur",Private,MD (EMERGENCY MEDICINE),MD/MS,State Quota,State Quota,3,3
+Rajasthan,"Mahatma Gandhi Medical College and Hospital, Jaipur",Private,MD (EMERGENCY MEDICINE),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"Mahatma Gandhi Medical College and Hospital, Jaipur",Private,MD (EMERGENCY MEDICINE),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"National Institute of Medical Sciences & Research, (NIMS) Jaipur",Private,MD (EMERGENCY MEDICINE),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"National Institute of Medical Sciences & Research, (NIMS) Jaipur",Private,MD (EMERGENCY MEDICINE),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"Pacific Institute of Medical Sciences, Umarda, Udaipur",Private,MD (EMERGENCY MEDICINE),MD/MS,All India Nature,Management/AI Nature,2,2
+Rajasthan,"Pacific Institute of Medical Sciences, Umarda, Udaipur",Private,MD (EMERGENCY MEDICINE),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"Pacific Medical College & Hospital, Udaipur",Private,MD (EMERGENCY MEDICINE),MD/MS,All India Nature,Management/AI Nature,2,2
+Rajasthan,"Pacific Medical College & Hospital, Udaipur",Private,MD (EMERGENCY MEDICINE),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"Ananta Institute of Medical Sciences & Research Centre, Rajsamand",Private,MD (FORENSIC MEDICINE),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"Ananta Institute of Medical Sciences & Research Centre, Rajsamand",Private,MD (FORENSIC MEDICINE),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"Dr S S Tantia Medical College Hospital & Research Centre, Sri Ganganagar",Private,MD (FORENSIC MEDICINE),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"Dr S S Tantia Medical College Hospital & Research Centre, Sri Ganganagar",Private,MD (FORENSIC MEDICINE),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"Geetanjali Medical College & Hospital, Udaipur",Private,MD (FORENSIC MEDICINE),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"Geetanjali Medical College & Hospital, Udaipur",Private,MD (FORENSIC MEDICINE),MD/MS,State Quota,State Quota,1,1
+Rajasthan,"Jaipur National University Institute of Medical Sciences and Resarch Centre, Jaipur",Private,MD (FORENSIC MEDICINE),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"Jaipur National University Institute of Medical Sciences and Resarch Centre, Jaipur",Private,MD (FORENSIC MEDICINE),MD/MS,State Quota,State Quota,1,1
+Rajasthan,"Mahatma Gandhi Medical College and Hospital, Jaipur",Private,MD (FORENSIC MEDICINE),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"Mahatma Gandhi Medical College and Hospital, Jaipur",Private,MD (FORENSIC MEDICINE),MD/MS,State Quota,State Quota,1,1
+Rajasthan,"Pacific Institute of Medical Sciences, Umarda, Udaipur",Private,MD (FORENSIC MEDICINE),MD/MS,All India Nature,Management/AI Nature,2,2
+Rajasthan,"Pacific Institute of Medical Sciences, Umarda, Udaipur",Private,MD (FORENSIC MEDICINE),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"Pacific Medical College & Hospital, Udaipur",Private,MD (FORENSIC MEDICINE),MD/MS,All India Nature,Management/AI Nature,2,2
+Rajasthan,"Pacific Medical College & Hospital, Udaipur",Private,MD (FORENSIC MEDICINE),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"Vyas Medical College, Jodhpur",Private,MD (FORENSIC MEDICINE),MD/MS,All India Nature,Management/AI Nature,2,2
+Rajasthan,"Vyas Medical College, Jodhpur",Private,MD (FORENSIC MEDICINE),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"American International Institute of Medical Sciences, Bedwas",Private,MD (GENERAL MEDICINE),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"American International Institute of Medical Sciences, Bedwas",Private,MD (GENERAL MEDICINE),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"American International Institute of Medical Sciences, Bedwas",Private,MD (GENERAL MEDICINE),MD/MS,Management Quota,Management Quota,2,2
+Rajasthan,"Ananta Institute of Medical Sciences & Research Centre, Rajsamand",Private,MD (GENERAL MEDICINE),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"Ananta Institute of Medical Sciences & Research Centre, Rajsamand",Private,MD (GENERAL MEDICINE),MD/MS,Management Quota,Management Quota,3,3
+Rajasthan,"Dr S S Tantia Medical College Hospital & Research Centre, Sri Ganganagar",Private,MD (GENERAL MEDICINE),MD/MS,State Quota,State Quota,3,3
+Rajasthan,"Dr S S Tantia Medical College Hospital & Research Centre, Sri Ganganagar",Private,MD (GENERAL MEDICINE),MD/MS,Management Quota,Management Quota,2,2
+Rajasthan,"Geetanjali Medical College & Hospital, Udaipur",Private,MD (GENERAL MEDICINE),MD/MS,All India Nature,Management/AI Nature,3,3
+Rajasthan,"Geetanjali Medical College & Hospital, Udaipur",Private,MD (GENERAL MEDICINE),MD/MS,State Quota,State Quota,10,10
+Rajasthan,"Geetanjali Medical College & Hospital, Udaipur",Private,MD (GENERAL MEDICINE),MD/MS,Management Quota,Management Quota,7,7
+Rajasthan,"Jaipur National University Institute of Medical Sciences and Resarch Centre, Jaipur",Private,MD (GENERAL MEDICINE),MD/MS,All India Nature,Management/AI Nature,2,2
+Rajasthan,"Jaipur National University Institute of Medical Sciences and Resarch Centre, Jaipur",Private,MD (GENERAL MEDICINE),MD/MS,State Quota,State Quota,7,7
+Rajasthan,"Jaipur National University Institute of Medical Sciences and Resarch Centre, Jaipur",Private,MD (GENERAL MEDICINE),MD/MS,Management Quota,Management Quota,5,5
+Rajasthan,"JIET Medical College and Hospital, Jodhpur",Private,MD (GENERAL MEDICINE),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"JIET Medical College and Hospital, Jodhpur",Private,MD (GENERAL MEDICINE),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"JIET Medical College and Hospital, Jodhpur",Private,MD (GENERAL MEDICINE),MD/MS,Management Quota,Management Quota,1,1
+Rajasthan,"Mahatma Gandhi Medical College and Hospital, Jaipur",Private,MD (GENERAL MEDICINE),MD/MS,All India Nature,Management/AI Nature,3,3
+Rajasthan,"Mahatma Gandhi Medical College and Hospital, Jaipur",Private,MD (GENERAL MEDICINE),MD/MS,State Quota,State Quota,5,5
+Rajasthan,"Mahatma Gandhi Medical College and Hospital, Jaipur",Private,MD (GENERAL MEDICINE),MD/MS,Management Quota,Management Quota,3,3
+Rajasthan,"National Institute of Medical Sciences & Research, (NIMS) Jaipur",Private,MD (GENERAL MEDICINE),MD/MS,All India Nature,Management/AI Nature,7,7
+Rajasthan,"National Institute of Medical Sciences & Research, (NIMS) Jaipur",Private,MD (GENERAL MEDICINE),MD/MS,State Quota,State Quota,12,12
+Rajasthan,"Pacific Institute of Medical Sciences, Umarda, Udaipur",Private,MD (GENERAL MEDICINE),MD/MS,All India Nature,Management/AI Nature,7,7
+Rajasthan,"Pacific Institute of Medical Sciences, Umarda, Udaipur",Private,MD (GENERAL MEDICINE),MD/MS,State Quota,State Quota,11,11
+Rajasthan,"Pacific Institute of Medical Sciences, Umarda, Udaipur",Private,MD (GENERAL MEDICINE),MD/MS,Management Quota,Management Quota,7,7
+Rajasthan,"Pacific Medical College & Hospital, Udaipur",Private,MD (GENERAL MEDICINE),MD/MS,All India Nature,Management/AI Nature,9,9
+Rajasthan,"Pacific Medical College & Hospital, Udaipur",Private,MD (GENERAL MEDICINE),MD/MS,State Quota,State Quota,14,14
+Rajasthan,"Pacific Medical College & Hospital, Udaipur",Private,MD (GENERAL MEDICINE),MD/MS,Management Quota,Management Quota,5,5
+Rajasthan,"Vyas Medical College, Jodhpur",Private,MD (GENERAL MEDICINE),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"Vyas Medical College, Jodhpur",Private,MD (GENERAL MEDICINE),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"Vyas Medical College, Jodhpur",Private,MD (GENERAL MEDICINE),MD/MS,Management Quota,Management Quota,1,1
+Rajasthan,"National Institute of Medical Sciences & Research, (NIMS) Jaipur",Private,MD (IMMUNOHAEMATOLOGY & BLOOD TRANSFUSION/ TRANSFUSION MEDICINE),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"National Institute of Medical Sciences & Research, (NIMS) Jaipur",Private,MD (IMMUNOHAEMATOLOGY & BLOOD TRANSFUSION/ TRANSFUSION MEDICINE),MD/MS,State Quota,State Quota,1,1
+Rajasthan,"Dr S S Tantia Medical College Hospital & Research Centre, Sri Ganganagar",Private,MD (MICROBIOLOGY),MD/MS,All India Nature,Management/AI Nature,3,3
+Rajasthan,"Dr S S Tantia Medical College Hospital & Research Centre, Sri Ganganagar",Private,MD (MICROBIOLOGY),MD/MS,State Quota,State Quota,3,3
+Rajasthan,"Geetanjali Medical College & Hospital, Udaipur",Private,MD (MICROBIOLOGY),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"Geetanjali Medical College & Hospital, Udaipur",Private,MD (MICROBIOLOGY),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"Jaipur National University Institute of Medical Sciences and Resarch Centre, Jaipur",Private,MD (MICROBIOLOGY),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"Jaipur National University Institute of Medical Sciences and Resarch Centre, Jaipur",Private,MD (MICROBIOLOGY),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"JIET Medical College and Hospital, Jodhpur",Private,MD (MICROBIOLOGY),MD/MS,All India Nature,Management/AI Nature,2,2
+Rajasthan,"JIET Medical College and Hospital, Jodhpur",Private,MD (MICROBIOLOGY),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"Mahatma Gandhi Medical College and Hospital, Jaipur",Private,MD (MICROBIOLOGY),MD/MS,All India Nature,Management/AI Nature,3,3
+Rajasthan,"Mahatma Gandhi Medical College and Hospital, Jaipur",Private,MD (MICROBIOLOGY),MD/MS,State Quota,State Quota,3,3
+Rajasthan,"National Institute of Medical Sciences & Research, (NIMS) Jaipur",Private,MD (MICROBIOLOGY),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"National Institute of Medical Sciences & Research, (NIMS) Jaipur",Private,MD (MICROBIOLOGY),MD/MS,State Quota,State Quota,1,1
+Rajasthan,"Pacific Institute of Medical Sciences, Umarda, Udaipur",Private,MD (MICROBIOLOGY),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"Pacific Institute of Medical Sciences, Umarda, Udaipur",Private,MD (MICROBIOLOGY),MD/MS,State Quota,State Quota,3,3
+Rajasthan,"Pacific Medical College & Hospital, Udaipur",Private,MD (MICROBIOLOGY),MD/MS,All India Nature,Management/AI Nature,2,2
+Rajasthan,"Pacific Medical College & Hospital, Udaipur",Private,MD (MICROBIOLOGY),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"Vyas Medical College, Jodhpur",Private,MD (MICROBIOLOGY),MD/MS,All India Nature,Management/AI Nature,2,2
+Rajasthan,"Vyas Medical College, Jodhpur",Private,MD (MICROBIOLOGY),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"Mahatma Gandhi Medical College and Hospital, Jaipur",Private,MD (PALLIATIVE MEDICINE),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"Mahatma Gandhi Medical College and Hospital, Jaipur",Private,MD (PALLIATIVE MEDICINE),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"American International Institute of Medical Sciences, Bedwas",Private,MD (PAEDIATRICS),MD/MS,Management Quota,Management Quota,2,2
+Rajasthan,"Ananta Institute of Medical Sciences & Research Centre, Rajsamand",Private,MD (PAEDIATRICS),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"Ananta Institute of Medical Sciences & Research Centre, Rajsamand",Private,MD (PAEDIATRICS),MD/MS,Management Quota,Management Quota,2,2
+Rajasthan,"Dr S S Tantia Medical College Hospital & Research Centre, Sri Ganganagar",Private,MD (PAEDIATRICS),MD/MS,All India Nature,Management/AI Nature,2,2
+Rajasthan,"Dr S S Tantia Medical College Hospital & Research Centre, Sri Ganganagar",Private,MD (PAEDIATRICS),MD/MS,State Quota,State Quota,4,4
+Rajasthan,"Dr S S Tantia Medical College Hospital & Research Centre, Sri Ganganagar",Private,MD (PAEDIATRICS),MD/MS,Management Quota,Management Quota,2,2
+Rajasthan,"Geetanjali Medical College & Hospital, Udaipur",Private,MD (PAEDIATRICS),MD/MS,All India Nature,Management/AI Nature,3,3
+Rajasthan,"Geetanjali Medical College & Hospital, Udaipur",Private,MD (PAEDIATRICS),MD/MS,State Quota,State Quota,8,8
+Rajasthan,"Geetanjali Medical College & Hospital, Udaipur",Private,MD (PAEDIATRICS),MD/MS,Management Quota,Management Quota,5,5
+Rajasthan,"Jaipur National University Institute of Medical Sciences and Resarch Centre, Jaipur",Private,MD (PAEDIATRICS),MD/MS,All India Nature,Management/AI Nature,3,3
+Rajasthan,"Jaipur National University Institute of Medical Sciences and Resarch Centre, Jaipur",Private,MD (PAEDIATRICS),MD/MS,State Quota,State Quota,6,6
+Rajasthan,"Jaipur National University Institute of Medical Sciences and Resarch Centre, Jaipur",Private,MD (PAEDIATRICS),MD/MS,Management Quota,Management Quota,4,4
+Rajasthan,"JIET Medical College and Hospital, Jodhpur",Private,MD (PAEDIATRICS),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"JIET Medical College and Hospital, Jodhpur",Private,MD (PAEDIATRICS),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"JIET Medical College and Hospital, Jodhpur",Private,MD (PAEDIATRICS),MD/MS,Management Quota,Management Quota,1,1
+Rajasthan,"Mahatma Gandhi Medical College and Hospital, Jaipur",Private,MD (PAEDIATRICS),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"Mahatma Gandhi Medical College and Hospital, Jaipur",Private,MD (PAEDIATRICS),MD/MS,State Quota,State Quota,1,1
+Rajasthan,"Mahatma Gandhi Medical College and Hospital, Jaipur",Private,MD (PAEDIATRICS),MD/MS,Management Quota,Management Quota,2,2
+Rajasthan,"National Institute of Medical Sciences & Research, (NIMS) Jaipur",Private,MD (PAEDIATRICS),MD/MS,All India Nature,Management/AI Nature,9,9
+Rajasthan,"National Institute of Medical Sciences & Research, (NIMS) Jaipur",Private,MD (PAEDIATRICS),MD/MS,State Quota,State Quota,9,9
+Rajasthan,"Pacific Institute of Medical Sciences, Umarda, Udaipur",Private,MD (PAEDIATRICS),MD/MS,All India Nature,Management/AI Nature,4,4
+Rajasthan,"Pacific Institute of Medical Sciences, Umarda, Udaipur",Private,MD (PAEDIATRICS),MD/MS,State Quota,State Quota,7,7
+Rajasthan,"Pacific Institute of Medical Sciences, Umarda, Udaipur",Private,MD (PAEDIATRICS),MD/MS,Management Quota,Management Quota,4,4
+Rajasthan,"Pacific Medical College & Hospital, Udaipur",Private,MD (PAEDIATRICS),MD/MS,All India Nature,Management/AI Nature,4,4
+Rajasthan,"Pacific Medical College & Hospital, Udaipur",Private,MD (PAEDIATRICS),MD/MS,State Quota,State Quota,8,8
+Rajasthan,"Pacific Medical College & Hospital, Udaipur",Private,MD (PAEDIATRICS),MD/MS,Management Quota,Management Quota,3,3
+Rajasthan,"Vyas Medical College, Jodhpur",Private,MD (PAEDIATRICS),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"Vyas Medical College, Jodhpur",Private,MD (PAEDIATRICS),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"Vyas Medical College, Jodhpur",Private,MD (PAEDIATRICS),MD/MS,Management Quota,Management Quota,1,1
+Rajasthan,"American International Institute of Medical Sciences, Bedwas",Private,MD (PATHOLOGY),MD/MS,All India Nature,Management/AI Nature,4,4
+Rajasthan,"American International Institute of Medical Sciences, Bedwas",Private,MD (PATHOLOGY),MD/MS,State Quota,State Quota,4,4
+Rajasthan,"Ananta Institute of Medical Sciences & Research Centre, Rajsamand",Private,MD (PATHOLOGY),MD/MS,All India Nature,Management/AI Nature,2,2
+Rajasthan,"Ananta Institute of Medical Sciences & Research Centre, Rajsamand",Private,MD (PATHOLOGY),MD/MS,State Quota,State Quota,1,1
+Rajasthan,"Dr S S Tantia Medical College Hospital & Research Centre, Sri Ganganagar",Private,MD (PATHOLOGY),MD/MS,All India Nature,Management/AI Nature,4,4
+Rajasthan,"Dr S S Tantia Medical College Hospital & Research Centre, Sri Ganganagar",Private,MD (PATHOLOGY),MD/MS,State Quota,State Quota,4,4
+Rajasthan,"Geetanjali Medical College & Hospital, Udaipur",Private,MD (PATHOLOGY),MD/MS,All India Nature,Management/AI Nature,4,4
+Rajasthan,"Geetanjali Medical College & Hospital, Udaipur",Private,MD (PATHOLOGY),MD/MS,State Quota,State Quota,4,4
+Rajasthan,"Jaipur National University Institute of Medical Sciences and Resarch Centre, Jaipur",Private,MD (PATHOLOGY),MD/MS,All India Nature,Management/AI Nature,6,6
+Rajasthan,"Jaipur National University Institute of Medical Sciences and Resarch Centre, Jaipur",Private,MD (PATHOLOGY),MD/MS,State Quota,State Quota,5,5
+Rajasthan,"JIET Medical College and Hospital, Jodhpur",Private,MD (PATHOLOGY),MD/MS,All India Nature,Management/AI Nature,2,2
+Rajasthan,"JIET Medical College and Hospital, Jodhpur",Private,MD (PATHOLOGY),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"Mahatma Gandhi Medical College and Hospital, Jaipur",Private,MD (PATHOLOGY),MD/MS,All India Nature,Management/AI Nature,4,4
+Rajasthan,"Mahatma Gandhi Medical College and Hospital, Jaipur",Private,MD (PATHOLOGY),MD/MS,State Quota,State Quota,4,4
+Rajasthan,"National Institute of Medical Sciences & Research, (NIMS) Jaipur",Private,MD (PATHOLOGY),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"National Institute of Medical Sciences & Research, (NIMS) Jaipur",Private,MD (PATHOLOGY),MD/MS,State Quota,State Quota,1,1
+Rajasthan,"Pacific Institute of Medical Sciences, Umarda, Udaipur",Private,MD (PATHOLOGY),MD/MS,All India Nature,Management/AI Nature,3,3
+Rajasthan,"Pacific Institute of Medical Sciences, Umarda, Udaipur",Private,MD (PATHOLOGY),MD/MS,State Quota,State Quota,5,5
+Rajasthan,"Pacific Medical College & Hospital, Udaipur",Private,MD (PATHOLOGY),MD/MS,All India Nature,Management/AI Nature,4,4
+Rajasthan,"Pacific Medical College & Hospital, Udaipur",Private,MD (PATHOLOGY),MD/MS,State Quota,State Quota,4,4
+Rajasthan,"Dr S S Tantia Medical College Hospital & Research Centre, Sri Ganganagar",Private,MD (PHARMACOLOGY),MD/MS,All India Nature,Management/AI Nature,2,2
+Rajasthan,"Dr S S Tantia Medical College Hospital & Research Centre, Sri Ganganagar",Private,MD (PHARMACOLOGY),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"Geetanjali Medical College & Hospital, Udaipur",Private,MD (PHARMACOLOGY),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"Geetanjali Medical College & Hospital, Udaipur",Private,MD (PHARMACOLOGY),MD/MS,State Quota,State Quota,1,1
+Rajasthan,"Jaipur National University Institute of Medical Sciences and Resarch Centre, Jaipur",Private,MD (PHARMACOLOGY),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"Jaipur National University Institute of Medical Sciences and Resarch Centre, Jaipur",Private,MD (PHARMACOLOGY),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"Mahatma Gandhi Medical College and Hospital, Jaipur",Private,MD (PHARMACOLOGY),MD/MS,All India Nature,Management/AI Nature,2,2
+Rajasthan,"Mahatma Gandhi Medical College and Hospital, Jaipur",Private,MD (PHARMACOLOGY),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"National Institute of Medical Sciences & Research, (NIMS) Jaipur",Private,MD (PHARMACOLOGY),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"National Institute of Medical Sciences & Research, (NIMS) Jaipur",Private,MD (PHARMACOLOGY),MD/MS,State Quota,State Quota,1,1
+Rajasthan,"Pacific Institute of Medical Sciences, Umarda, Udaipur",Private,MD (PHARMACOLOGY),MD/MS,All India Nature,Management/AI Nature,2,2
+Rajasthan,"Pacific Institute of Medical Sciences, Umarda, Udaipur",Private,MD (PHARMACOLOGY),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"Pacific Medical College & Hospital, Udaipur",Private,MD (PHARMACOLOGY),MD/MS,All India Nature,Management/AI Nature,2,2
+Rajasthan,"Pacific Medical College & Hospital, Udaipur",Private,MD (PHARMACOLOGY),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"Dr S S Tantia Medical College Hospital & Research Centre, Sri Ganganagar",Private,MD (PHYSIOLOGY),MD/MS,All India Nature,Management/AI Nature,2,2
+Rajasthan,"Dr S S Tantia Medical College Hospital & Research Centre, Sri Ganganagar",Private,MD (PHYSIOLOGY),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"Geetanjali Medical College & Hospital, Udaipur",Private,MD (PHYSIOLOGY),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"Geetanjali Medical College & Hospital, Udaipur",Private,MD (PHYSIOLOGY),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"Jaipur National University Institute of Medical Sciences and Resarch Centre, Jaipur",Private,MD (PHYSIOLOGY),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"Jaipur National University Institute of Medical Sciences and Resarch Centre, Jaipur",Private,MD (PHYSIOLOGY),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"JIET Medical College and Hospital, Jodhpur",Private,MD (PHYSIOLOGY),MD/MS,All India Nature,Management/AI Nature,2,2
+Rajasthan,"JIET Medical College and Hospital, Jodhpur",Private,MD (PHYSIOLOGY),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"Mahatma Gandhi Medical College and Hospital, Jaipur",Private,MD (PHYSIOLOGY),MD/MS,All India Nature,Management/AI Nature,3,3
+Rajasthan,"Mahatma Gandhi Medical College and Hospital, Jaipur",Private,MD (PHYSIOLOGY),MD/MS,State Quota,State Quota,4,4
+Rajasthan,"National Institute of Medical Sciences & Research, (NIMS) Jaipur",Private,MD (PHYSIOLOGY),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"National Institute of Medical Sciences & Research, (NIMS) Jaipur",Private,MD (PHYSIOLOGY),MD/MS,State Quota,State Quota,1,1
+Rajasthan,"Pacific Institute of Medical Sciences, Umarda, Udaipur",Private,MD (PHYSIOLOGY),MD/MS,All India Nature,Management/AI Nature,2,2
+Rajasthan,"Pacific Institute of Medical Sciences, Umarda, Udaipur",Private,MD (PHYSIOLOGY),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"Pacific Medical College & Hospital, Udaipur",Private,MD (PHYSIOLOGY),MD/MS,All India Nature,Management/AI Nature,2,2
+Rajasthan,"Pacific Medical College & Hospital, Udaipur",Private,MD (PHYSIOLOGY),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"American International Institute of Medical Sciences, Bedwas",Private,MD (PREVENTIVE & SOCIAL MEDICINE (PSM)/ COMMUNITY MEDICINE),MD/MS,All India Nature,Management/AI Nature,2,2
+Rajasthan,"American International Institute of Medical Sciences, Bedwas",Private,MD (PREVENTIVE & SOCIAL MEDICINE (PSM)/ COMMUNITY MEDICINE),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"Ananta Institute of Medical Sciences & Research Centre, Rajsamand",Private,MD (PREVENTIVE & SOCIAL MEDICINE (PSM)/ COMMUNITY MEDICINE),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"Ananta Institute of Medical Sciences & Research Centre, Rajsamand",Private,MD (PREVENTIVE & SOCIAL MEDICINE (PSM)/ COMMUNITY MEDICINE),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"Dr S S Tantia Medical College Hospital & Research Centre, Sri Ganganagar",Private,MD (PREVENTIVE & SOCIAL MEDICINE (PSM)/ COMMUNITY MEDICINE),MD/MS,All India Nature,Management/AI Nature,2,2
+Rajasthan,"Dr S S Tantia Medical College Hospital & Research Centre, Sri Ganganagar",Private,MD (PREVENTIVE & SOCIAL MEDICINE (PSM)/ COMMUNITY MEDICINE),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"Geetanjali Medical College & Hospital, Udaipur",Private,MD (PREVENTIVE & SOCIAL MEDICINE (PSM)/ COMMUNITY MEDICINE),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"Geetanjali Medical College & Hospital, Udaipur",Private,MD (PREVENTIVE & SOCIAL MEDICINE (PSM)/ COMMUNITY MEDICINE),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"Jaipur National University Institute of Medical Sciences and Resarch Centre, Jaipur",Private,MD (PREVENTIVE & SOCIAL MEDICINE (PSM)/ COMMUNITY MEDICINE),MD/MS,All India Nature,Management/AI Nature,2,2
+Rajasthan,"Jaipur National University Institute of Medical Sciences and Resarch Centre, Jaipur",Private,MD (PREVENTIVE & SOCIAL MEDICINE (PSM)/ COMMUNITY MEDICINE),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"Mahatma Gandhi Medical College and Hospital, Jaipur",Private,MD (PREVENTIVE & SOCIAL MEDICINE (PSM)/ COMMUNITY MEDICINE),MD/MS,All India Nature,Management/AI Nature,3,3
+Rajasthan,"Mahatma Gandhi Medical College and Hospital, Jaipur",Private,MD (PREVENTIVE & SOCIAL MEDICINE (PSM)/ COMMUNITY MEDICINE),MD/MS,State Quota,State Quota,4,4
+Rajasthan,"National Institute of Medical Sciences & Research, (NIMS) Jaipur",Private,MD (PREVENTIVE & SOCIAL MEDICINE (PSM)/ COMMUNITY MEDICINE),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"National Institute of Medical Sciences & Research, (NIMS) Jaipur",Private,MD (PREVENTIVE & SOCIAL MEDICINE (PSM)/ COMMUNITY MEDICINE),MD/MS,State Quota,State Quota,1,1
+Rajasthan,"Pacific Institute of Medical Sciences, Umarda, Udaipur",Private,MD (PREVENTIVE & SOCIAL MEDICINE (PSM)/ COMMUNITY MEDICINE),MD/MS,All India Nature,Management/AI Nature,2,2
+Rajasthan,"Pacific Institute of Medical Sciences, Umarda, Udaipur",Private,MD (PREVENTIVE & SOCIAL MEDICINE (PSM)/ COMMUNITY MEDICINE),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"Pacific Medical College & Hospital, Udaipur",Private,MD (PREVENTIVE & SOCIAL MEDICINE (PSM)/ COMMUNITY MEDICINE),MD/MS,All India Nature,Management/AI Nature,2,2
+Rajasthan,"Pacific Medical College & Hospital, Udaipur",Private,MD (PREVENTIVE & SOCIAL MEDICINE (PSM)/ COMMUNITY MEDICINE),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"Vyas Medical College, Jodhpur",Private,MD (PREVENTIVE & SOCIAL MEDICINE (PSM)/ COMMUNITY MEDICINE),MD/MS,All India Nature,Management/AI Nature,2,2
+Rajasthan,"Vyas Medical College, Jodhpur",Private,MD (PREVENTIVE & SOCIAL MEDICINE (PSM)/ COMMUNITY MEDICINE),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"American International Institute of Medical Sciences, Bedwas",Private,MD (PSYCHIATRY),MD/MS,All India Nature,Management/AI Nature,2,2
+Rajasthan,"American International Institute of Medical Sciences, Bedwas",Private,MD (PSYCHIATRY),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"Ananta Institute of Medical Sciences & Research Centre, Rajsamand",Private,MD (PSYCHIATRY),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"Ananta Institute of Medical Sciences & Research Centre, Rajsamand",Private,MD (PSYCHIATRY),MD/MS,State Quota,State Quota,1,1
+Rajasthan,"Dr S S Tantia Medical College Hospital & Research Centre, Sri Ganganagar",Private,MD (PSYCHIATRY),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"Dr S S Tantia Medical College Hospital & Research Centre, Sri Ganganagar",Private,MD (PSYCHIATRY),MD/MS,State Quota,State Quota,3,3
+Rajasthan,"Dr S S Tantia Medical College Hospital & Research Centre, Sri Ganganagar",Private,MD (PSYCHIATRY),MD/MS,Management Quota,Management Quota,2,2
+Rajasthan,"Geetanjali Medical College & Hospital, Udaipur",Private,MD (PSYCHIATRY),MD/MS,All India Nature,Management/AI Nature,3,3
+Rajasthan,"Geetanjali Medical College & Hospital, Udaipur",Private,MD (PSYCHIATRY),MD/MS,State Quota,State Quota,4,4
+Rajasthan,"Jaipur National University Institute of Medical Sciences and Resarch Centre, Jaipur",Private,MD (PSYCHIATRY),MD/MS,All India Nature,Management/AI Nature,4,4
+Rajasthan,"Jaipur National University Institute of Medical Sciences and Resarch Centre, Jaipur",Private,MD (PSYCHIATRY),MD/MS,State Quota,State Quota,4,4
+Rajasthan,"Mahatma Gandhi Medical College and Hospital, Jaipur",Private,MD (PSYCHIATRY),MD/MS,State Quota,State Quota,1,1
+Rajasthan,"Mahatma Gandhi Medical College and Hospital, Jaipur",Private,MD (PSYCHIATRY),MD/MS,Management Quota,Management Quota,1,1
+Rajasthan,"National Institute of Medical Sciences & Research, (NIMS) Jaipur",Private,MD (PSYCHIATRY),MD/MS,All India Nature,Management/AI Nature,6,6
+Rajasthan,"National Institute of Medical Sciences & Research, (NIMS) Jaipur",Private,MD (PSYCHIATRY),MD/MS,State Quota,State Quota,6,6
+Rajasthan,"Pacific Institute of Medical Sciences, Umarda, Udaipur",Private,MD (PSYCHIATRY),MD/MS,All India Nature,Management/AI Nature,3,3
+Rajasthan,"Pacific Institute of Medical Sciences, Umarda, Udaipur",Private,MD (PSYCHIATRY),MD/MS,State Quota,State Quota,4,4
+Rajasthan,"Pacific Medical College & Hospital, Udaipur",Private,MD (PSYCHIATRY),MD/MS,All India Nature,Management/AI Nature,2,2
+Rajasthan,"Pacific Medical College & Hospital, Udaipur",Private,MD (PSYCHIATRY),MD/MS,State Quota,State Quota,4,4
+Rajasthan,"Pacific Medical College & Hospital, Udaipur",Private,MD (PSYCHIATRY),MD/MS,Management Quota,Management Quota,2,2
+Rajasthan,"Vyas Medical College, Jodhpur",Private,MD (PSYCHIATRY),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"Vyas Medical College, Jodhpur",Private,MD (PSYCHIATRY),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"Vyas Medical College, Jodhpur",Private,MD (PSYCHIATRY),MD/MS,Management Quota,Management Quota,1,1
+Rajasthan,"American International Institute of Medical Sciences, Bedwas",Private,MD (RADIO-DIAGNOSIS/ RADIOLOGY),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"American International Institute of Medical Sciences, Bedwas",Private,MD (RADIO-DIAGNOSIS/ RADIOLOGY),MD/MS,Management Quota,Management Quota,2,2
+Rajasthan,"Ananta Institute of Medical Sciences & Research Centre, Rajsamand",Private,MD (RADIO-DIAGNOSIS/ RADIOLOGY),MD/MS,Management Quota,Management Quota,1,1
+Rajasthan,"Dr S S Tantia Medical College Hospital & Research Centre, Sri Ganganagar",Private,MD (RADIO-DIAGNOSIS/ RADIOLOGY),MD/MS,All India Nature,Management/AI Nature,3,3
+Rajasthan,"Dr S S Tantia Medical College Hospital & Research Centre, Sri Ganganagar",Private,MD (RADIO-DIAGNOSIS/ RADIOLOGY),MD/MS,State Quota,State Quota,3,3
+Rajasthan,"Dr S S Tantia Medical College Hospital & Research Centre, Sri Ganganagar",Private,MD (RADIO-DIAGNOSIS/ RADIOLOGY),MD/MS,Management Quota,Management Quota,1,1
+Rajasthan,"Geetanjali Medical College & Hospital, Udaipur",Private,MD (RADIO-DIAGNOSIS/ RADIOLOGY),MD/MS,All India Nature,Management/AI Nature,2,2
+Rajasthan,"Geetanjali Medical College & Hospital, Udaipur",Private,MD (RADIO-DIAGNOSIS/ RADIOLOGY),MD/MS,State Quota,State Quota,7,7
+Rajasthan,"Geetanjali Medical College & Hospital, Udaipur",Private,MD (RADIO-DIAGNOSIS/ RADIOLOGY),MD/MS,Management Quota,Management Quota,7,7
+Rajasthan,"Jaipur National University Institute of Medical Sciences and Resarch Centre, Jaipur",Private,MD (RADIO-DIAGNOSIS/ RADIOLOGY),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"Jaipur National University Institute of Medical Sciences and Resarch Centre, Jaipur",Private,MD (RADIO-DIAGNOSIS/ RADIOLOGY),MD/MS,State Quota,State Quota,7,7
+Rajasthan,"Jaipur National University Institute of Medical Sciences and Resarch Centre, Jaipur",Private,MD (RADIO-DIAGNOSIS/ RADIOLOGY),MD/MS,Management Quota,Management Quota,4,4
+Rajasthan,"JIET Medical College and Hospital, Jodhpur",Private,MD (RADIO-DIAGNOSIS/ RADIOLOGY),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"JIET Medical College and Hospital, Jodhpur",Private,MD (RADIO-DIAGNOSIS/ RADIOLOGY),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"JIET Medical College and Hospital, Jodhpur",Private,MD (RADIO-DIAGNOSIS/ RADIOLOGY),MD/MS,Management Quota,Management Quota,1,1
+Rajasthan,"Mahatma Gandhi Medical College and Hospital, Jaipur",Private,MD (RADIO-DIAGNOSIS/ RADIOLOGY),MD/MS,State Quota,State Quota,1,1
+Rajasthan,"Mahatma Gandhi Medical College and Hospital, Jaipur",Private,MD (RADIO-DIAGNOSIS/ RADIOLOGY),MD/MS,Management Quota,Management Quota,1,1
+Rajasthan,"National Institute of Medical Sciences & Research, (NIMS) Jaipur",Private,MD (RADIO-DIAGNOSIS/ RADIOLOGY),MD/MS,All India Nature,Management/AI Nature,9,9
+Rajasthan,"National Institute of Medical Sciences & Research, (NIMS) Jaipur",Private,MD (RADIO-DIAGNOSIS/ RADIOLOGY),MD/MS,State Quota,State Quota,11,11
+Rajasthan,"Pacific Institute of Medical Sciences, Umarda, Udaipur",Private,MD (RADIO-DIAGNOSIS/ RADIOLOGY),MD/MS,All India Nature,Management/AI Nature,5,5
+Rajasthan,"Pacific Institute of Medical Sciences, Umarda, Udaipur",Private,MD (RADIO-DIAGNOSIS/ RADIOLOGY),MD/MS,State Quota,State Quota,8,8
+Rajasthan,"Pacific Institute of Medical Sciences, Umarda, Udaipur",Private,MD (RADIO-DIAGNOSIS/ RADIOLOGY),MD/MS,Management Quota,Management Quota,8,8
+Rajasthan,"Pacific Medical College & Hospital, Udaipur",Private,MD (RADIO-DIAGNOSIS/ RADIOLOGY),MD/MS,All India Nature,Management/AI Nature,4,4
+Rajasthan,"Pacific Medical College & Hospital, Udaipur",Private,MD (RADIO-DIAGNOSIS/ RADIOLOGY),MD/MS,State Quota,State Quota,9,9
+Rajasthan,"Pacific Medical College & Hospital, Udaipur",Private,MD (RADIO-DIAGNOSIS/ RADIOLOGY),MD/MS,Management Quota,Management Quota,4,4
+Rajasthan,"Vyas Medical College, Jodhpur",Private,MD (RADIO-DIAGNOSIS/ RADIOLOGY),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"Vyas Medical College, Jodhpur",Private,MD (RADIO-DIAGNOSIS/ RADIOLOGY),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"Vyas Medical College, Jodhpur",Private,MD (RADIO-DIAGNOSIS/ RADIOLOGY),MD/MS,Management Quota,Management Quota,1,1
+Rajasthan,"American International Institute of Medical Sciences, Bedwas",Private,MD (RADIOTHERAPY/ RADIATION ONCOLOGY),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"American International Institute of Medical Sciences, Bedwas",Private,MD (RADIOTHERAPY/ RADIATION ONCOLOGY),MD/MS,State Quota,State Quota,1,1
+Rajasthan,"Geetanjali Medical College & Hospital, Udaipur",Private,MD (RADIOTHERAPY/ RADIATION ONCOLOGY),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"Geetanjali Medical College & Hospital, Udaipur",Private,MD (RADIOTHERAPY/ RADIATION ONCOLOGY),MD/MS,State Quota,State Quota,3,3
+Rajasthan,"Jaipur National University Institute of Medical Sciences and Resarch Centre, Jaipur",Private,MD (RADIOTHERAPY/ RADIATION ONCOLOGY),MD/MS,All India Nature,Management/AI Nature,2,2
+Rajasthan,"Jaipur National University Institute of Medical Sciences and Resarch Centre, Jaipur",Private,MD (RADIOTHERAPY/ RADIATION ONCOLOGY),MD/MS,State Quota,State Quota,3,3
+Rajasthan,"Mahatma Gandhi Medical College and Hospital, Jaipur",Private,MD (RADIOTHERAPY/ RADIATION ONCOLOGY),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"National Institute of Medical Sciences & Research, (NIMS) Jaipur",Private,MD (RADIOTHERAPY/ RADIATION ONCOLOGY),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"American International Institute of Medical Sciences, Bedwas",Private,MD (RESPIRATORY MEDICINE/T.B. & CHEST/ TUBERCULOSIS & RESPIRATORY DISEASES),MD/MS,All India Nature,Management/AI Nature,2,2
+Rajasthan,"Ananta Institute of Medical Sciences & Research Centre, Rajsamand",Private,MD (RESPIRATORY MEDICINE/T.B. & CHEST/ TUBERCULOSIS & RESPIRATORY DISEASES),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"Dr S S Tantia Medical College Hospital & Research Centre, Sri Ganganagar",Private,MD (RESPIRATORY MEDICINE/T.B. & CHEST/ TUBERCULOSIS & RESPIRATORY DISEASES),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"Dr S S Tantia Medical College Hospital & Research Centre, Sri Ganganagar",Private,MD (RESPIRATORY MEDICINE/T.B. & CHEST/ TUBERCULOSIS & RESPIRATORY DISEASES),MD/MS,State Quota,State Quota,3,3
+Rajasthan,"Dr S S Tantia Medical College Hospital & Research Centre, Sri Ganganagar",Private,MD (RESPIRATORY MEDICINE/T.B. & CHEST/ TUBERCULOSIS & RESPIRATORY DISEASES),MD/MS,Management Quota,Management Quota,2,2
+Rajasthan,"Geetanjali Medical College & Hospital, Udaipur",Private,MD (RESPIRATORY MEDICINE/T.B. & CHEST/ TUBERCULOSIS & RESPIRATORY DISEASES),MD/MS,All India Nature,Management/AI Nature,5,5
+Rajasthan,"Geetanjali Medical College & Hospital, Udaipur",Private,MD (RESPIRATORY MEDICINE/T.B. & CHEST/ TUBERCULOSIS & RESPIRATORY DISEASES),MD/MS,State Quota,State Quota,5,5
+Rajasthan,"Jaipur National University Institute of Medical Sciences and Resarch Centre, Jaipur",Private,MD (RESPIRATORY MEDICINE/T.B. & CHEST/ TUBERCULOSIS & RESPIRATORY DISEASES),MD/MS,All India Nature,Management/AI Nature,3,3
+Rajasthan,"Jaipur National University Institute of Medical Sciences and Resarch Centre, Jaipur",Private,MD (RESPIRATORY MEDICINE/T.B. & CHEST/ TUBERCULOSIS & RESPIRATORY DISEASES),MD/MS,State Quota,State Quota,4,4
+Rajasthan,"Jaipur National University Institute of Medical Sciences and Resarch Centre, Jaipur",Private,MD (RESPIRATORY MEDICINE/T.B. & CHEST/ TUBERCULOSIS & RESPIRATORY DISEASES),MD/MS,Management Quota,Management Quota,2,2
+Rajasthan,"Mahatma Gandhi Medical College and Hospital, Jaipur",Private,MD (RESPIRATORY MEDICINE/T.B. & CHEST/ TUBERCULOSIS & RESPIRATORY DISEASES),MD/MS,Management Quota,Management Quota,1,1
+Rajasthan,"National Institute of Medical Sciences & Research, (NIMS) Jaipur",Private,MD (RESPIRATORY MEDICINE/T.B. & CHEST/ TUBERCULOSIS & RESPIRATORY DISEASES),MD/MS,All India Nature,Management/AI Nature,3,3
+Rajasthan,"National Institute of Medical Sciences & Research, (NIMS) Jaipur",Private,MD (RESPIRATORY MEDICINE/T.B. & CHEST/ TUBERCULOSIS & RESPIRATORY DISEASES),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"Pacific Institute of Medical Sciences, Umarda, Udaipur",Private,MD (RESPIRATORY MEDICINE/T.B. & CHEST/ TUBERCULOSIS & RESPIRATORY DISEASES),MD/MS,All India Nature,Management/AI Nature,6,6
+Rajasthan,"Pacific Institute of Medical Sciences, Umarda, Udaipur",Private,MD (RESPIRATORY MEDICINE/T.B. & CHEST/ TUBERCULOSIS & RESPIRATORY DISEASES),MD/MS,State Quota,State Quota,8,8
+Rajasthan,"Pacific Institute of Medical Sciences, Umarda, Udaipur",Private,MD (RESPIRATORY MEDICINE/T.B. & CHEST/ TUBERCULOSIS & RESPIRATORY DISEASES),MD/MS,Management Quota,Management Quota,1,1
+Rajasthan,"Pacific Medical College & Hospital, Udaipur",Private,MD (RESPIRATORY MEDICINE/T.B. & CHEST/ TUBERCULOSIS & RESPIRATORY DISEASES),MD/MS,All India Nature,Management/AI Nature,2,2
+Rajasthan,"Pacific Medical College & Hospital, Udaipur",Private,MD (RESPIRATORY MEDICINE/T.B. & CHEST/ TUBERCULOSIS & RESPIRATORY DISEASES),MD/MS,State Quota,State Quota,4,4
+Rajasthan,"Pacific Medical College & Hospital, Udaipur",Private,MD (RESPIRATORY MEDICINE/T.B. & CHEST/ TUBERCULOSIS & RESPIRATORY DISEASES),MD/MS,Management Quota,Management Quota,2,2
+Rajasthan,"American International Institute of Medical Sciences, Bedwas",Private,MD (SKIN & V.D./DERMATOLOGY VEN. & LEPROSY),MD/MS,Management Quota,Management Quota,1,1
+Rajasthan,"Ananta Institute of Medical Sciences & Research Centre, Rajsamand",Private,MD (SKIN & V.D./DERMATOLOGY VEN. & LEPROSY),MD/MS,Management Quota,Management Quota,1,1
+Rajasthan,"Dr S S Tantia Medical College Hospital & Research Centre, Sri Ganganagar",Private,MD (SKIN & V.D./DERMATOLOGY VEN. & LEPROSY),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"Dr S S Tantia Medical College Hospital & Research Centre, Sri Ganganagar",Private,MD (SKIN & V.D./DERMATOLOGY VEN. & LEPROSY),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"Dr S S Tantia Medical College Hospital & Research Centre, Sri Ganganagar",Private,MD (SKIN & V.D./DERMATOLOGY VEN. & LEPROSY),MD/MS,Management Quota,Management Quota,1,1
+Rajasthan,"Geetanjali Medical College & Hospital, Udaipur",Private,MD (SKIN & V.D./DERMATOLOGY VEN. & LEPROSY),MD/MS,All India Nature,Management/AI Nature,2,2
+Rajasthan,"Geetanjali Medical College & Hospital, Udaipur",Private,MD (SKIN & V.D./DERMATOLOGY VEN. & LEPROSY),MD/MS,State Quota,State Quota,5,5
+Rajasthan,"Geetanjali Medical College & Hospital, Udaipur",Private,MD (SKIN & V.D./DERMATOLOGY VEN. & LEPROSY),MD/MS,Management Quota,Management Quota,4,4
+Rajasthan,"Jaipur National University Institute of Medical Sciences and Resarch Centre, Jaipur",Private,MD (SKIN & V.D./DERMATOLOGY VEN. & LEPROSY),MD/MS,All India Nature,Management/AI Nature,2,2
+Rajasthan,"Jaipur National University Institute of Medical Sciences and Resarch Centre, Jaipur",Private,MD (SKIN & V.D./DERMATOLOGY VEN. & LEPROSY),MD/MS,State Quota,State Quota,4,4
+Rajasthan,"Jaipur National University Institute of Medical Sciences and Resarch Centre, Jaipur",Private,MD (SKIN & V.D./DERMATOLOGY VEN. & LEPROSY),MD/MS,Management Quota,Management Quota,3,3
+Rajasthan,"JIET Medical College and Hospital, Jodhpur",Private,MD (SKIN & V.D./DERMATOLOGY VEN. & LEPROSY),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"JIET Medical College and Hospital, Jodhpur",Private,MD (SKIN & V.D./DERMATOLOGY VEN. & LEPROSY),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"JIET Medical College and Hospital, Jodhpur",Private,MD (SKIN & V.D./DERMATOLOGY VEN. & LEPROSY),MD/MS,Management Quota,Management Quota,1,1
+Rajasthan,"Mahatma Gandhi Medical College and Hospital, Jaipur",Private,MD (SKIN & V.D./DERMATOLOGY VEN. & LEPROSY),MD/MS,Management Quota,Management Quota,2,2
+Rajasthan,"National Institute of Medical Sciences & Research, (NIMS) Jaipur",Private,MD (SKIN & V.D./DERMATOLOGY VEN. & LEPROSY),MD/MS,All India Nature,Management/AI Nature,6,6
+Rajasthan,"National Institute of Medical Sciences & Research, (NIMS) Jaipur",Private,MD (SKIN & V.D./DERMATOLOGY VEN. & LEPROSY),MD/MS,State Quota,State Quota,8,8
+Rajasthan,"Pacific Institute of Medical Sciences, Umarda, Udaipur",Private,MD (SKIN & V.D./DERMATOLOGY VEN. & LEPROSY),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"Pacific Institute of Medical Sciences, Umarda, Udaipur",Private,MD (SKIN & V.D./DERMATOLOGY VEN. & LEPROSY),MD/MS,State Quota,State Quota,6,6
+Rajasthan,"Pacific Institute of Medical Sciences, Umarda, Udaipur",Private,MD (SKIN & V.D./DERMATOLOGY VEN. & LEPROSY),MD/MS,Management Quota,Management Quota,5,5
+Rajasthan,"Pacific Medical College & Hospital, Udaipur",Private,MD (SKIN & V.D./DERMATOLOGY VEN. & LEPROSY),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"Pacific Medical College & Hospital, Udaipur",Private,MD (SKIN & V.D./DERMATOLOGY VEN. & LEPROSY),MD/MS,State Quota,State Quota,6,6
+Rajasthan,"Pacific Medical College & Hospital, Udaipur",Private,MD (SKIN & V.D./DERMATOLOGY VEN. & LEPROSY),MD/MS,Management Quota,Management Quota,4,4
+Rajasthan,"American International Institute of Medical Sciences, Bedwas",Private,MS (E.N.T./ OTORHINOLARYNGOLOGY),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"American International Institute of Medical Sciences, Bedwas",Private,MS (E.N.T./ OTORHINOLARYNGOLOGY),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"Ananta Institute of Medical Sciences & Research Centre, Rajsamand",Private,MS (E.N.T./ OTORHINOLARYNGOLOGY),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"Ananta Institute of Medical Sciences & Research Centre, Rajsamand",Private,MS (E.N.T./ OTORHINOLARYNGOLOGY),MD/MS,State Quota,State Quota,1,1
+Rajasthan,"Dr S S Tantia Medical College Hospital & Research Centre, Sri Ganganagar",Private,MS (E.N.T./ OTORHINOLARYNGOLOGY),MD/MS,All India Nature,Management/AI Nature,2,2
+Rajasthan,"Dr S S Tantia Medical College Hospital & Research Centre, Sri Ganganagar",Private,MS (E.N.T./ OTORHINOLARYNGOLOGY),MD/MS,State Quota,State Quota,3,3
+Rajasthan,"Dr S S Tantia Medical College Hospital & Research Centre, Sri Ganganagar",Private,MS (E.N.T./ OTORHINOLARYNGOLOGY),MD/MS,Management Quota,Management Quota,1,1
+Rajasthan,"Geetanjali Medical College & Hospital, Udaipur",Private,MS (E.N.T./ OTORHINOLARYNGOLOGY),MD/MS,All India Nature,Management/AI Nature,3,3
+Rajasthan,"Geetanjali Medical College & Hospital, Udaipur",Private,MS (E.N.T./ OTORHINOLARYNGOLOGY),MD/MS,State Quota,State Quota,3,3
+Rajasthan,"Jaipur National University Institute of Medical Sciences and Resarch Centre, Jaipur",Private,MS (E.N.T./ OTORHINOLARYNGOLOGY),MD/MS,All India Nature,Management/AI Nature,4,4
+Rajasthan,"Jaipur National University Institute of Medical Sciences and Resarch Centre, Jaipur",Private,MS (E.N.T./ OTORHINOLARYNGOLOGY),MD/MS,State Quota,State Quota,4,4
+Rajasthan,"JIET Medical College and Hospital, Jodhpur",Private,MS (E.N.T./ OTORHINOLARYNGOLOGY),MD/MS,All India Nature,Management/AI Nature,2,2
+Rajasthan,"JIET Medical College and Hospital, Jodhpur",Private,MS (E.N.T./ OTORHINOLARYNGOLOGY),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"Mahatma Gandhi Medical College and Hospital, Jaipur",Private,MS (E.N.T./ OTORHINOLARYNGOLOGY),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"Mahatma Gandhi Medical College and Hospital, Jaipur",Private,MS (E.N.T./ OTORHINOLARYNGOLOGY),MD/MS,State Quota,State Quota,1,1
+Rajasthan,"Mahatma Gandhi Medical College and Hospital, Jaipur",Private,MS (E.N.T./ OTORHINOLARYNGOLOGY),MD/MS,Management Quota,Management Quota,1,1
+Rajasthan,"National Institute of Medical Sciences & Research, (NIMS) Jaipur",Private,MS (E.N.T./ OTORHINOLARYNGOLOGY),MD/MS,All India Nature,Management/AI Nature,6,6
+Rajasthan,"National Institute of Medical Sciences & Research, (NIMS) Jaipur",Private,MS (E.N.T./ OTORHINOLARYNGOLOGY),MD/MS,State Quota,State Quota,6,6
+Rajasthan,"Pacific Institute of Medical Sciences, Umarda, Udaipur",Private,MS (E.N.T./ OTORHINOLARYNGOLOGY),MD/MS,All India Nature,Management/AI Nature,5,5
+Rajasthan,"Pacific Institute of Medical Sciences, Umarda, Udaipur",Private,MS (E.N.T./ OTORHINOLARYNGOLOGY),MD/MS,State Quota,State Quota,6,6
+Rajasthan,"Pacific Medical College & Hospital, Udaipur",Private,MS (E.N.T./ OTORHINOLARYNGOLOGY),MD/MS,All India Nature,Management/AI Nature,4,4
+Rajasthan,"Pacific Medical College & Hospital, Udaipur",Private,MS (E.N.T./ OTORHINOLARYNGOLOGY),MD/MS,State Quota,State Quota,6,6
+Rajasthan,"Pacific Medical College & Hospital, Udaipur",Private,MS (E.N.T./ OTORHINOLARYNGOLOGY),MD/MS,Management Quota,Management Quota,2,2
+Rajasthan,"American International Institute of Medical Sciences, Bedwas",Private,MS (GENERAL SURGERY),MD/MS,All India Nature,Management/AI Nature,3,3
+Rajasthan,"American International Institute of Medical Sciences, Bedwas",Private,MS (GENERAL SURGERY),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"American International Institute of Medical Sciences, Bedwas",Private,MS (GENERAL SURGERY),MD/MS,Management Quota,Management Quota,1,1
+Rajasthan,"Ananta Institute of Medical Sciences & Research Centre, Rajsamand",Private,MS (GENERAL SURGERY),MD/MS,All India Nature,Management/AI Nature,3,3
+Rajasthan,"Ananta Institute of Medical Sciences & Research Centre, Rajsamand",Private,MS (GENERAL SURGERY),MD/MS,State Quota,State Quota,7,7
+Rajasthan,"Ananta Institute of Medical Sciences & Research Centre, Rajsamand",Private,MS (GENERAL SURGERY),MD/MS,Management Quota,Management Quota,3,3
+Rajasthan,"Dr S S Tantia Medical College Hospital & Research Centre, Sri Ganganagar",Private,MS (GENERAL SURGERY),MD/MS,All India Nature,Management/AI Nature,3,3
+Rajasthan,"Dr S S Tantia Medical College Hospital & Research Centre, Sri Ganganagar",Private,MS (GENERAL SURGERY),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"Geetanjali Medical College & Hospital, Udaipur",Private,MS (GENERAL SURGERY),MD/MS,All India Nature,Management/AI Nature,8,8
+Rajasthan,"Geetanjali Medical College & Hospital, Udaipur",Private,MS (GENERAL SURGERY),MD/MS,State Quota,State Quota,8,8
+Rajasthan,"Jaipur National University Institute of Medical Sciences and Resarch Centre, Jaipur",Private,MS (GENERAL SURGERY),MD/MS,All India Nature,Management/AI Nature,6,6
+Rajasthan,"Jaipur National University Institute of Medical Sciences and Resarch Centre, Jaipur",Private,MS (GENERAL SURGERY),MD/MS,State Quota,State Quota,7,7
+Rajasthan,"Jaipur National University Institute of Medical Sciences and Resarch Centre, Jaipur",Private,MS (GENERAL SURGERY),MD/MS,Management Quota,Management Quota,1,1
+Rajasthan,"JIET Medical College and Hospital, Jodhpur",Private,MS (GENERAL SURGERY),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"JIET Medical College and Hospital, Jodhpur",Private,MS (GENERAL SURGERY),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"JIET Medical College and Hospital, Jodhpur",Private,MS (GENERAL SURGERY),MD/MS,Management Quota,Management Quota,1,1
+Rajasthan,"Mahatma Gandhi Medical College and Hospital, Jaipur",Private,MS (GENERAL SURGERY),MD/MS,All India Nature,Management/AI Nature,4,4
+Rajasthan,"Mahatma Gandhi Medical College and Hospital, Jaipur",Private,MS (GENERAL SURGERY),MD/MS,State Quota,State Quota,11,11
+Rajasthan,"Mahatma Gandhi Medical College and Hospital, Jaipur",Private,MS (GENERAL SURGERY),MD/MS,Management Quota,Management Quota,5,5
+Rajasthan,"National Institute of Medical Sciences & Research, (NIMS) Jaipur",Private,MS (GENERAL SURGERY),MD/MS,All India Nature,Management/AI Nature,13,13
+Rajasthan,"National Institute of Medical Sciences & Research, (NIMS) Jaipur",Private,MS (GENERAL SURGERY),MD/MS,State Quota,State Quota,14,14
+Rajasthan,"Pacific Institute of Medical Sciences, Umarda, Udaipur",Private,MS (GENERAL SURGERY),MD/MS,All India Nature,Management/AI Nature,8,8
+Rajasthan,"Pacific Institute of Medical Sciences, Umarda, Udaipur",Private,MS (GENERAL SURGERY),MD/MS,State Quota,State Quota,10,10
+Rajasthan,"Pacific Institute of Medical Sciences, Umarda, Udaipur",Private,MS (GENERAL SURGERY),MD/MS,Management Quota,Management Quota,2,2
+Rajasthan,"Pacific Medical College & Hospital, Udaipur",Private,MS (GENERAL SURGERY),MD/MS,All India Nature,Management/AI Nature,9,9
+Rajasthan,"Pacific Medical College & Hospital, Udaipur",Private,MS (GENERAL SURGERY),MD/MS,State Quota,State Quota,13,13
+Rajasthan,"Pacific Medical College & Hospital, Udaipur",Private,MS (GENERAL SURGERY),MD/MS,Management Quota,Management Quota,3,3
+Rajasthan,"Vyas Medical College, Jodhpur",Private,MS (GENERAL SURGERY),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"Vyas Medical College, Jodhpur",Private,MS (GENERAL SURGERY),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"Vyas Medical College, Jodhpur",Private,MS (GENERAL SURGERY),MD/MS,Management Quota,Management Quota,1,1
+Rajasthan,"American International Institute of Medical Sciences, Bedwas",Private,MS (OBSTETRICS & GYNAECOLOGY),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"American International Institute of Medical Sciences, Bedwas",Private,MS (OBSTETRICS & GYNAECOLOGY),MD/MS,Management Quota,Management Quota,1,1
+Rajasthan,"Ananta Institute of Medical Sciences & Research Centre, Rajsamand",Private,MS (OBSTETRICS & GYNAECOLOGY),MD/MS,State Quota,State Quota,1,1
+Rajasthan,"Ananta Institute of Medical Sciences & Research Centre, Rajsamand",Private,MS (OBSTETRICS & GYNAECOLOGY),MD/MS,Management Quota,Management Quota,2,2
+Rajasthan,"Dr S S Tantia Medical College Hospital & Research Centre, Sri Ganganagar",Private,MS (OBSTETRICS & GYNAECOLOGY),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"Dr S S Tantia Medical College Hospital & Research Centre, Sri Ganganagar",Private,MS (OBSTETRICS & GYNAECOLOGY),MD/MS,State Quota,State Quota,4,4
+Rajasthan,"Dr S S Tantia Medical College Hospital & Research Centre, Sri Ganganagar",Private,MS (OBSTETRICS & GYNAECOLOGY),MD/MS,Management Quota,Management Quota,3,3
+Rajasthan,"Geetanjali Medical College & Hospital, Udaipur",Private,MS (OBSTETRICS & GYNAECOLOGY),MD/MS,All India Nature,Management/AI Nature,2,2
+Rajasthan,"Geetanjali Medical College & Hospital, Udaipur",Private,MS (OBSTETRICS & GYNAECOLOGY),MD/MS,State Quota,State Quota,7,7
+Rajasthan,"Geetanjali Medical College & Hospital, Udaipur",Private,MS (OBSTETRICS & GYNAECOLOGY),MD/MS,Management Quota,Management Quota,7,7
+Rajasthan,"Jaipur National University Institute of Medical Sciences and Resarch Centre, Jaipur",Private,MS (OBSTETRICS & GYNAECOLOGY),MD/MS,All India Nature,Management/AI Nature,3,3
+Rajasthan,"Jaipur National University Institute of Medical Sciences and Resarch Centre, Jaipur",Private,MS (OBSTETRICS & GYNAECOLOGY),MD/MS,State Quota,State Quota,6,6
+Rajasthan,"Jaipur National University Institute of Medical Sciences and Resarch Centre, Jaipur",Private,MS (OBSTETRICS & GYNAECOLOGY),MD/MS,Management Quota,Management Quota,4,4
+Rajasthan,"JIET Medical College and Hospital, Jodhpur",Private,MS (OBSTETRICS & GYNAECOLOGY),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"JIET Medical College and Hospital, Jodhpur",Private,MS (OBSTETRICS & GYNAECOLOGY),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"JIET Medical College and Hospital, Jodhpur",Private,MS (OBSTETRICS & GYNAECOLOGY),MD/MS,Management Quota,Management Quota,1,1
+Rajasthan,"Mahatma Gandhi Medical College and Hospital, Jaipur",Private,MS (OBSTETRICS & GYNAECOLOGY),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"Mahatma Gandhi Medical College and Hospital, Jaipur",Private,MS (OBSTETRICS & GYNAECOLOGY),MD/MS,State Quota,State Quota,1,1
+Rajasthan,"National Institute of Medical Sciences & Research, (NIMS) Jaipur",Private,MS (OBSTETRICS & GYNAECOLOGY),MD/MS,All India Nature,Management/AI Nature,10,10
+Rajasthan,"National Institute of Medical Sciences & Research, (NIMS) Jaipur",Private,MS (OBSTETRICS & GYNAECOLOGY),MD/MS,State Quota,State Quota,9,9
+Rajasthan,"Pacific Institute of Medical Sciences, Umarda, Udaipur",Private,MS (OBSTETRICS & GYNAECOLOGY),MD/MS,All India Nature,Management/AI Nature,2,2
+Rajasthan,"Pacific Institute of Medical Sciences, Umarda, Udaipur",Private,MS (OBSTETRICS & GYNAECOLOGY),MD/MS,State Quota,State Quota,4,4
+Rajasthan,"Pacific Institute of Medical Sciences, Umarda, Udaipur",Private,MS (OBSTETRICS & GYNAECOLOGY),MD/MS,Management Quota,Management Quota,4,4
+Rajasthan,"Pacific Medical College & Hospital, Udaipur",Private,MS (OBSTETRICS & GYNAECOLOGY),MD/MS,All India Nature,Management/AI Nature,3,3
+Rajasthan,"Pacific Medical College & Hospital, Udaipur",Private,MS (OBSTETRICS & GYNAECOLOGY),MD/MS,State Quota,State Quota,4,4
+Rajasthan,"Pacific Medical College & Hospital, Udaipur",Private,MS (OBSTETRICS & GYNAECOLOGY),MD/MS,Management Quota,Management Quota,3,3
+Rajasthan,"American International Institute of Medical Sciences, Bedwas",Private,MS (OPHTHALMOLOGY),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"American International Institute of Medical Sciences, Bedwas",Private,MS (OPHTHALMOLOGY),MD/MS,State Quota,State Quota,3,3
+Rajasthan,"Ananta Institute of Medical Sciences & Research Centre, Rajsamand",Private,MS (OPHTHALMOLOGY),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"Ananta Institute of Medical Sciences & Research Centre, Rajsamand",Private,MS (OPHTHALMOLOGY),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"Dr S S Tantia Medical College Hospital & Research Centre, Sri Ganganagar",Private,MS (OPHTHALMOLOGY),MD/MS,All India Nature,Management/AI Nature,2,2
+Rajasthan,"Dr S S Tantia Medical College Hospital & Research Centre, Sri Ganganagar",Private,MS (OPHTHALMOLOGY),MD/MS,State Quota,State Quota,3,3
+Rajasthan,"Dr S S Tantia Medical College Hospital & Research Centre, Sri Ganganagar",Private,MS (OPHTHALMOLOGY),MD/MS,Management Quota,Management Quota,1,1
+Rajasthan,"Geetanjali Medical College & Hospital, Udaipur",Private,MS (OPHTHALMOLOGY),MD/MS,All India Nature,Management/AI Nature,4,4
+Rajasthan,"Geetanjali Medical College & Hospital, Udaipur",Private,MS (OPHTHALMOLOGY),MD/MS,State Quota,State Quota,5,5
+Rajasthan,"Geetanjali Medical College & Hospital, Udaipur",Private,MS (OPHTHALMOLOGY),MD/MS,Management Quota,Management Quota,1,1
+Rajasthan,"Jaipur National University Institute of Medical Sciences and Resarch Centre, Jaipur",Private,MS (OPHTHALMOLOGY),MD/MS,All India Nature,Management/AI Nature,4,4
+Rajasthan,"Jaipur National University Institute of Medical Sciences and Resarch Centre, Jaipur",Private,MS (OPHTHALMOLOGY),MD/MS,State Quota,State Quota,5,5
+Rajasthan,"JIET Medical College and Hospital, Jodhpur",Private,MS (OPHTHALMOLOGY),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"JIET Medical College and Hospital, Jodhpur",Private,MS (OPHTHALMOLOGY),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"JIET Medical College and Hospital, Jodhpur",Private,MS (OPHTHALMOLOGY),MD/MS,Management Quota,Management Quota,1,1
+Rajasthan,"Mahatma Gandhi Medical College and Hospital, Jaipur",Private,MS (OPHTHALMOLOGY),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"Mahatma Gandhi Medical College and Hospital, Jaipur",Private,MS (OPHTHALMOLOGY),MD/MS,Management Quota,Management Quota,1,1
+Rajasthan,"National Institute of Medical Sciences & Research, (NIMS) Jaipur",Private,MS (OPHTHALMOLOGY),MD/MS,All India Nature,Management/AI Nature,6,6
+Rajasthan,"National Institute of Medical Sciences & Research, (NIMS) Jaipur",Private,MS (OPHTHALMOLOGY),MD/MS,State Quota,State Quota,6,6
+Rajasthan,"Pacific Institute of Medical Sciences, Umarda, Udaipur",Private,MS (OPHTHALMOLOGY),MD/MS,All India Nature,Management/AI Nature,6,6
+Rajasthan,"Pacific Institute of Medical Sciences, Umarda, Udaipur",Private,MS (OPHTHALMOLOGY),MD/MS,State Quota,State Quota,6,6
+Rajasthan,"Pacific Medical College & Hospital, Udaipur",Private,MS (OPHTHALMOLOGY),MD/MS,All India Nature,Management/AI Nature,3,3
+Rajasthan,"Pacific Medical College & Hospital, Udaipur",Private,MS (OPHTHALMOLOGY),MD/MS,State Quota,State Quota,5,5
+Rajasthan,"Pacific Medical College & Hospital, Udaipur",Private,MS (OPHTHALMOLOGY),MD/MS,Management Quota,Management Quota,2,2
+Rajasthan,"Vyas Medical College, Jodhpur",Private,MS (OPHTHALMOLOGY),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"Vyas Medical College, Jodhpur",Private,MS (OPHTHALMOLOGY),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"Vyas Medical College, Jodhpur",Private,MS (OPHTHALMOLOGY),MD/MS,Management Quota,Management Quota,1,1
+Rajasthan,"American International Institute of Medical Sciences, Bedwas",Private,MS (ORTHOPAEDICS),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"American International Institute of Medical Sciences, Bedwas",Private,MS (ORTHOPAEDICS),MD/MS,State Quota,State Quota,1,1
+Rajasthan,"American International Institute of Medical Sciences, Bedwas",Private,MS (ORTHOPAEDICS),MD/MS,Management Quota,Management Quota,2,2
+Rajasthan,"Ananta Institute of Medical Sciences & Research Centre, Rajsamand",Private,MS (ORTHOPAEDICS),MD/MS,State Quota,State Quota,3,3
+Rajasthan,"Ananta Institute of Medical Sciences & Research Centre, Rajsamand",Private,MS (ORTHOPAEDICS),MD/MS,Management Quota,Management Quota,1,1
+Rajasthan,"Dr S S Tantia Medical College Hospital & Research Centre, Sri Ganganagar",Private,MS (ORTHOPAEDICS),MD/MS,All India Nature,Management/AI Nature,2,2
+Rajasthan,"Dr S S Tantia Medical College Hospital & Research Centre, Sri Ganganagar",Private,MS (ORTHOPAEDICS),MD/MS,State Quota,State Quota,3,3
+Rajasthan,"Dr S S Tantia Medical College Hospital & Research Centre, Sri Ganganagar",Private,MS (ORTHOPAEDICS),MD/MS,Management Quota,Management Quota,1,1
+Rajasthan,"Geetanjali Medical College & Hospital, Udaipur",Private,MS (ORTHOPAEDICS),MD/MS,All India Nature,Management/AI Nature,8,8
+Rajasthan,"Geetanjali Medical College & Hospital, Udaipur",Private,MS (ORTHOPAEDICS),MD/MS,State Quota,State Quota,8,8
+Rajasthan,"Jaipur National University Institute of Medical Sciences and Resarch Centre, Jaipur",Private,MS (ORTHOPAEDICS),MD/MS,All India Nature,Management/AI Nature,5,5
+Rajasthan,"Jaipur National University Institute of Medical Sciences and Resarch Centre, Jaipur",Private,MS (ORTHOPAEDICS),MD/MS,State Quota,State Quota,6,6
+Rajasthan,"Jaipur National University Institute of Medical Sciences and Resarch Centre, Jaipur",Private,MS (ORTHOPAEDICS),MD/MS,Management Quota,Management Quota,3,3
+Rajasthan,"JIET Medical College and Hospital, Jodhpur",Private,MS (ORTHOPAEDICS),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"JIET Medical College and Hospital, Jodhpur",Private,MS (ORTHOPAEDICS),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"JIET Medical College and Hospital, Jodhpur",Private,MS (ORTHOPAEDICS),MD/MS,Management Quota,Management Quota,1,1
+Rajasthan,"Mahatma Gandhi Medical College and Hospital, Jaipur",Private,MS (ORTHOPAEDICS),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"Mahatma Gandhi Medical College and Hospital, Jaipur",Private,MS (ORTHOPAEDICS),MD/MS,State Quota,State Quota,3,3
+Rajasthan,"Mahatma Gandhi Medical College and Hospital, Jaipur",Private,MS (ORTHOPAEDICS),MD/MS,Management Quota,Management Quota,3,3
+Rajasthan,"National Institute of Medical Sciences & Research, (NIMS) Jaipur",Private,MS (ORTHOPAEDICS),MD/MS,All India Nature,Management/AI Nature,9,9
+Rajasthan,"National Institute of Medical Sciences & Research, (NIMS) Jaipur",Private,MS (ORTHOPAEDICS),MD/MS,State Quota,State Quota,9,9
+Rajasthan,"Pacific Institute of Medical Sciences, Umarda, Udaipur",Private,MS (ORTHOPAEDICS),MD/MS,All India Nature,Management/AI Nature,6,6
+Rajasthan,"Pacific Institute of Medical Sciences, Umarda, Udaipur",Private,MS (ORTHOPAEDICS),MD/MS,State Quota,State Quota,9,9
+Rajasthan,"Pacific Institute of Medical Sciences, Umarda, Udaipur",Private,MS (ORTHOPAEDICS),MD/MS,Management Quota,Management Quota,2,2
+Rajasthan,"Pacific Medical College & Hospital, Udaipur",Private,MS (ORTHOPAEDICS),MD/MS,All India Nature,Management/AI Nature,4,4
+Rajasthan,"Pacific Medical College & Hospital, Udaipur",Private,MS (ORTHOPAEDICS),MD/MS,State Quota,State Quota,6,6
+Rajasthan,"Pacific Medical College & Hospital, Udaipur",Private,MS (ORTHOPAEDICS),MD/MS,Management Quota,Management Quota,2,2
+Rajasthan,"Vyas Medical College, Jodhpur",Private,MS (ORTHOPAEDICS),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"Vyas Medical College, Jodhpur",Private,MS (ORTHOPAEDICS),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"Vyas Medical College, Jodhpur",Private,MS (ORTHOPAEDICS),MD/MS,Management Quota,Management Quota,1,1
+Rajasthan,"Mahatma Gandhi Medical College and Hospital, Jaipur",Private,MD (HOSPITAL ADMINISTRATION),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"Mahatma Gandhi Medical College and Hospital, Jaipur",Private,MD (HOSPITAL ADMINISTRATION),MD/MS,State Quota,State Quota,1,1
+Rajasthan,"Mahatma Gandhi Medical College and Hospital, Jaipur",Private,MD (LABORATORY MEDICINE),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"Mahatma Gandhi Medical College and Hospital, Jaipur",Private,MD (LABORATORY MEDICINE),MD/MS,State Quota,State Quota,2,2
+Rajasthan,"Jaipur National University Institute of Medical Sciences and Resarch Centre, Jaipur",Private,MD (NUCLEAR MEDICINE),MD/MS,All India Nature,Management/AI Nature,1,1
+Rajasthan,"Jaipur National University Institute of Medical Sciences and Resarch Centre, Jaipur",Private,MD (NUCLEAR MEDICINE),MD/MS,State Quota,State Quota,1,1
+Rajasthan,"Mahatma Gandhi Medical College and Hospital, Jaipur",Private,MD (NUCLEAR MEDICINE),MD/MS,State Quota,State Quota,1,1
+Rajasthan,"National Institute of Medical Sciences & Research, (NIMS) Jaipur",Private,MD (NUCLEAR MEDICINE),MD/MS,All India Nature,Management/AI Nature,2,2
+Rajasthan,"National Institute of Medical Sciences & Research, (NIMS) Jaipur",Private,MD (NUCLEAR MEDICINE),MD/MS,State Quota,State Quota,1,1
+Rajasthan,"Mahatma Gandhi Medical College and Hospital, Jaipur",Private,MS (TRAUMATOLOGY & SURGERY),MD/MS,All India Nature,Management/AI Nature,1,1

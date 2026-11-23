@@ -39080,5 +39080,5513 @@
     "bond_penalty": "₹25,00,000*",
     "beds": "750",
     "choice_list_count": 0
+  },
+  {
+    "id": 882645,
+    "state": "Punjab",
+    "institute": {
+      "id": 280,
+      "name": "Adesh Institute of Medical Sciences & Research, Bhatinda",
+      "short_name": "Adesh IMS, Bhatinda",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 32,
+      "name": "MD Anaesthesiology",
+      "short_name": "ANAESTHESIOLOGY"
+    },
+    "quota": {
+      "id": 559,
+      "name": "Punjab Open Quota (All India Basis)",
+      "short_name": "Punjab Open Quota (AI Basis)",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab Open Quota"
+    },
+    "category": "BC",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1241971,
+    "fee": "₹16,90,000*",
+    "stipend_year_1": "₹25,000*",
+    "bond_years": "1*",
+    "bond_penalty": "₹25,00,000*",
+    "beds": "750",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882646,
+    "state": "Punjab",
+    "institute": {
+      "id": 280,
+      "name": "Adesh Institute of Medical Sciences & Research, Bhatinda",
+      "short_name": "Adesh IMS, Bhatinda",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 32,
+      "name": "MD Anaesthesiology",
+      "short_name": "ANAESTHESIOLOGY"
+    },
+    "quota": {
+      "id": 559,
+      "name": "Punjab Open Quota (All India Basis)",
+      "short_name": "Punjab Open Quota (AI Basis)",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab Open Quota"
+    },
+    "category": "SC",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1241971,
+    "fee": "₹16,90,000*",
+    "stipend_year_1": "₹25,000*",
+    "bond_years": "1*",
+    "bond_penalty": "₹25,00,000*",
+    "beds": "750",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882647,
+    "state": "Punjab",
+    "institute": {
+      "id": 280,
+      "name": "Adesh Institute of Medical Sciences & Research, Bhatinda",
+      "short_name": "Adesh IMS, Bhatinda",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 34,
+      "name": "MD Anatomy",
+      "short_name": "ANATOMY"
+    },
+    "quota": {
+      "id": 552,
+      "name": "Punjab Adesh Institutional Preference Quota",
+      "short_name": "PB Adesh-IP",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "GEN-IP",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1241971,
+    "fee": "₹16,90,000*",
+    "stipend_year_1": "₹25,000*",
+    "bond_years": "1*",
+    "bond_penalty": "₹25,00,000*",
+    "beds": "750",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882648,
+    "state": "Punjab",
+    "institute": {
+      "id": 280,
+      "name": "Adesh Institute of Medical Sciences & Research, Bhatinda",
+      "short_name": "Adesh IMS, Bhatinda",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 34,
+      "name": "MD Anatomy",
+      "short_name": "ANATOMY"
+    },
+    "quota": {
+      "id": 559,
+      "name": "Punjab Open Quota (All India Basis)",
+      "short_name": "Punjab Open Quota (AI Basis)",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab Open Quota"
+    },
+    "category": "SC",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1241971,
+    "fee": "₹16,90,000*",
+    "stipend_year_1": "₹25,000*",
+    "bond_years": "1*",
+    "bond_penalty": "₹25,00,000*",
+    "beds": "750",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882649,
+    "state": "Punjab",
+    "institute": {
+      "id": 280,
+      "name": "Adesh Institute of Medical Sciences & Research, Bhatinda",
+      "short_name": "Adesh IMS, Bhatinda",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 37,
+      "name": "MD Bio-Chemistry",
+      "short_name": "BIOCHEMISTRY"
+    },
+    "quota": {
+      "id": 552,
+      "name": "Punjab Adesh Institutional Preference Quota",
+      "short_name": "PB Adesh-IP",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "GEN-IP",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1241971,
+    "fee": "₹16,90,000*",
+    "stipend_year_1": "₹25,000*",
+    "bond_years": "1*",
+    "bond_penalty": "₹25,00,000*",
+    "beds": "750",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882650,
+    "state": "Punjab",
+    "institute": {
+      "id": 280,
+      "name": "Adesh Institute of Medical Sciences & Research, Bhatinda",
+      "short_name": "Adesh IMS, Bhatinda",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 37,
+      "name": "MD Bio-Chemistry",
+      "short_name": "BIOCHEMISTRY"
+    },
+    "quota": {
+      "id": 559,
+      "name": "Punjab Open Quota (All India Basis)",
+      "short_name": "Punjab Open Quota (AI Basis)",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab Open Quota"
+    },
+    "category": "SC",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1241971,
+    "fee": "₹16,90,000*",
+    "stipend_year_1": "₹25,000*",
+    "bond_years": "1*",
+    "bond_penalty": "₹25,00,000*",
+    "beds": "750",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882651,
+    "state": "Punjab",
+    "institute": {
+      "id": 280,
+      "name": "Adesh Institute of Medical Sciences & Research, Bhatinda",
+      "short_name": "Adesh IMS, Bhatinda",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 68,
+      "name": "MS ENT",
+      "short_name": "ENT"
+    },
+    "quota": {
+      "id": 559,
+      "name": "Punjab Open Quota (All India Basis)",
+      "short_name": "Punjab Open Quota (AI Basis)",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab Open Quota"
+    },
+    "category": "GEN-PwD",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1241971,
+    "fee": "₹16,90,000*",
+    "stipend_year_1": "₹25,000*",
+    "bond_years": "1*",
+    "bond_penalty": "₹25,00,000*",
+    "beds": "750",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882652,
+    "state": "Punjab",
+    "institute": {
+      "id": 280,
+      "name": "Adesh Institute of Medical Sciences & Research, Bhatinda",
+      "short_name": "Adesh IMS, Bhatinda",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 46,
+      "name": "MD General Medicine",
+      "short_name": "GENERAL MEDICINE"
+    },
+    "quota": {
+      "id": 559,
+      "name": "Punjab Open Quota (All India Basis)",
+      "short_name": "Punjab Open Quota (AI Basis)",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab Open Quota"
+    },
+    "category": "BC",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1241971,
+    "fee": "₹16,90,000*",
+    "stipend_year_1": "₹25,000*",
+    "bond_years": "1*",
+    "bond_penalty": "₹25,00,000*",
+    "beds": "750",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882653,
+    "state": "Punjab",
+    "institute": {
+      "id": 280,
+      "name": "Adesh Institute of Medical Sciences & Research, Bhatinda",
+      "short_name": "Adesh IMS, Bhatinda",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 46,
+      "name": "MD General Medicine",
+      "short_name": "GENERAL MEDICINE"
+    },
+    "quota": {
+      "id": 559,
+      "name": "Punjab Open Quota (All India Basis)",
+      "short_name": "Punjab Open Quota (AI Basis)",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab Open Quota"
+    },
+    "category": "SC",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1241971,
+    "fee": "₹16,90,000*",
+    "stipend_year_1": "₹25,000*",
+    "bond_years": "1*",
+    "bond_penalty": "₹25,00,000*",
+    "beds": "750",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882654,
+    "state": "Punjab",
+    "institute": {
+      "id": 280,
+      "name": "Adesh Institute of Medical Sciences & Research, Bhatinda",
+      "short_name": "Adesh IMS, Bhatinda",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 69,
+      "name": "MS General Surgery",
+      "short_name": "GENERAL SURGERY"
+    },
+    "quota": {
+      "id": 552,
+      "name": "Punjab Adesh Institutional Preference Quota",
+      "short_name": "PB Adesh-IP",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "BC",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1241971,
+    "fee": "₹16,90,000*",
+    "stipend_year_1": "₹25,000*",
+    "bond_years": "1*",
+    "bond_penalty": "₹25,00,000*",
+    "beds": "750",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882655,
+    "state": "Punjab",
+    "institute": {
+      "id": 280,
+      "name": "Adesh Institute of Medical Sciences & Research, Bhatinda",
+      "short_name": "Adesh IMS, Bhatinda",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 69,
+      "name": "MS General Surgery",
+      "short_name": "GENERAL SURGERY"
+    },
+    "quota": {
+      "id": 559,
+      "name": "Punjab Open Quota (All India Basis)",
+      "short_name": "Punjab Open Quota (AI Basis)",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab Open Quota"
+    },
+    "category": "GEN-PwD",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1241971,
+    "fee": "₹16,90,000*",
+    "stipend_year_1": "₹25,000*",
+    "bond_years": "1*",
+    "bond_penalty": "₹25,00,000*",
+    "beds": "750",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882656,
+    "state": "Punjab",
+    "institute": {
+      "id": 280,
+      "name": "Adesh Institute of Medical Sciences & Research, Bhatinda",
+      "short_name": "Adesh IMS, Bhatinda",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 69,
+      "name": "MS General Surgery",
+      "short_name": "GENERAL SURGERY"
+    },
+    "quota": {
+      "id": 559,
+      "name": "Punjab Open Quota (All India Basis)",
+      "short_name": "Punjab Open Quota (AI Basis)",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab Open Quota"
+    },
+    "category": "SC",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1241971,
+    "fee": "₹16,90,000*",
+    "stipend_year_1": "₹25,000*",
+    "bond_years": "1*",
+    "bond_penalty": "₹25,00,000*",
+    "beds": "750",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882657,
+    "state": "Punjab",
+    "institute": {
+      "id": 280,
+      "name": "Adesh Institute of Medical Sciences & Research, Bhatinda",
+      "short_name": "Adesh IMS, Bhatinda",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 49,
+      "name": "MD Immuno Haematology & Blood Transfusion",
+      "short_name": "IHBT"
+    },
+    "quota": {
+      "id": 559,
+      "name": "Punjab Open Quota (All India Basis)",
+      "short_name": "Punjab Open Quota (AI Basis)",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab Open Quota"
+    },
+    "category": "SC",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1241971,
+    "fee": "₹16,90,000*",
+    "stipend_year_1": "₹25,000*",
+    "bond_years": "1*",
+    "bond_penalty": "₹25,00,000*",
+    "beds": "750",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882658,
+    "state": "Punjab",
+    "institute": {
+      "id": 280,
+      "name": "Adesh Institute of Medical Sciences & Research, Bhatinda",
+      "short_name": "Adesh IMS, Bhatinda",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 51,
+      "name": "MD Microbiology",
+      "short_name": "MICROBIOLOGY"
+    },
+    "quota": {
+      "id": 559,
+      "name": "Punjab Open Quota (All India Basis)",
+      "short_name": "Punjab Open Quota (AI Basis)",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab Open Quota"
+    },
+    "category": "SC",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1241971,
+    "fee": "₹16,90,000*",
+    "stipend_year_1": "₹25,000*",
+    "bond_years": "1*",
+    "bond_penalty": "₹25,00,000*",
+    "beds": "750",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882659,
+    "state": "Punjab",
+    "institute": {
+      "id": 280,
+      "name": "Adesh Institute of Medical Sciences & Research, Bhatinda",
+      "short_name": "Adesh IMS, Bhatinda",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 70,
+      "name": "MS Obstetrics & Gynaecology",
+      "short_name": "OBG"
+    },
+    "quota": {
+      "id": 559,
+      "name": "Punjab Open Quota (All India Basis)",
+      "short_name": "Punjab Open Quota (AI Basis)",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab Open Quota"
+    },
+    "category": "SC",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1241971,
+    "fee": "₹16,90,000*",
+    "stipend_year_1": "₹25,000*",
+    "bond_years": "1*",
+    "bond_penalty": "₹25,00,000*",
+    "beds": "750",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882660,
+    "state": "Punjab",
+    "institute": {
+      "id": 280,
+      "name": "Adesh Institute of Medical Sciences & Research, Bhatinda",
+      "short_name": "Adesh IMS, Bhatinda",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 71,
+      "name": "MS Ophthalmology",
+      "short_name": "OPHTHALMOLOGY"
+    },
+    "quota": {
+      "id": 559,
+      "name": "Punjab Open Quota (All India Basis)",
+      "short_name": "Punjab Open Quota (AI Basis)",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab Open Quota"
+    },
+    "category": "GEN",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1241971,
+    "fee": "₹16,90,000*",
+    "stipend_year_1": "₹25,000*",
+    "bond_years": "1*",
+    "bond_penalty": "₹25,00,000*",
+    "beds": "750",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882661,
+    "state": "Punjab",
+    "institute": {
+      "id": 280,
+      "name": "Adesh Institute of Medical Sciences & Research, Bhatinda",
+      "short_name": "Adesh IMS, Bhatinda",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 72,
+      "name": "MS Orthopaedics",
+      "short_name": "ORTHOPAEDICS"
+    },
+    "quota": {
+      "id": 559,
+      "name": "Punjab Open Quota (All India Basis)",
+      "short_name": "Punjab Open Quota (AI Basis)",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab Open Quota"
+    },
+    "category": "BC",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1241971,
+    "fee": "₹16,90,000*",
+    "stipend_year_1": "₹25,000*",
+    "bond_years": "1*",
+    "bond_penalty": "₹25,00,000*",
+    "beds": "750",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882662,
+    "state": "Punjab",
+    "institute": {
+      "id": 280,
+      "name": "Adesh Institute of Medical Sciences & Research, Bhatinda",
+      "short_name": "Adesh IMS, Bhatinda",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 72,
+      "name": "MS Orthopaedics",
+      "short_name": "ORTHOPAEDICS"
+    },
+    "quota": {
+      "id": 559,
+      "name": "Punjab Open Quota (All India Basis)",
+      "short_name": "Punjab Open Quota (AI Basis)",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab Open Quota"
+    },
+    "category": "SC",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1241971,
+    "fee": "₹16,90,000*",
+    "stipend_year_1": "₹25,000*",
+    "bond_years": "1*",
+    "bond_penalty": "₹25,00,000*",
+    "beds": "750",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882663,
+    "state": "Punjab",
+    "institute": {
+      "id": 280,
+      "name": "Adesh Institute of Medical Sciences & Research, Bhatinda",
+      "short_name": "Adesh IMS, Bhatinda",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 53,
+      "name": "MD Paediatrics",
+      "short_name": "PAEDIATRICS"
+    },
+    "quota": {
+      "id": 559,
+      "name": "Punjab Open Quota (All India Basis)",
+      "short_name": "Punjab Open Quota (AI Basis)",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab Open Quota"
+    },
+    "category": "GEN-PwD",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1241971,
+    "fee": "₹16,90,000*",
+    "stipend_year_1": "₹25,000*",
+    "bond_years": "1*",
+    "bond_penalty": "₹25,00,000*",
+    "beds": "750",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882664,
+    "state": "Punjab",
+    "institute": {
+      "id": 280,
+      "name": "Adesh Institute of Medical Sciences & Research, Bhatinda",
+      "short_name": "Adesh IMS, Bhatinda",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 55,
+      "name": "MD Pathology",
+      "short_name": "PATHOLOGY"
+    },
+    "quota": {
+      "id": 559,
+      "name": "Punjab Open Quota (All India Basis)",
+      "short_name": "Punjab Open Quota (AI Basis)",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab Open Quota"
+    },
+    "category": "SC",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1241971,
+    "fee": "₹16,90,000*",
+    "stipend_year_1": "₹25,000*",
+    "bond_years": "1*",
+    "bond_penalty": "₹25,00,000*",
+    "beds": "750",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882665,
+    "state": "Punjab",
+    "institute": {
+      "id": 280,
+      "name": "Adesh Institute of Medical Sciences & Research, Bhatinda",
+      "short_name": "Adesh IMS, Bhatinda",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 57,
+      "name": "MD Pharmacology",
+      "short_name": "PHARMACOLOGY"
+    },
+    "quota": {
+      "id": 552,
+      "name": "Punjab Adesh Institutional Preference Quota",
+      "short_name": "PB Adesh-IP",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "GEN-IP",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1241971,
+    "fee": "₹16,90,000*",
+    "stipend_year_1": "₹25,000*",
+    "bond_years": "1*",
+    "bond_penalty": "₹25,00,000*",
+    "beds": "750",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882666,
+    "state": "Punjab",
+    "institute": {
+      "id": 280,
+      "name": "Adesh Institute of Medical Sciences & Research, Bhatinda",
+      "short_name": "Adesh IMS, Bhatinda",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 57,
+      "name": "MD Pharmacology",
+      "short_name": "PHARMACOLOGY"
+    },
+    "quota": {
+      "id": 559,
+      "name": "Punjab Open Quota (All India Basis)",
+      "short_name": "Punjab Open Quota (AI Basis)",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab Open Quota"
+    },
+    "category": "SC",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1241971,
+    "fee": "₹16,90,000*",
+    "stipend_year_1": "₹25,000*",
+    "bond_years": "1*",
+    "bond_penalty": "₹25,00,000*",
+    "beds": "750",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882667,
+    "state": "Punjab",
+    "institute": {
+      "id": 280,
+      "name": "Adesh Institute of Medical Sciences & Research, Bhatinda",
+      "short_name": "Adesh IMS, Bhatinda",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 59,
+      "name": "MD Physiology",
+      "short_name": "PHYSIOLOGY"
+    },
+    "quota": {
+      "id": 552,
+      "name": "Punjab Adesh Institutional Preference Quota",
+      "short_name": "PB Adesh-IP",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "GEN-IP",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1241971,
+    "fee": "₹16,90,000*",
+    "stipend_year_1": "₹25,000*",
+    "bond_years": "1*",
+    "bond_penalty": "₹25,00,000*",
+    "beds": "750",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882668,
+    "state": "Punjab",
+    "institute": {
+      "id": 280,
+      "name": "Adesh Institute of Medical Sciences & Research, Bhatinda",
+      "short_name": "Adesh IMS, Bhatinda",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 59,
+      "name": "MD Physiology",
+      "short_name": "PHYSIOLOGY"
+    },
+    "quota": {
+      "id": 559,
+      "name": "Punjab Open Quota (All India Basis)",
+      "short_name": "Punjab Open Quota (AI Basis)",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab Open Quota"
+    },
+    "category": "SC",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1241971,
+    "fee": "₹16,90,000*",
+    "stipend_year_1": "₹25,000*",
+    "bond_years": "1*",
+    "bond_penalty": "₹25,00,000*",
+    "beds": "750",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882669,
+    "state": "Punjab",
+    "institute": {
+      "id": 280,
+      "name": "Adesh Institute of Medical Sciences & Research, Bhatinda",
+      "short_name": "Adesh IMS, Bhatinda",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 60,
+      "name": "MD Psychiatry",
+      "short_name": "PSYCHIATRY"
+    },
+    "quota": {
+      "id": 559,
+      "name": "Punjab Open Quota (All India Basis)",
+      "short_name": "Punjab Open Quota (AI Basis)",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab Open Quota"
+    },
+    "category": "SC",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1241971,
+    "fee": "₹16,90,000*",
+    "stipend_year_1": "₹25,000*",
+    "bond_years": "1*",
+    "bond_penalty": "₹25,00,000*",
+    "beds": "750",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882670,
+    "state": "Punjab",
+    "institute": {
+      "id": 280,
+      "name": "Adesh Institute of Medical Sciences & Research, Bhatinda",
+      "short_name": "Adesh IMS, Bhatinda",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 67,
+      "name": "MD Tuberculosis & Respiratory Diseases",
+      "short_name": "TBRD"
+    },
+    "quota": {
+      "id": 559,
+      "name": "Punjab Open Quota (All India Basis)",
+      "short_name": "Punjab Open Quota (AI Basis)",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab Open Quota"
+    },
+    "category": "GEN-PwD",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1241971,
+    "fee": "₹16,90,000*",
+    "stipend_year_1": "₹25,000*",
+    "bond_years": "1*",
+    "bond_penalty": "₹25,00,000*",
+    "beds": "750",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882671,
+    "state": "Punjab",
+    "institute": {
+      "id": 280,
+      "name": "Adesh Institute of Medical Sciences & Research, Bhatinda",
+      "short_name": "Adesh IMS, Bhatinda",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 67,
+      "name": "MD Tuberculosis & Respiratory Diseases",
+      "short_name": "TBRD"
+    },
+    "quota": {
+      "id": 559,
+      "name": "Punjab Open Quota (All India Basis)",
+      "short_name": "Punjab Open Quota (AI Basis)",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab Open Quota"
+    },
+    "category": "SC",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1241971,
+    "fee": "₹16,90,000*",
+    "stipend_year_1": "₹25,000*",
+    "bond_years": "1*",
+    "bond_penalty": "₹25,00,000*",
+    "beds": "750",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882672,
+    "state": "Punjab",
+    "institute": {
+      "id": 277,
+      "name": "Christian Medical College, Ludhiana",
+      "short_name": "CMC, Ludhiana",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 32,
+      "name": "MD Anaesthesiology",
+      "short_name": "ANAESTHESIOLOGY"
+    },
+    "quota": {
+      "id": 557,
+      "name": "Punjab NRI Quota",
+      "short_name": "PB NRI Quota",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "NRI-I",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242034,
+    "fee": "₹6,85,000*",
+    "stipend_year_1": "₹46,000",
+    "bond_years": "0",
+    "bond_penalty": "₹0",
+    "beds": "775",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882673,
+    "state": "Punjab",
+    "institute": {
+      "id": 277,
+      "name": "Christian Medical College, Ludhiana",
+      "short_name": "CMC, Ludhiana",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 34,
+      "name": "MD Anatomy",
+      "short_name": "ANATOMY"
+    },
+    "quota": {
+      "id": 555,
+      "name": "Punjab CMC Minority Quota (Category B)",
+      "short_name": "PB CMC-Minority",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "GEN",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242034,
+    "fee": "₹6,85,000*",
+    "stipend_year_1": "₹46,000",
+    "bond_years": "0",
+    "bond_penalty": "₹0",
+    "beds": "775",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882674,
+    "state": "Punjab",
+    "institute": {
+      "id": 277,
+      "name": "Christian Medical College, Ludhiana",
+      "short_name": "CMC, Ludhiana",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 34,
+      "name": "MD Anatomy",
+      "short_name": "ANATOMY"
+    },
+    "quota": {
+      "id": 553,
+      "name": "Punjab BFUHS Institutional Preference Quota",
+      "short_name": "PB BFUHS-IP",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "GEN-IP",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242034,
+    "fee": "₹6,85,000*",
+    "stipend_year_1": "₹46,000",
+    "bond_years": "0",
+    "bond_penalty": "₹0",
+    "beds": "775",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882675,
+    "state": "Punjab",
+    "institute": {
+      "id": 277,
+      "name": "Christian Medical College, Ludhiana",
+      "short_name": "CMC, Ludhiana",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 37,
+      "name": "MD Bio-Chemistry",
+      "short_name": "BIOCHEMISTRY"
+    },
+    "quota": {
+      "id": 553,
+      "name": "Punjab BFUHS Institutional Preference Quota",
+      "short_name": "PB BFUHS-IP",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "GEN-IP",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242034,
+    "fee": "₹6,85,000*",
+    "stipend_year_1": "₹46,000",
+    "bond_years": "0",
+    "bond_penalty": "₹0",
+    "beds": "775",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882676,
+    "state": "Punjab",
+    "institute": {
+      "id": 277,
+      "name": "Christian Medical College, Ludhiana",
+      "short_name": "CMC, Ludhiana",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 42,
+      "name": "MD Dermatology, Venereology & Leprosy",
+      "short_name": "DERMATOLOGY"
+    },
+    "quota": {
+      "id": 557,
+      "name": "Punjab NRI Quota",
+      "short_name": "PB NRI Quota",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "NRI-I",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242034,
+    "fee": "₹6,85,000*",
+    "stipend_year_1": "₹46,000",
+    "bond_years": "0",
+    "bond_penalty": "₹0",
+    "beds": "775",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882677,
+    "state": "Punjab",
+    "institute": {
+      "id": 277,
+      "name": "Christian Medical College, Ludhiana",
+      "short_name": "CMC, Ludhiana",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 68,
+      "name": "MS ENT",
+      "short_name": "ENT"
+    },
+    "quota": {
+      "id": 557,
+      "name": "Punjab NRI Quota",
+      "short_name": "PB NRI Quota",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "NRI-I",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242034,
+    "fee": "₹6,85,000*",
+    "stipend_year_1": "₹46,000",
+    "bond_years": "0",
+    "bond_penalty": "₹0",
+    "beds": "775",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882678,
+    "state": "Punjab",
+    "institute": {
+      "id": 277,
+      "name": "Christian Medical College, Ludhiana",
+      "short_name": "CMC, Ludhiana",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 68,
+      "name": "MS ENT",
+      "short_name": "ENT"
+    },
+    "quota": {
+      "id": 551,
+      "name": "Punjab Domicile Seats",
+      "short_name": "PB Govt-All",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "SC",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242034,
+    "fee": "₹6,85,000*",
+    "stipend_year_1": "₹46,000",
+    "bond_years": "0",
+    "bond_penalty": "₹0",
+    "beds": "775",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882679,
+    "state": "Punjab",
+    "institute": {
+      "id": 277,
+      "name": "Christian Medical College, Ludhiana",
+      "short_name": "CMC, Ludhiana",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 51,
+      "name": "MD Microbiology",
+      "short_name": "MICROBIOLOGY"
+    },
+    "quota": {
+      "id": 557,
+      "name": "Punjab NRI Quota",
+      "short_name": "PB NRI Quota",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "NRI-I",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242034,
+    "fee": "₹6,85,000*",
+    "stipend_year_1": "₹46,000",
+    "bond_years": "0",
+    "bond_penalty": "₹0",
+    "beds": "775",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882680,
+    "state": "Punjab",
+    "institute": {
+      "id": 277,
+      "name": "Christian Medical College, Ludhiana",
+      "short_name": "CMC, Ludhiana",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 53,
+      "name": "MD Paediatrics",
+      "short_name": "PAEDIATRICS"
+    },
+    "quota": {
+      "id": 557,
+      "name": "Punjab NRI Quota",
+      "short_name": "PB NRI Quota",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "NRI-I",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242034,
+    "fee": "₹6,85,000*",
+    "stipend_year_1": "₹46,000",
+    "bond_years": "0",
+    "bond_penalty": "₹0",
+    "beds": "775",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882681,
+    "state": "Punjab",
+    "institute": {
+      "id": 277,
+      "name": "Christian Medical College, Ludhiana",
+      "short_name": "CMC, Ludhiana",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 57,
+      "name": "MD Pharmacology",
+      "short_name": "PHARMACOLOGY"
+    },
+    "quota": {
+      "id": 551,
+      "name": "Punjab Domicile Seats",
+      "short_name": "PB Govt-All",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "SC",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242034,
+    "fee": "₹6,85,000*",
+    "stipend_year_1": "₹46,000",
+    "bond_years": "0",
+    "bond_penalty": "₹0",
+    "beds": "775",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882682,
+    "state": "Punjab",
+    "institute": {
+      "id": 277,
+      "name": "Christian Medical College, Ludhiana",
+      "short_name": "CMC, Ludhiana",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 59,
+      "name": "MD Physiology",
+      "short_name": "PHYSIOLOGY"
+    },
+    "quota": {
+      "id": 551,
+      "name": "Punjab Domicile Seats",
+      "short_name": "PB Govt-All",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "SC",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242034,
+    "fee": "₹6,85,000*",
+    "stipend_year_1": "₹46,000",
+    "bond_years": "0",
+    "bond_penalty": "₹0",
+    "beds": "775",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882683,
+    "state": "Punjab",
+    "institute": {
+      "id": 277,
+      "name": "Christian Medical College, Ludhiana",
+      "short_name": "CMC, Ludhiana",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 61,
+      "name": "MD Radiation Oncology",
+      "short_name": "RADIATION ONCOLOGY"
+    },
+    "quota": {
+      "id": 557,
+      "name": "Punjab NRI Quota",
+      "short_name": "PB NRI Quota",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "NRI-I",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242034,
+    "fee": "₹6,85,000*",
+    "stipend_year_1": "₹46,000",
+    "bond_years": "0",
+    "bond_penalty": "₹0",
+    "beds": "775",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882684,
+    "state": "Punjab",
+    "institute": {
+      "id": 3506,
+      "name": "Civil Hospital, Gurdaspur, Punjab-143521",
+      "short_name": "Civil Hospital, Gurdaspur, Punjab",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 149,
+      "name": "Diploma in Obstetrics & Gynaecology-NBE",
+      "short_name": "DGO(NBEMS)"
+    },
+    "quota": {
+      "id": 177,
+      "name": "Punjab DNB Inservice Seats",
+      "short_name": "PB DNB Serv",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab DNB Inservice Seats"
+    },
+    "category": "SC",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242237,
+    "fee": "₹1,25,000",
+    "stipend_year_1": "₹67,968",
+    "bond_years": "2*",
+    "bond_penalty": "₹15,00,000*",
+    "beds": "110",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882685,
+    "state": "Punjab",
+    "institute": {
+      "id": 3506,
+      "name": "Civil Hospital, Gurdaspur, Punjab-143521",
+      "short_name": "Civil Hospital, Gurdaspur, Punjab",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 151,
+      "name": "Diploma in Child Health-NBE",
+      "short_name": "DCH(NBEMS)"
+    },
+    "quota": {
+      "id": 177,
+      "name": "Punjab DNB Inservice Seats",
+      "short_name": "PB DNB Serv",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab DNB Inservice Seats"
+    },
+    "category": "SC",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242237,
+    "fee": "₹1,25,000",
+    "stipend_year_1": "₹67,968",
+    "bond_years": "2*",
+    "bond_penalty": "₹15,00,000*",
+    "beds": "110",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882686,
+    "state": "Punjab",
+    "institute": {
+      "id": 3612,
+      "name": "Civil Hospital, Pathankot, Punjab-145001",
+      "short_name": "Civil Hospital,Pathankot,Punjab",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 149,
+      "name": "Diploma in Obstetrics & Gynaecology-NBE",
+      "short_name": "DGO(NBEMS)"
+    },
+    "quota": {
+      "id": 177,
+      "name": "Punjab DNB Inservice Seats",
+      "short_name": "PB DNB Serv",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab DNB Inservice Seats"
+    },
+    "category": "SC",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1241939,
+    "fee": "₹1,25,000",
+    "stipend_year_1": "₹67,968",
+    "bond_years": "2*",
+    "bond_penalty": "₹15,00,000*",
+    "beds": "Info Not Available",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882687,
+    "state": "Punjab",
+    "institute": {
+      "id": 3509,
+      "name": "Civil Hospital, Hoshiarpur, Punjab-146001",
+      "short_name": "Civil Hospital, Hoshiarpur, Punjab",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 151,
+      "name": "Diploma in Child Health-NBE",
+      "short_name": "DCH(NBEMS)"
+    },
+    "quota": {
+      "id": 177,
+      "name": "Punjab DNB Inservice Seats",
+      "short_name": "PB DNB Serv",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab DNB Inservice Seats"
+    },
+    "category": "SC",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1241930,
+    "fee": "₹1,25,000",
+    "stipend_year_1": "₹67,968",
+    "bond_years": "2*",
+    "bond_penalty": "₹15,00,000*",
+    "beds": "Info Not Available",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882688,
+    "state": "Punjab",
+    "institute": {
+      "id": 6745,
+      "name": "Civil Hospital, Muktsar Sahib",
+      "short_name": "Civil Hosp, Muktsar",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 149,
+      "name": "Diploma in Obstetrics & Gynaecology-NBE",
+      "short_name": "DGO(NBEMS)"
+    },
+    "quota": {
+      "id": 177,
+      "name": "Punjab DNB Inservice Seats",
+      "short_name": "PB DNB Serv",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab DNB Inservice Seats"
+    },
+    "category": "GEN",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": null,
+    "fee": null,
+    "stipend_year_1": null,
+    "bond_years": null,
+    "bond_penalty": null,
+    "beds": "-",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882689,
+    "state": "Punjab",
+    "institute": {
+      "id": 6236,
+      "name": "Civil Hospital, Mansa, Punjab-151505",
+      "short_name": "Civil Hosp, Mansa",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 149,
+      "name": "Diploma in Obstetrics & Gynaecology-NBE",
+      "short_name": "DGO(NBEMS)"
+    },
+    "quota": {
+      "id": 177,
+      "name": "Punjab DNB Inservice Seats",
+      "short_name": "PB DNB Serv",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab DNB Inservice Seats"
+    },
+    "category": "GEN",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": null,
+    "fee": null,
+    "stipend_year_1": null,
+    "bond_years": null,
+    "bond_penalty": null,
+    "beds": "-",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882690,
+    "state": "Punjab",
+    "institute": {
+      "id": 275,
+      "name": "Dayanand Medical College & Hospital, Ludhiana",
+      "short_name": "DMC, Ludhiana",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 32,
+      "name": "MD Anaesthesiology",
+      "short_name": "ANAESTHESIOLOGY"
+    },
+    "quota": {
+      "id": 559,
+      "name": "Punjab Open Quota (All India Basis)",
+      "short_name": "Punjab Open Quota (AI Basis)",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab Open Quota"
+    },
+    "category": "SC",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242115,
+    "fee": "₹6,85,000*",
+    "stipend_year_1": "₹76,000*",
+    "bond_years": "0",
+    "bond_penalty": "₹0",
+    "beds": "1625",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882691,
+    "state": "Punjab",
+    "institute": {
+      "id": 275,
+      "name": "Dayanand Medical College & Hospital, Ludhiana",
+      "short_name": "DMC, Ludhiana",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 32,
+      "name": "MD Anaesthesiology",
+      "short_name": "ANAESTHESIOLOGY"
+    },
+    "quota": {
+      "id": 557,
+      "name": "Punjab NRI Quota",
+      "short_name": "PB NRI Quota",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "NRI-I",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242115,
+    "fee": "₹6,85,000*",
+    "stipend_year_1": "₹76,000*",
+    "bond_years": "0",
+    "bond_penalty": "₹0",
+    "beds": "1625",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882692,
+    "state": "Punjab",
+    "institute": {
+      "id": 275,
+      "name": "Dayanand Medical College & Hospital, Ludhiana",
+      "short_name": "DMC, Ludhiana",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 34,
+      "name": "MD Anatomy",
+      "short_name": "ANATOMY"
+    },
+    "quota": {
+      "id": 553,
+      "name": "Punjab BFUHS Institutional Preference Quota",
+      "short_name": "PB BFUHS-IP",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "GEN-IP",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242115,
+    "fee": "₹6,85,000*",
+    "stipend_year_1": "₹76,000*",
+    "bond_years": "0",
+    "bond_penalty": "₹0",
+    "beds": "1625",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882693,
+    "state": "Punjab",
+    "institute": {
+      "id": 275,
+      "name": "Dayanand Medical College & Hospital, Ludhiana",
+      "short_name": "DMC, Ludhiana",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 34,
+      "name": "MD Anatomy",
+      "short_name": "ANATOMY"
+    },
+    "quota": {
+      "id": 559,
+      "name": "Punjab Open Quota (All India Basis)",
+      "short_name": "Punjab Open Quota (AI Basis)",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab Open Quota"
+    },
+    "category": "SC",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242115,
+    "fee": "₹6,85,000*",
+    "stipend_year_1": "₹76,000*",
+    "bond_years": "0",
+    "bond_penalty": "₹0",
+    "beds": "1625",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882694,
+    "state": "Punjab",
+    "institute": {
+      "id": 275,
+      "name": "Dayanand Medical College & Hospital, Ludhiana",
+      "short_name": "DMC, Ludhiana",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 37,
+      "name": "MD Bio-Chemistry",
+      "short_name": "BIOCHEMISTRY"
+    },
+    "quota": {
+      "id": 553,
+      "name": "Punjab BFUHS Institutional Preference Quota",
+      "short_name": "PB BFUHS-IP",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "GEN-IP",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242115,
+    "fee": "₹6,85,000*",
+    "stipend_year_1": "₹76,000*",
+    "bond_years": "0",
+    "bond_penalty": "₹0",
+    "beds": "1625",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882695,
+    "state": "Punjab",
+    "institute": {
+      "id": 275,
+      "name": "Dayanand Medical College & Hospital, Ludhiana",
+      "short_name": "DMC, Ludhiana",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 37,
+      "name": "MD Bio-Chemistry",
+      "short_name": "BIOCHEMISTRY"
+    },
+    "quota": {
+      "id": 557,
+      "name": "Punjab NRI Quota",
+      "short_name": "PB NRI Quota",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "NRI-I",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242115,
+    "fee": "₹6,85,000*",
+    "stipend_year_1": "₹76,000*",
+    "bond_years": "0",
+    "bond_penalty": "₹0",
+    "beds": "1625",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882696,
+    "state": "Punjab",
+    "institute": {
+      "id": 275,
+      "name": "Dayanand Medical College & Hospital, Ludhiana",
+      "short_name": "DMC, Ludhiana",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 46,
+      "name": "MD General Medicine",
+      "short_name": "GENERAL MEDICINE"
+    },
+    "quota": {
+      "id": 559,
+      "name": "Punjab Open Quota (All India Basis)",
+      "short_name": "Punjab Open Quota (AI Basis)",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab Open Quota"
+    },
+    "category": "BC",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242115,
+    "fee": "₹6,85,000*",
+    "stipend_year_1": "₹76,000*",
+    "bond_years": "0",
+    "bond_penalty": "₹0",
+    "beds": "1625",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882697,
+    "state": "Punjab",
+    "institute": {
+      "id": 275,
+      "name": "Dayanand Medical College & Hospital, Ludhiana",
+      "short_name": "DMC, Ludhiana",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 46,
+      "name": "MD General Medicine",
+      "short_name": "GENERAL MEDICINE"
+    },
+    "quota": {
+      "id": 559,
+      "name": "Punjab Open Quota (All India Basis)",
+      "short_name": "Punjab Open Quota (AI Basis)",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab Open Quota"
+    },
+    "category": "GEN-PwD",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242115,
+    "fee": "₹6,85,000*",
+    "stipend_year_1": "₹76,000*",
+    "bond_years": "0",
+    "bond_penalty": "₹0",
+    "beds": "1625",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882698,
+    "state": "Punjab",
+    "institute": {
+      "id": 275,
+      "name": "Dayanand Medical College & Hospital, Ludhiana",
+      "short_name": "DMC, Ludhiana",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 51,
+      "name": "MD Microbiology",
+      "short_name": "MICROBIOLOGY"
+    },
+    "quota": {
+      "id": 559,
+      "name": "Punjab Open Quota (All India Basis)",
+      "short_name": "Punjab Open Quota (AI Basis)",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab Open Quota"
+    },
+    "category": "BC",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242115,
+    "fee": "₹6,85,000*",
+    "stipend_year_1": "₹76,000*",
+    "bond_years": "0",
+    "bond_penalty": "₹0",
+    "beds": "1625",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882699,
+    "state": "Punjab",
+    "institute": {
+      "id": 275,
+      "name": "Dayanand Medical College & Hospital, Ludhiana",
+      "short_name": "DMC, Ludhiana",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 70,
+      "name": "MS Obstetrics & Gynaecology",
+      "short_name": "OBG"
+    },
+    "quota": {
+      "id": 553,
+      "name": "Punjab BFUHS Institutional Preference Quota",
+      "short_name": "PB BFUHS-IP",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "GEN-PwD-IP",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242115,
+    "fee": "₹6,85,000*",
+    "stipend_year_1": "₹76,000*",
+    "bond_years": "0",
+    "bond_penalty": "₹0",
+    "beds": "1625",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882700,
+    "state": "Punjab",
+    "institute": {
+      "id": 275,
+      "name": "Dayanand Medical College & Hospital, Ludhiana",
+      "short_name": "DMC, Ludhiana",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 70,
+      "name": "MS Obstetrics & Gynaecology",
+      "short_name": "OBG"
+    },
+    "quota": {
+      "id": 557,
+      "name": "Punjab NRI Quota",
+      "short_name": "PB NRI Quota",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "NRI-I",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242115,
+    "fee": "₹6,85,000*",
+    "stipend_year_1": "₹76,000*",
+    "bond_years": "0",
+    "bond_penalty": "₹0",
+    "beds": "1625",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882701,
+    "state": "Punjab",
+    "institute": {
+      "id": 275,
+      "name": "Dayanand Medical College & Hospital, Ludhiana",
+      "short_name": "DMC, Ludhiana",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 71,
+      "name": "MS Ophthalmology",
+      "short_name": "OPHTHALMOLOGY"
+    },
+    "quota": {
+      "id": 559,
+      "name": "Punjab Open Quota (All India Basis)",
+      "short_name": "Punjab Open Quota (AI Basis)",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab Open Quota"
+    },
+    "category": "GEN",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242115,
+    "fee": "₹6,85,000*",
+    "stipend_year_1": "₹76,000*",
+    "bond_years": "0",
+    "bond_penalty": "₹0",
+    "beds": "1625",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882702,
+    "state": "Punjab",
+    "institute": {
+      "id": 275,
+      "name": "Dayanand Medical College & Hospital, Ludhiana",
+      "short_name": "DMC, Ludhiana",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 53,
+      "name": "MD Paediatrics",
+      "short_name": "PAEDIATRICS"
+    },
+    "quota": {
+      "id": 559,
+      "name": "Punjab Open Quota (All India Basis)",
+      "short_name": "Punjab Open Quota (AI Basis)",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab Open Quota"
+    },
+    "category": "GEN-PwD",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242115,
+    "fee": "₹6,85,000*",
+    "stipend_year_1": "₹76,000*",
+    "bond_years": "0",
+    "bond_penalty": "₹0",
+    "beds": "1625",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882703,
+    "state": "Punjab",
+    "institute": {
+      "id": 275,
+      "name": "Dayanand Medical College & Hospital, Ludhiana",
+      "short_name": "DMC, Ludhiana",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 55,
+      "name": "MD Pathology",
+      "short_name": "PATHOLOGY"
+    },
+    "quota": {
+      "id": 557,
+      "name": "Punjab NRI Quota",
+      "short_name": "PB NRI Quota",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "NRI-I",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242115,
+    "fee": "₹6,85,000*",
+    "stipend_year_1": "₹76,000*",
+    "bond_years": "0",
+    "bond_penalty": "₹0",
+    "beds": "1625",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882704,
+    "state": "Punjab",
+    "institute": {
+      "id": 275,
+      "name": "Dayanand Medical College & Hospital, Ludhiana",
+      "short_name": "DMC, Ludhiana",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 57,
+      "name": "MD Pharmacology",
+      "short_name": "PHARMACOLOGY"
+    },
+    "quota": {
+      "id": 557,
+      "name": "Punjab NRI Quota",
+      "short_name": "PB NRI Quota",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "NRI-I",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242115,
+    "fee": "₹6,85,000*",
+    "stipend_year_1": "₹76,000*",
+    "bond_years": "0",
+    "bond_penalty": "₹0",
+    "beds": "1625",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882705,
+    "state": "Punjab",
+    "institute": {
+      "id": 275,
+      "name": "Dayanand Medical College & Hospital, Ludhiana",
+      "short_name": "DMC, Ludhiana",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 57,
+      "name": "MD Pharmacology",
+      "short_name": "PHARMACOLOGY"
+    },
+    "quota": {
+      "id": 551,
+      "name": "Punjab Domicile Seats",
+      "short_name": "PB Govt-All",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "SC",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242115,
+    "fee": "₹6,85,000*",
+    "stipend_year_1": "₹76,000*",
+    "bond_years": "0",
+    "bond_penalty": "₹0",
+    "beds": "1625",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882706,
+    "state": "Punjab",
+    "institute": {
+      "id": 275,
+      "name": "Dayanand Medical College & Hospital, Ludhiana",
+      "short_name": "DMC, Ludhiana",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 57,
+      "name": "MD Pharmacology",
+      "short_name": "PHARMACOLOGY"
+    },
+    "quota": {
+      "id": 559,
+      "name": "Punjab Open Quota (All India Basis)",
+      "short_name": "Punjab Open Quota (AI Basis)",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab Open Quota"
+    },
+    "category": "SC",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242115,
+    "fee": "₹6,85,000*",
+    "stipend_year_1": "₹76,000*",
+    "bond_years": "0",
+    "bond_penalty": "₹0",
+    "beds": "1625",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882707,
+    "state": "Punjab",
+    "institute": {
+      "id": 275,
+      "name": "Dayanand Medical College & Hospital, Ludhiana",
+      "short_name": "DMC, Ludhiana",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 59,
+      "name": "MD Physiology",
+      "short_name": "PHYSIOLOGY"
+    },
+    "quota": {
+      "id": 557,
+      "name": "Punjab NRI Quota",
+      "short_name": "PB NRI Quota",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "NRI-I",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242115,
+    "fee": "₹6,85,000*",
+    "stipend_year_1": "₹76,000*",
+    "bond_years": "0",
+    "bond_penalty": "₹0",
+    "beds": "1625",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882708,
+    "state": "Punjab",
+    "institute": {
+      "id": 275,
+      "name": "Dayanand Medical College & Hospital, Ludhiana",
+      "short_name": "DMC, Ludhiana",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 59,
+      "name": "MD Physiology",
+      "short_name": "PHYSIOLOGY"
+    },
+    "quota": {
+      "id": 551,
+      "name": "Punjab Domicile Seats",
+      "short_name": "PB Govt-All",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "SC",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242115,
+    "fee": "₹6,85,000*",
+    "stipend_year_1": "₹76,000*",
+    "bond_years": "0",
+    "bond_penalty": "₹0",
+    "beds": "1625",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882709,
+    "state": "Punjab",
+    "institute": {
+      "id": 275,
+      "name": "Dayanand Medical College & Hospital, Ludhiana",
+      "short_name": "DMC, Ludhiana",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 63,
+      "name": "MD Social & Preventive Medicine",
+      "short_name": "SPM"
+    },
+    "quota": {
+      "id": 551,
+      "name": "Punjab Domicile Seats",
+      "short_name": "PB Govt-All",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "BC",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242115,
+    "fee": "₹6,85,000*",
+    "stipend_year_1": "₹76,000*",
+    "bond_years": "0",
+    "bond_penalty": "₹0",
+    "beds": "1625",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882710,
+    "state": "Punjab",
+    "institute": {
+      "id": 275,
+      "name": "Dayanand Medical College & Hospital, Ludhiana",
+      "short_name": "DMC, Ludhiana",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 63,
+      "name": "MD Social & Preventive Medicine",
+      "short_name": "SPM"
+    },
+    "quota": {
+      "id": 559,
+      "name": "Punjab Open Quota (All India Basis)",
+      "short_name": "Punjab Open Quota (AI Basis)",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab Open Quota"
+    },
+    "category": "GEN-PwD",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242115,
+    "fee": "₹6,85,000*",
+    "stipend_year_1": "₹76,000*",
+    "bond_years": "0",
+    "bond_penalty": "₹0",
+    "beds": "1625",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882711,
+    "state": "Punjab",
+    "institute": {
+      "id": 275,
+      "name": "Dayanand Medical College & Hospital, Ludhiana",
+      "short_name": "DMC, Ludhiana",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 60,
+      "name": "MD Psychiatry",
+      "short_name": "PSYCHIATRY"
+    },
+    "quota": {
+      "id": 559,
+      "name": "Punjab Open Quota (All India Basis)",
+      "short_name": "Punjab Open Quota (AI Basis)",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab Open Quota"
+    },
+    "category": "GEN",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242115,
+    "fee": "₹6,85,000*",
+    "stipend_year_1": "₹76,000*",
+    "bond_years": "0",
+    "bond_penalty": "₹0",
+    "beds": "1625",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882712,
+    "state": "Punjab",
+    "institute": {
+      "id": 275,
+      "name": "Dayanand Medical College & Hospital, Ludhiana",
+      "short_name": "DMC, Ludhiana",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 60,
+      "name": "MD Psychiatry",
+      "short_name": "PSYCHIATRY"
+    },
+    "quota": {
+      "id": 551,
+      "name": "Punjab Domicile Seats",
+      "short_name": "PB Govt-All",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "SC",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242115,
+    "fee": "₹6,85,000*",
+    "stipend_year_1": "₹76,000*",
+    "bond_years": "0",
+    "bond_penalty": "₹0",
+    "beds": "1625",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882713,
+    "state": "Punjab",
+    "institute": {
+      "id": 3517,
+      "name": "Dr BR Ambedkar State Institute of Medical Sciences, Phase-6, Sector 56, SAS Nagar (Mohali), Punjab-160055",
+      "short_name": "Dr BR Ambedkar IMS, SAS Nagar (Mohali)",
+      "comments": null,
+      "logo_url": "",
+      "district": null
+    },
+    "course": {
+      "id": 34,
+      "name": "MD Anatomy",
+      "short_name": "ANATOMY"
+    },
+    "quota": {
+      "id": 553,
+      "name": "Punjab BFUHS Institutional Preference Quota",
+      "short_name": "PB BFUHS-IP",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "GEN-IP",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1241906,
+    "fee": "₹1,25,000",
+    "stipend_year_1": "₹76,000",
+    "bond_years": "2*",
+    "bond_penalty": "₹15,00,000*",
+    "beds": "422",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882714,
+    "state": "Punjab",
+    "institute": {
+      "id": 3517,
+      "name": "Dr BR Ambedkar State Institute of Medical Sciences, Phase-6, Sector 56, SAS Nagar (Mohali), Punjab-160055",
+      "short_name": "Dr BR Ambedkar IMS, SAS Nagar (Mohali)",
+      "comments": null,
+      "logo_url": "",
+      "district": null
+    },
+    "course": {
+      "id": 37,
+      "name": "MD Bio-Chemistry",
+      "short_name": "BIOCHEMISTRY"
+    },
+    "quota": {
+      "id": 553,
+      "name": "Punjab BFUHS Institutional Preference Quota",
+      "short_name": "PB BFUHS-IP",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "GEN-IP",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1241906,
+    "fee": "₹1,25,000",
+    "stipend_year_1": "₹76,000",
+    "bond_years": "2*",
+    "bond_penalty": "₹15,00,000*",
+    "beds": "422",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882715,
+    "state": "Punjab",
+    "institute": {
+      "id": 3517,
+      "name": "Dr BR Ambedkar State Institute of Medical Sciences, Phase-6, Sector 56, SAS Nagar (Mohali), Punjab-160055",
+      "short_name": "Dr BR Ambedkar IMS, SAS Nagar (Mohali)",
+      "comments": null,
+      "logo_url": "",
+      "district": null
+    },
+    "course": {
+      "id": 51,
+      "name": "MD Microbiology",
+      "short_name": "MICROBIOLOGY"
+    },
+    "quota": {
+      "id": 553,
+      "name": "Punjab BFUHS Institutional Preference Quota",
+      "short_name": "PB BFUHS-IP",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "GEN-IP",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1241906,
+    "fee": "₹1,25,000",
+    "stipend_year_1": "₹76,000",
+    "bond_years": "2*",
+    "bond_penalty": "₹15,00,000*",
+    "beds": "422",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882716,
+    "state": "Punjab",
+    "institute": {
+      "id": 3517,
+      "name": "Dr BR Ambedkar State Institute of Medical Sciences, Phase-6, Sector 56, SAS Nagar (Mohali), Punjab-160055",
+      "short_name": "Dr BR Ambedkar IMS, SAS Nagar (Mohali)",
+      "comments": null,
+      "logo_url": "",
+      "district": null
+    },
+    "course": {
+      "id": 55,
+      "name": "MD Pathology",
+      "short_name": "PATHOLOGY"
+    },
+    "quota": {
+      "id": 553,
+      "name": "Punjab BFUHS Institutional Preference Quota",
+      "short_name": "PB BFUHS-IP",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "GEN-IP",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1241906,
+    "fee": "₹1,25,000",
+    "stipend_year_1": "₹76,000",
+    "bond_years": "2*",
+    "bond_penalty": "₹15,00,000*",
+    "beds": "422",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882717,
+    "state": "Punjab",
+    "institute": {
+      "id": 3517,
+      "name": "Dr BR Ambedkar State Institute of Medical Sciences, Phase-6, Sector 56, SAS Nagar (Mohali), Punjab-160055",
+      "short_name": "Dr BR Ambedkar IMS, SAS Nagar (Mohali)",
+      "comments": null,
+      "logo_url": "",
+      "district": null
+    },
+    "course": {
+      "id": 59,
+      "name": "MD Physiology",
+      "short_name": "PHYSIOLOGY"
+    },
+    "quota": {
+      "id": 553,
+      "name": "Punjab BFUHS Institutional Preference Quota",
+      "short_name": "PB BFUHS-IP",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "GEN-IP",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1241906,
+    "fee": "₹1,25,000",
+    "stipend_year_1": "₹76,000",
+    "bond_years": "2*",
+    "bond_penalty": "₹15,00,000*",
+    "beds": "422",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882718,
+    "state": "Punjab",
+    "institute": {
+      "id": 3517,
+      "name": "Dr BR Ambedkar State Institute of Medical Sciences, Phase-6, Sector 56, SAS Nagar (Mohali), Punjab-160055",
+      "short_name": "Dr BR Ambedkar IMS, SAS Nagar (Mohali)",
+      "comments": null,
+      "logo_url": "",
+      "district": null
+    },
+    "course": {
+      "id": 94,
+      "name": "DNB Orthopedics Surgery",
+      "short_name": "DNBORTHOPAEDICS"
+    },
+    "quota": {
+      "id": 551,
+      "name": "Punjab Domicile Seats",
+      "short_name": "PB Govt-All",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "GEN",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1241906,
+    "fee": "₹1,25,000",
+    "stipend_year_1": "₹76,000",
+    "bond_years": "2*",
+    "bond_penalty": "₹15,00,000*",
+    "beds": "422",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882719,
+    "state": "Punjab",
+    "institute": {
+      "id": 3517,
+      "name": "Dr BR Ambedkar State Institute of Medical Sciences, Phase-6, Sector 56, SAS Nagar (Mohali), Punjab-160055",
+      "short_name": "Dr BR Ambedkar IMS, SAS Nagar (Mohali)",
+      "comments": null,
+      "logo_url": "",
+      "district": null
+    },
+    "course": {
+      "id": 97,
+      "name": "DNB Paediatrics",
+      "short_name": "DNBPAEDIATRICS"
+    },
+    "quota": {
+      "id": 551,
+      "name": "Punjab Domicile Seats",
+      "short_name": "PB Govt-All",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "SC",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1241906,
+    "fee": "₹1,25,000",
+    "stipend_year_1": "₹76,000",
+    "bond_years": "2*",
+    "bond_penalty": "₹15,00,000*",
+    "beds": "422",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882720,
+    "state": "Punjab",
+    "institute": {
+      "id": 281,
+      "name": "Gian Sagar Medical College & Hospital, Patiala",
+      "short_name": "Gian Sagar Med Coll, Patiala",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 34,
+      "name": "MD Anatomy",
+      "short_name": "ANATOMY"
+    },
+    "quota": {
+      "id": 553,
+      "name": "Punjab BFUHS Institutional Preference Quota",
+      "short_name": "PB BFUHS-IP",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "GEN-IP",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1241940,
+    "fee": "₹6,85,000*",
+    "stipend_year_1": "₹45,000*",
+    "bond_years": "Info Not Available",
+    "bond_penalty": "Info not available",
+    "beds": "650",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882721,
+    "state": "Punjab",
+    "institute": {
+      "id": 281,
+      "name": "Gian Sagar Medical College & Hospital, Patiala",
+      "short_name": "Gian Sagar Med Coll, Patiala",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 34,
+      "name": "MD Anatomy",
+      "short_name": "ANATOMY"
+    },
+    "quota": {
+      "id": 557,
+      "name": "Punjab NRI Quota",
+      "short_name": "PB NRI Quota",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "NRI-I",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1241940,
+    "fee": "₹6,85,000*",
+    "stipend_year_1": "₹45,000*",
+    "bond_years": "Info Not Available",
+    "bond_penalty": "Info not available",
+    "beds": "650",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882722,
+    "state": "Punjab",
+    "institute": {
+      "id": 281,
+      "name": "Gian Sagar Medical College & Hospital, Patiala",
+      "short_name": "Gian Sagar Med Coll, Patiala",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 34,
+      "name": "MD Anatomy",
+      "short_name": "ANATOMY"
+    },
+    "quota": {
+      "id": 551,
+      "name": "Punjab Domicile Seats",
+      "short_name": "PB Govt-All",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "SC",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1241940,
+    "fee": "₹6,85,000*",
+    "stipend_year_1": "₹45,000*",
+    "bond_years": "Info Not Available",
+    "bond_penalty": "Info not available",
+    "beds": "650",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882723,
+    "state": "Punjab",
+    "institute": {
+      "id": 281,
+      "name": "Gian Sagar Medical College & Hospital, Patiala",
+      "short_name": "Gian Sagar Med Coll, Patiala",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 34,
+      "name": "MD Anatomy",
+      "short_name": "ANATOMY"
+    },
+    "quota": {
+      "id": 559,
+      "name": "Punjab Open Quota (All India Basis)",
+      "short_name": "Punjab Open Quota (AI Basis)",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab Open Quota"
+    },
+    "category": "SC",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1241940,
+    "fee": "₹6,85,000*",
+    "stipend_year_1": "₹45,000*",
+    "bond_years": "Info Not Available",
+    "bond_penalty": "Info not available",
+    "beds": "650",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882724,
+    "state": "Punjab",
+    "institute": {
+      "id": 281,
+      "name": "Gian Sagar Medical College & Hospital, Patiala",
+      "short_name": "Gian Sagar Med Coll, Patiala",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 51,
+      "name": "MD Microbiology",
+      "short_name": "MICROBIOLOGY"
+    },
+    "quota": {
+      "id": 553,
+      "name": "Punjab BFUHS Institutional Preference Quota",
+      "short_name": "PB BFUHS-IP",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "GEN-IP",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1241940,
+    "fee": "₹6,85,000*",
+    "stipend_year_1": "₹45,000*",
+    "bond_years": "Info Not Available",
+    "bond_penalty": "Info not available",
+    "beds": "650",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882725,
+    "state": "Punjab",
+    "institute": {
+      "id": 281,
+      "name": "Gian Sagar Medical College & Hospital, Patiala",
+      "short_name": "Gian Sagar Med Coll, Patiala",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 70,
+      "name": "MS Obstetrics & Gynaecology",
+      "short_name": "OBG"
+    },
+    "quota": {
+      "id": 557,
+      "name": "Punjab NRI Quota",
+      "short_name": "PB NRI Quota",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "NRI-I",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1241940,
+    "fee": "₹6,85,000*",
+    "stipend_year_1": "₹45,000*",
+    "bond_years": "Info Not Available",
+    "bond_penalty": "Info not available",
+    "beds": "650",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882726,
+    "state": "Punjab",
+    "institute": {
+      "id": 281,
+      "name": "Gian Sagar Medical College & Hospital, Patiala",
+      "short_name": "Gian Sagar Med Coll, Patiala",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 70,
+      "name": "MS Obstetrics & Gynaecology",
+      "short_name": "OBG"
+    },
+    "quota": {
+      "id": 559,
+      "name": "Punjab Open Quota (All India Basis)",
+      "short_name": "Punjab Open Quota (AI Basis)",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab Open Quota"
+    },
+    "category": "GEN-PwD",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1241940,
+    "fee": "₹6,85,000*",
+    "stipend_year_1": "₹45,000*",
+    "bond_years": "Info Not Available",
+    "bond_penalty": "Info not available",
+    "beds": "650",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882727,
+    "state": "Punjab",
+    "institute": {
+      "id": 281,
+      "name": "Gian Sagar Medical College & Hospital, Patiala",
+      "short_name": "Gian Sagar Med Coll, Patiala",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 72,
+      "name": "MS Orthopaedics",
+      "short_name": "ORTHOPAEDICS"
+    },
+    "quota": {
+      "id": 557,
+      "name": "Punjab NRI Quota",
+      "short_name": "PB NRI Quota",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "NRI-I",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1241940,
+    "fee": "₹6,85,000*",
+    "stipend_year_1": "₹45,000*",
+    "bond_years": "Info Not Available",
+    "bond_penalty": "Info not available",
+    "beds": "650",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882728,
+    "state": "Punjab",
+    "institute": {
+      "id": 281,
+      "name": "Gian Sagar Medical College & Hospital, Patiala",
+      "short_name": "Gian Sagar Med Coll, Patiala",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 55,
+      "name": "MD Pathology",
+      "short_name": "PATHOLOGY"
+    },
+    "quota": {
+      "id": 559,
+      "name": "Punjab Open Quota (All India Basis)",
+      "short_name": "Punjab Open Quota (AI Basis)",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab Open Quota"
+    },
+    "category": "SC",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1241940,
+    "fee": "₹6,85,000*",
+    "stipend_year_1": "₹45,000*",
+    "bond_years": "Info Not Available",
+    "bond_penalty": "Info not available",
+    "beds": "650",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882729,
+    "state": "Punjab",
+    "institute": {
+      "id": 281,
+      "name": "Gian Sagar Medical College & Hospital, Patiala",
+      "short_name": "Gian Sagar Med Coll, Patiala",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 59,
+      "name": "MD Physiology",
+      "short_name": "PHYSIOLOGY"
+    },
+    "quota": {
+      "id": 553,
+      "name": "Punjab BFUHS Institutional Preference Quota",
+      "short_name": "PB BFUHS-IP",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "GEN-IP",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1241940,
+    "fee": "₹6,85,000*",
+    "stipend_year_1": "₹45,000*",
+    "bond_years": "Info Not Available",
+    "bond_penalty": "Info not available",
+    "beds": "650",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882730,
+    "state": "Punjab",
+    "institute": {
+      "id": 281,
+      "name": "Gian Sagar Medical College & Hospital, Patiala",
+      "short_name": "Gian Sagar Med Coll, Patiala",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 59,
+      "name": "MD Physiology",
+      "short_name": "PHYSIOLOGY"
+    },
+    "quota": {
+      "id": 557,
+      "name": "Punjab NRI Quota",
+      "short_name": "PB NRI Quota",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "NRI-I",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1241940,
+    "fee": "₹6,85,000*",
+    "stipend_year_1": "₹45,000*",
+    "bond_years": "Info Not Available",
+    "bond_penalty": "Info not available",
+    "beds": "650",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882731,
+    "state": "Punjab",
+    "institute": {
+      "id": 281,
+      "name": "Gian Sagar Medical College & Hospital, Patiala",
+      "short_name": "Gian Sagar Med Coll, Patiala",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 59,
+      "name": "MD Physiology",
+      "short_name": "PHYSIOLOGY"
+    },
+    "quota": {
+      "id": 551,
+      "name": "Punjab Domicile Seats",
+      "short_name": "PB Govt-All",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "SC",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1241940,
+    "fee": "₹6,85,000*",
+    "stipend_year_1": "₹45,000*",
+    "bond_years": "Info Not Available",
+    "bond_penalty": "Info not available",
+    "beds": "650",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882732,
+    "state": "Punjab",
+    "institute": {
+      "id": 281,
+      "name": "Gian Sagar Medical College & Hospital, Patiala",
+      "short_name": "Gian Sagar Med Coll, Patiala",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 59,
+      "name": "MD Physiology",
+      "short_name": "PHYSIOLOGY"
+    },
+    "quota": {
+      "id": 559,
+      "name": "Punjab Open Quota (All India Basis)",
+      "short_name": "Punjab Open Quota (AI Basis)",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab Open Quota"
+    },
+    "category": "SC",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1241940,
+    "fee": "₹6,85,000*",
+    "stipend_year_1": "₹45,000*",
+    "bond_years": "Info Not Available",
+    "bond_penalty": "Info not available",
+    "beds": "650",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882733,
+    "state": "Punjab",
+    "institute": {
+      "id": 273,
+      "name": "Government Medical College, Amritsar",
+      "short_name": "Govt Med Coll, Amritsar",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 34,
+      "name": "MD Anatomy",
+      "short_name": "ANATOMY"
+    },
+    "quota": {
+      "id": 551,
+      "name": "Punjab Domicile Seats",
+      "short_name": "PB Govt-All",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "BC",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242316,
+    "fee": "₹1,25,000*",
+    "stipend_year_1": "₹76,000*",
+    "bond_years": "3*",
+    "bond_penalty": "₹30,00,000*",
+    "beds": "1052",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882734,
+    "state": "Punjab",
+    "institute": {
+      "id": 273,
+      "name": "Government Medical College, Amritsar",
+      "short_name": "Govt Med Coll, Amritsar",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 34,
+      "name": "MD Anatomy",
+      "short_name": "ANATOMY"
+    },
+    "quota": {
+      "id": 551,
+      "name": "Punjab Domicile Seats",
+      "short_name": "PB Govt-All",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "SC",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242316,
+    "fee": "₹1,25,000*",
+    "stipend_year_1": "₹76,000*",
+    "bond_years": "3*",
+    "bond_penalty": "₹30,00,000*",
+    "beds": "1052",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882735,
+    "state": "Punjab",
+    "institute": {
+      "id": 273,
+      "name": "Government Medical College, Amritsar",
+      "short_name": "Govt Med Coll, Amritsar",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 34,
+      "name": "MD Anatomy",
+      "short_name": "ANATOMY"
+    },
+    "quota": {
+      "id": 553,
+      "name": "Punjab BFUHS Institutional Preference Quota",
+      "short_name": "PB BFUHS-IP",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "GEN-PwD-IP",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242316,
+    "fee": "₹1,25,000*",
+    "stipend_year_1": "₹76,000*",
+    "bond_years": "3*",
+    "bond_penalty": "₹30,00,000*",
+    "beds": "1052",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882736,
+    "state": "Punjab",
+    "institute": {
+      "id": 273,
+      "name": "Government Medical College, Amritsar",
+      "short_name": "Govt Med Coll, Amritsar",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 51,
+      "name": "MD Microbiology",
+      "short_name": "MICROBIOLOGY"
+    },
+    "quota": {
+      "id": 553,
+      "name": "Punjab BFUHS Institutional Preference Quota",
+      "short_name": "PB BFUHS-IP",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "EWS-IP",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242316,
+    "fee": "₹1,25,000*",
+    "stipend_year_1": "₹76,000*",
+    "bond_years": "3*",
+    "bond_penalty": "₹30,00,000*",
+    "beds": "1052",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882737,
+    "state": "Punjab",
+    "institute": {
+      "id": 273,
+      "name": "Government Medical College, Amritsar",
+      "short_name": "Govt Med Coll, Amritsar",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 71,
+      "name": "MS Ophthalmology",
+      "short_name": "OPHTHALMOLOGY"
+    },
+    "quota": {
+      "id": 553,
+      "name": "Punjab BFUHS Institutional Preference Quota",
+      "short_name": "PB BFUHS-IP",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "GEN-PwD-IP",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242316,
+    "fee": "₹1,25,000*",
+    "stipend_year_1": "₹76,000*",
+    "bond_years": "3*",
+    "bond_penalty": "₹30,00,000*",
+    "beds": "1052",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882738,
+    "state": "Punjab",
+    "institute": {
+      "id": 273,
+      "name": "Government Medical College, Amritsar",
+      "short_name": "Govt Med Coll, Amritsar",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 72,
+      "name": "MS Orthopaedics",
+      "short_name": "ORTHOPAEDICS"
+    },
+    "quota": {
+      "id": 553,
+      "name": "Punjab BFUHS Institutional Preference Quota",
+      "short_name": "PB BFUHS-IP",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "GEN-PwD-IP",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242316,
+    "fee": "₹1,25,000*",
+    "stipend_year_1": "₹76,000*",
+    "bond_years": "3*",
+    "bond_penalty": "₹30,00,000*",
+    "beds": "1052",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882739,
+    "state": "Punjab",
+    "institute": {
+      "id": 273,
+      "name": "Government Medical College, Amritsar",
+      "short_name": "Govt Med Coll, Amritsar",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 55,
+      "name": "MD Pathology",
+      "short_name": "PATHOLOGY"
+    },
+    "quota": {
+      "id": 551,
+      "name": "Punjab Domicile Seats",
+      "short_name": "PB Govt-All",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "BC",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242316,
+    "fee": "₹1,25,000*",
+    "stipend_year_1": "₹76,000*",
+    "bond_years": "3*",
+    "bond_penalty": "₹30,00,000*",
+    "beds": "1052",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882740,
+    "state": "Punjab",
+    "institute": {
+      "id": 273,
+      "name": "Government Medical College, Amritsar",
+      "short_name": "Govt Med Coll, Amritsar",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 59,
+      "name": "MD Physiology",
+      "short_name": "PHYSIOLOGY"
+    },
+    "quota": {
+      "id": 553,
+      "name": "Punjab BFUHS Institutional Preference Quota",
+      "short_name": "PB BFUHS-IP",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "GEN-IP",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242316,
+    "fee": "₹1,25,000*",
+    "stipend_year_1": "₹76,000*",
+    "bond_years": "3*",
+    "bond_penalty": "₹30,00,000*",
+    "beds": "1052",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882741,
+    "state": "Punjab",
+    "institute": {
+      "id": 273,
+      "name": "Government Medical College, Amritsar",
+      "short_name": "Govt Med Coll, Amritsar",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 63,
+      "name": "MD Social & Preventive Medicine",
+      "short_name": "SPM"
+    },
+    "quota": {
+      "id": 553,
+      "name": "Punjab BFUHS Institutional Preference Quota",
+      "short_name": "PB BFUHS-IP",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "EWS-IP",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242316,
+    "fee": "₹1,25,000*",
+    "stipend_year_1": "₹76,000*",
+    "bond_years": "3*",
+    "bond_penalty": "₹30,00,000*",
+    "beds": "1052",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882742,
+    "state": "Punjab",
+    "institute": {
+      "id": 278,
+      "name": "Government Medical College, Patiala",
+      "short_name": "Govt Med Coll, Patiala",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 34,
+      "name": "MD Anatomy",
+      "short_name": "ANATOMY"
+    },
+    "quota": {
+      "id": 553,
+      "name": "Punjab BFUHS Institutional Preference Quota",
+      "short_name": "PB BFUHS-IP",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "GEN-PwD-IP",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242354,
+    "fee": "₹1,25,000*",
+    "stipend_year_1": "₹76,000*",
+    "bond_years": "3*",
+    "bond_penalty": "₹30,00,000*",
+    "beds": "1672",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882743,
+    "state": "Punjab",
+    "institute": {
+      "id": 278,
+      "name": "Government Medical College, Patiala",
+      "short_name": "Govt Med Coll, Patiala",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 34,
+      "name": "MD Anatomy",
+      "short_name": "ANATOMY"
+    },
+    "quota": {
+      "id": 553,
+      "name": "Punjab BFUHS Institutional Preference Quota",
+      "short_name": "PB BFUHS-IP",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "EWS-IP",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242354,
+    "fee": "₹1,25,000*",
+    "stipend_year_1": "₹76,000*",
+    "bond_years": "3*",
+    "bond_penalty": "₹30,00,000*",
+    "beds": "1672",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882744,
+    "state": "Punjab",
+    "institute": {
+      "id": 278,
+      "name": "Government Medical College, Patiala",
+      "short_name": "Govt Med Coll, Patiala",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 34,
+      "name": "MD Anatomy",
+      "short_name": "ANATOMY"
+    },
+    "quota": {
+      "id": 551,
+      "name": "Punjab Domicile Seats",
+      "short_name": "PB Govt-All",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "SC",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242354,
+    "fee": "₹1,25,000*",
+    "stipend_year_1": "₹76,000*",
+    "bond_years": "3*",
+    "bond_penalty": "₹30,00,000*",
+    "beds": "1672",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882745,
+    "state": "Punjab",
+    "institute": {
+      "id": 278,
+      "name": "Government Medical College, Patiala",
+      "short_name": "Govt Med Coll, Patiala",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 69,
+      "name": "MS General Surgery",
+      "short_name": "GENERAL SURGERY"
+    },
+    "quota": {
+      "id": 553,
+      "name": "Punjab BFUHS Institutional Preference Quota",
+      "short_name": "PB BFUHS-IP",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "GEN-PwD-IP",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242354,
+    "fee": "₹1,25,000*",
+    "stipend_year_1": "₹76,000*",
+    "bond_years": "3*",
+    "bond_penalty": "₹30,00,000*",
+    "beds": "1672",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882746,
+    "state": "Punjab",
+    "institute": {
+      "id": 278,
+      "name": "Government Medical College, Patiala",
+      "short_name": "Govt Med Coll, Patiala",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 70,
+      "name": "MS Obstetrics & Gynaecology",
+      "short_name": "OBG"
+    },
+    "quota": {
+      "id": 553,
+      "name": "Punjab BFUHS Institutional Preference Quota",
+      "short_name": "PB BFUHS-IP",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "GEN-PwD-IP",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242354,
+    "fee": "₹1,25,000*",
+    "stipend_year_1": "₹76,000*",
+    "bond_years": "3*",
+    "bond_penalty": "₹30,00,000*",
+    "beds": "1672",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882747,
+    "state": "Punjab",
+    "institute": {
+      "id": 278,
+      "name": "Government Medical College, Patiala",
+      "short_name": "Govt Med Coll, Patiala",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 59,
+      "name": "MD Physiology",
+      "short_name": "PHYSIOLOGY"
+    },
+    "quota": {
+      "id": 551,
+      "name": "Punjab Domicile Seats",
+      "short_name": "PB Govt-All",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "BC",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242354,
+    "fee": "₹1,25,000*",
+    "stipend_year_1": "₹76,000*",
+    "bond_years": "3*",
+    "bond_penalty": "₹30,00,000*",
+    "beds": "1672",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882748,
+    "state": "Punjab",
+    "institute": {
+      "id": 278,
+      "name": "Government Medical College, Patiala",
+      "short_name": "Govt Med Coll, Patiala",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 59,
+      "name": "MD Physiology",
+      "short_name": "PHYSIOLOGY"
+    },
+    "quota": {
+      "id": 551,
+      "name": "Punjab Domicile Seats",
+      "short_name": "PB Govt-All",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "SC",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242354,
+    "fee": "₹1,25,000*",
+    "stipend_year_1": "₹76,000*",
+    "bond_years": "3*",
+    "bond_penalty": "₹30,00,000*",
+    "beds": "1672",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882749,
+    "state": "Punjab",
+    "institute": {
+      "id": 278,
+      "name": "Government Medical College, Patiala",
+      "short_name": "Govt Med Coll, Patiala",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 59,
+      "name": "MD Physiology",
+      "short_name": "PHYSIOLOGY"
+    },
+    "quota": {
+      "id": 553,
+      "name": "Punjab BFUHS Institutional Preference Quota",
+      "short_name": "PB BFUHS-IP",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "EWS-IP",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242354,
+    "fee": "₹1,25,000*",
+    "stipend_year_1": "₹76,000*",
+    "bond_years": "3*",
+    "bond_penalty": "₹30,00,000*",
+    "beds": "1672",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882750,
+    "state": "Punjab",
+    "institute": {
+      "id": 276,
+      "name": "Guru Govind Singh Medical College, Faridkot",
+      "short_name": "Guru Govind Singh, Faridkot",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 34,
+      "name": "MD Anatomy",
+      "short_name": "ANATOMY"
+    },
+    "quota": {
+      "id": 553,
+      "name": "Punjab BFUHS Institutional Preference Quota",
+      "short_name": "PB BFUHS-IP",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "GEN-IP",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242372,
+    "fee": "₹1,25,000*",
+    "stipend_year_1": "₹76,000*",
+    "bond_years": "3*",
+    "bond_penalty": "₹30,00,000*",
+    "beds": "1025",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882751,
+    "state": "Punjab",
+    "institute": {
+      "id": 276,
+      "name": "Guru Govind Singh Medical College, Faridkot",
+      "short_name": "Guru Govind Singh, Faridkot",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 37,
+      "name": "MD Bio-Chemistry",
+      "short_name": "BIOCHEMISTRY"
+    },
+    "quota": {
+      "id": 553,
+      "name": "Punjab BFUHS Institutional Preference Quota",
+      "short_name": "PB BFUHS-IP",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "GEN-IP",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242372,
+    "fee": "₹1,25,000*",
+    "stipend_year_1": "₹76,000*",
+    "bond_years": "3*",
+    "bond_penalty": "₹30,00,000*",
+    "beds": "1025",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882752,
+    "state": "Punjab",
+    "institute": {
+      "id": 276,
+      "name": "Guru Govind Singh Medical College, Faridkot",
+      "short_name": "Guru Govind Singh, Faridkot",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 45,
+      "name": "MD Forensic Medicine",
+      "short_name": "FORENSIC MEDICINE"
+    },
+    "quota": {
+      "id": 553,
+      "name": "Punjab BFUHS Institutional Preference Quota",
+      "short_name": "PB BFUHS-IP",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "EWS-IP",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242372,
+    "fee": "₹1,25,000*",
+    "stipend_year_1": "₹76,000*",
+    "bond_years": "3*",
+    "bond_penalty": "₹30,00,000*",
+    "beds": "1025",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882753,
+    "state": "Punjab",
+    "institute": {
+      "id": 276,
+      "name": "Guru Govind Singh Medical College, Faridkot",
+      "short_name": "Guru Govind Singh, Faridkot",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 46,
+      "name": "MD General Medicine",
+      "short_name": "GENERAL MEDICINE"
+    },
+    "quota": {
+      "id": 553,
+      "name": "Punjab BFUHS Institutional Preference Quota",
+      "short_name": "PB BFUHS-IP",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "GEN-PwD-IP",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242372,
+    "fee": "₹1,25,000*",
+    "stipend_year_1": "₹76,000*",
+    "bond_years": "3*",
+    "bond_penalty": "₹30,00,000*",
+    "beds": "1025",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882754,
+    "state": "Punjab",
+    "institute": {
+      "id": 276,
+      "name": "Guru Govind Singh Medical College, Faridkot",
+      "short_name": "Guru Govind Singh, Faridkot",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 49,
+      "name": "MD Immuno Haematology & Blood Transfusion",
+      "short_name": "IHBT"
+    },
+    "quota": {
+      "id": 551,
+      "name": "Punjab Domicile Seats",
+      "short_name": "PB Govt-All",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "BC",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242372,
+    "fee": "₹1,25,000*",
+    "stipend_year_1": "₹76,000*",
+    "bond_years": "3*",
+    "bond_penalty": "₹30,00,000*",
+    "beds": "1025",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882755,
+    "state": "Punjab",
+    "institute": {
+      "id": 276,
+      "name": "Guru Govind Singh Medical College, Faridkot",
+      "short_name": "Guru Govind Singh, Faridkot",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 72,
+      "name": "MS Orthopaedics",
+      "short_name": "ORTHOPAEDICS"
+    },
+    "quota": {
+      "id": 551,
+      "name": "Punjab Domicile Seats",
+      "short_name": "PB Govt-All",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "SC",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242372,
+    "fee": "₹1,25,000*",
+    "stipend_year_1": "₹76,000*",
+    "bond_years": "3*",
+    "bond_penalty": "₹30,00,000*",
+    "beds": "1025",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882756,
+    "state": "Punjab",
+    "institute": {
+      "id": 276,
+      "name": "Guru Govind Singh Medical College, Faridkot",
+      "short_name": "Guru Govind Singh, Faridkot",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 53,
+      "name": "MD Paediatrics",
+      "short_name": "PAEDIATRICS"
+    },
+    "quota": {
+      "id": 551,
+      "name": "Punjab Domicile Seats",
+      "short_name": "PB Govt-All",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "BC",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242372,
+    "fee": "₹1,25,000*",
+    "stipend_year_1": "₹76,000*",
+    "bond_years": "3*",
+    "bond_penalty": "₹30,00,000*",
+    "beds": "1025",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882757,
+    "state": "Punjab",
+    "institute": {
+      "id": 276,
+      "name": "Guru Govind Singh Medical College, Faridkot",
+      "short_name": "Guru Govind Singh, Faridkot",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 55,
+      "name": "MD Pathology",
+      "short_name": "PATHOLOGY"
+    },
+    "quota": {
+      "id": 551,
+      "name": "Punjab Domicile Seats",
+      "short_name": "PB Govt-All",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "SC",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242372,
+    "fee": "₹1,25,000*",
+    "stipend_year_1": "₹76,000*",
+    "bond_years": "3*",
+    "bond_penalty": "₹30,00,000*",
+    "beds": "1025",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882758,
+    "state": "Punjab",
+    "institute": {
+      "id": 276,
+      "name": "Guru Govind Singh Medical College, Faridkot",
+      "short_name": "Guru Govind Singh, Faridkot",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 57,
+      "name": "MD Pharmacology",
+      "short_name": "PHARMACOLOGY"
+    },
+    "quota": {
+      "id": 553,
+      "name": "Punjab BFUHS Institutional Preference Quota",
+      "short_name": "PB BFUHS-IP",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "EWS-IP",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242372,
+    "fee": "₹1,25,000*",
+    "stipend_year_1": "₹76,000*",
+    "bond_years": "3*",
+    "bond_penalty": "₹30,00,000*",
+    "beds": "1025",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882759,
+    "state": "Punjab",
+    "institute": {
+      "id": 276,
+      "name": "Guru Govind Singh Medical College, Faridkot",
+      "short_name": "Guru Govind Singh, Faridkot",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 59,
+      "name": "MD Physiology",
+      "short_name": "PHYSIOLOGY"
+    },
+    "quota": {
+      "id": 551,
+      "name": "Punjab Domicile Seats",
+      "short_name": "PB Govt-All",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "SC",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242372,
+    "fee": "₹1,25,000*",
+    "stipend_year_1": "₹76,000*",
+    "bond_years": "3*",
+    "bond_penalty": "₹30,00,000*",
+    "beds": "1025",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882760,
+    "state": "Punjab",
+    "institute": {
+      "id": 276,
+      "name": "Guru Govind Singh Medical College, Faridkot",
+      "short_name": "Guru Govind Singh, Faridkot",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 63,
+      "name": "MD Social & Preventive Medicine",
+      "short_name": "SPM"
+    },
+    "quota": {
+      "id": 553,
+      "name": "Punjab BFUHS Institutional Preference Quota",
+      "short_name": "PB BFUHS-IP",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "EWS-IP",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242372,
+    "fee": "₹1,25,000*",
+    "stipend_year_1": "₹76,000*",
+    "bond_years": "3*",
+    "bond_penalty": "₹30,00,000*",
+    "beds": "1025",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882761,
+    "state": "Punjab",
+    "institute": {
+      "id": 276,
+      "name": "Guru Govind Singh Medical College, Faridkot",
+      "short_name": "Guru Govind Singh, Faridkot",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 62,
+      "name": "MD Radio Diagnosis",
+      "short_name": "RADIO DIAGNOSIS"
+    },
+    "quota": {
+      "id": 551,
+      "name": "Punjab Domicile Seats",
+      "short_name": "PB Govt-All",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "SC",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242372,
+    "fee": "₹1,25,000*",
+    "stipend_year_1": "₹76,000*",
+    "bond_years": "3*",
+    "bond_penalty": "₹30,00,000*",
+    "beds": "1025",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882762,
+    "state": "Punjab",
+    "institute": {
+      "id": 1941,
+      "name": "Homi Bhabha Cancer Hospital, Sangrur, Punjab",
+      "short_name": "Homi Bhabha CancerHosp,Sangrur",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 61,
+      "name": "MD Radiation Oncology",
+      "short_name": "RADIATION ONCOLOGY"
+    },
+    "quota": {
+      "id": 551,
+      "name": "Punjab Domicile Seats",
+      "short_name": "PB Govt-All",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "BC",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1241945,
+    "fee": "₹1,05,500*",
+    "stipend_year_1": "₹1,11,132",
+    "bond_years": "1*",
+    "bond_penalty": "₹25,00,000*",
+    "beds": "100",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882763,
+    "state": "Punjab",
+    "institute": {
+      "id": 1120,
+      "name": "SBLS Civil Hospital, Jalandhar, Punjab-144001",
+      "short_name": "SBLS Civil Hospital, Jalandhar",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 86,
+      "name": "DNB General Surgery",
+      "short_name": "DNBGENERAL SURGERY"
+    },
+    "quota": {
+      "id": 177,
+      "name": "Punjab DNB Inservice Seats",
+      "short_name": "PB DNB Serv",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab DNB Inservice Seats"
+    },
+    "category": "BC",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1241905,
+    "fee": "₹1,25,000",
+    "stipend_year_1": "₹67,968",
+    "bond_years": "2*",
+    "bond_penalty": "₹15,00,000*",
+    "beds": "500",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882764,
+    "state": "Punjab",
+    "institute": {
+      "id": 274,
+      "name": "Sri Guru Ram Das Institute of Medical Sciences and Research, Sri Amritsar",
+      "short_name": "SDRD, Amritsar",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 32,
+      "name": "MD Anaesthesiology",
+      "short_name": "ANAESTHESIOLOGY"
+    },
+    "quota": {
+      "id": 554,
+      "name": "Punjab SGRD Institutional Preference Quota",
+      "short_name": "PB SGRD-IP",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "GEN-PwD-IP",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242156,
+    "fee": "₹10,50,000*",
+    "stipend_year_1": "₹76,000",
+    "bond_years": "1*",
+    "bond_penalty": "₹15,00,000*",
+    "beds": "820",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882765,
+    "state": "Punjab",
+    "institute": {
+      "id": 274,
+      "name": "Sri Guru Ram Das Institute of Medical Sciences and Research, Sri Amritsar",
+      "short_name": "SDRD, Amritsar",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 32,
+      "name": "MD Anaesthesiology",
+      "short_name": "ANAESTHESIOLOGY"
+    },
+    "quota": {
+      "id": 557,
+      "name": "Punjab NRI Quota",
+      "short_name": "PB NRI Quota",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "NRI-I",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242156,
+    "fee": "₹10,50,000*",
+    "stipend_year_1": "₹76,000",
+    "bond_years": "1*",
+    "bond_penalty": "₹15,00,000*",
+    "beds": "820",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882766,
+    "state": "Punjab",
+    "institute": {
+      "id": 274,
+      "name": "Sri Guru Ram Das Institute of Medical Sciences and Research, Sri Amritsar",
+      "short_name": "SDRD, Amritsar",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 32,
+      "name": "MD Anaesthesiology",
+      "short_name": "ANAESTHESIOLOGY"
+    },
+    "quota": {
+      "id": 558,
+      "name": "Punjab Sikh Minority NRI Quota",
+      "short_name": "PB SGRD NRI",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "NRI-I",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242156,
+    "fee": "₹10,50,000*",
+    "stipend_year_1": "₹76,000",
+    "bond_years": "1*",
+    "bond_penalty": "₹15,00,000*",
+    "beds": "820",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882767,
+    "state": "Punjab",
+    "institute": {
+      "id": 274,
+      "name": "Sri Guru Ram Das Institute of Medical Sciences and Research, Sri Amritsar",
+      "short_name": "SDRD, Amritsar",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 34,
+      "name": "MD Anatomy",
+      "short_name": "ANATOMY"
+    },
+    "quota": {
+      "id": 556,
+      "name": "Punjab SGRD Sikh Minority Quota",
+      "short_name": "PB SGRD-Minority",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "GEN",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242156,
+    "fee": "₹10,50,000*",
+    "stipend_year_1": "₹76,000",
+    "bond_years": "1*",
+    "bond_penalty": "₹15,00,000*",
+    "beds": "820",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882768,
+    "state": "Punjab",
+    "institute": {
+      "id": 274,
+      "name": "Sri Guru Ram Das Institute of Medical Sciences and Research, Sri Amritsar",
+      "short_name": "SDRD, Amritsar",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 34,
+      "name": "MD Anatomy",
+      "short_name": "ANATOMY"
+    },
+    "quota": {
+      "id": 554,
+      "name": "Punjab SGRD Institutional Preference Quota",
+      "short_name": "PB SGRD-IP",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "GEN-PwD-IP",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242156,
+    "fee": "₹10,50,000*",
+    "stipend_year_1": "₹76,000",
+    "bond_years": "1*",
+    "bond_penalty": "₹15,00,000*",
+    "beds": "820",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882769,
+    "state": "Punjab",
+    "institute": {
+      "id": 274,
+      "name": "Sri Guru Ram Das Institute of Medical Sciences and Research, Sri Amritsar",
+      "short_name": "SDRD, Amritsar",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 37,
+      "name": "MD Bio-Chemistry",
+      "short_name": "BIOCHEMISTRY"
+    },
+    "quota": {
+      "id": 556,
+      "name": "Punjab SGRD Sikh Minority Quota",
+      "short_name": "PB SGRD-Minority",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "GEN",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242156,
+    "fee": "₹10,50,000*",
+    "stipend_year_1": "₹76,000",
+    "bond_years": "1*",
+    "bond_penalty": "₹15,00,000*",
+    "beds": "820",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882770,
+    "state": "Punjab",
+    "institute": {
+      "id": 274,
+      "name": "Sri Guru Ram Das Institute of Medical Sciences and Research, Sri Amritsar",
+      "short_name": "SDRD, Amritsar",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 37,
+      "name": "MD Bio-Chemistry",
+      "short_name": "BIOCHEMISTRY"
+    },
+    "quota": {
+      "id": 554,
+      "name": "Punjab SGRD Institutional Preference Quota",
+      "short_name": "PB SGRD-IP",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "GEN-IP",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242156,
+    "fee": "₹10,50,000*",
+    "stipend_year_1": "₹76,000",
+    "bond_years": "1*",
+    "bond_penalty": "₹15,00,000*",
+    "beds": "820",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882771,
+    "state": "Punjab",
+    "institute": {
+      "id": 274,
+      "name": "Sri Guru Ram Das Institute of Medical Sciences and Research, Sri Amritsar",
+      "short_name": "SDRD, Amritsar",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 46,
+      "name": "MD General Medicine",
+      "short_name": "GENERAL MEDICINE"
+    },
+    "quota": {
+      "id": 558,
+      "name": "Punjab Sikh Minority NRI Quota",
+      "short_name": "PB SGRD NRI",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "NRI-I",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242156,
+    "fee": "₹10,50,000*",
+    "stipend_year_1": "₹76,000",
+    "bond_years": "1*",
+    "bond_penalty": "₹15,00,000*",
+    "beds": "820",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882772,
+    "state": "Punjab",
+    "institute": {
+      "id": 274,
+      "name": "Sri Guru Ram Das Institute of Medical Sciences and Research, Sri Amritsar",
+      "short_name": "SDRD, Amritsar",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 69,
+      "name": "MS General Surgery",
+      "short_name": "GENERAL SURGERY"
+    },
+    "quota": {
+      "id": 557,
+      "name": "Punjab NRI Quota",
+      "short_name": "PB NRI Quota",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "NRI-I",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242156,
+    "fee": "₹10,50,000*",
+    "stipend_year_1": "₹76,000",
+    "bond_years": "1*",
+    "bond_penalty": "₹15,00,000*",
+    "beds": "820",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882773,
+    "state": "Punjab",
+    "institute": {
+      "id": 274,
+      "name": "Sri Guru Ram Das Institute of Medical Sciences and Research, Sri Amritsar",
+      "short_name": "SDRD, Amritsar",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 69,
+      "name": "MS General Surgery",
+      "short_name": "GENERAL SURGERY"
+    },
+    "quota": {
+      "id": 558,
+      "name": "Punjab Sikh Minority NRI Quota",
+      "short_name": "PB SGRD NRI",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "NRI-I",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242156,
+    "fee": "₹10,50,000*",
+    "stipend_year_1": "₹76,000",
+    "bond_years": "1*",
+    "bond_penalty": "₹15,00,000*",
+    "beds": "820",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882774,
+    "state": "Punjab",
+    "institute": {
+      "id": 274,
+      "name": "Sri Guru Ram Das Institute of Medical Sciences and Research, Sri Amritsar",
+      "short_name": "SDRD, Amritsar",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 51,
+      "name": "MD Microbiology",
+      "short_name": "MICROBIOLOGY"
+    },
+    "quota": {
+      "id": 556,
+      "name": "Punjab SGRD Sikh Minority Quota",
+      "short_name": "PB SGRD-Minority",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "GEN",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242156,
+    "fee": "₹10,50,000*",
+    "stipend_year_1": "₹76,000",
+    "bond_years": "1*",
+    "bond_penalty": "₹15,00,000*",
+    "beds": "820",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882775,
+    "state": "Punjab",
+    "institute": {
+      "id": 274,
+      "name": "Sri Guru Ram Das Institute of Medical Sciences and Research, Sri Amritsar",
+      "short_name": "SDRD, Amritsar",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 51,
+      "name": "MD Microbiology",
+      "short_name": "MICROBIOLOGY"
+    },
+    "quota": {
+      "id": 554,
+      "name": "Punjab SGRD Institutional Preference Quota",
+      "short_name": "PB SGRD-IP",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "GEN-IP",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242156,
+    "fee": "₹10,50,000*",
+    "stipend_year_1": "₹76,000",
+    "bond_years": "1*",
+    "bond_penalty": "₹15,00,000*",
+    "beds": "820",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882776,
+    "state": "Punjab",
+    "institute": {
+      "id": 274,
+      "name": "Sri Guru Ram Das Institute of Medical Sciences and Research, Sri Amritsar",
+      "short_name": "SDRD, Amritsar",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 51,
+      "name": "MD Microbiology",
+      "short_name": "MICROBIOLOGY"
+    },
+    "quota": {
+      "id": 557,
+      "name": "Punjab NRI Quota",
+      "short_name": "PB NRI Quota",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "NRI-I",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242156,
+    "fee": "₹10,50,000*",
+    "stipend_year_1": "₹76,000",
+    "bond_years": "1*",
+    "bond_penalty": "₹15,00,000*",
+    "beds": "820",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882777,
+    "state": "Punjab",
+    "institute": {
+      "id": 274,
+      "name": "Sri Guru Ram Das Institute of Medical Sciences and Research, Sri Amritsar",
+      "short_name": "SDRD, Amritsar",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 70,
+      "name": "MS Obstetrics & Gynaecology",
+      "short_name": "OBG"
+    },
+    "quota": {
+      "id": 551,
+      "name": "Punjab Domicile Seats",
+      "short_name": "PB Govt-All",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "BC",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242156,
+    "fee": "₹10,50,000*",
+    "stipend_year_1": "₹76,000",
+    "bond_years": "1*",
+    "bond_penalty": "₹15,00,000*",
+    "beds": "820",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882778,
+    "state": "Punjab",
+    "institute": {
+      "id": 274,
+      "name": "Sri Guru Ram Das Institute of Medical Sciences and Research, Sri Amritsar",
+      "short_name": "SDRD, Amritsar",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 71,
+      "name": "MS Ophthalmology",
+      "short_name": "OPHTHALMOLOGY"
+    },
+    "quota": {
+      "id": 554,
+      "name": "Punjab SGRD Institutional Preference Quota",
+      "short_name": "PB SGRD-IP",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "GEN-PwD-IP",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242156,
+    "fee": "₹10,50,000*",
+    "stipend_year_1": "₹76,000",
+    "bond_years": "1*",
+    "bond_penalty": "₹15,00,000*",
+    "beds": "820",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882779,
+    "state": "Punjab",
+    "institute": {
+      "id": 274,
+      "name": "Sri Guru Ram Das Institute of Medical Sciences and Research, Sri Amritsar",
+      "short_name": "SDRD, Amritsar",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 72,
+      "name": "MS Orthopaedics",
+      "short_name": "ORTHOPAEDICS"
+    },
+    "quota": {
+      "id": 558,
+      "name": "Punjab Sikh Minority NRI Quota",
+      "short_name": "PB SGRD NRI",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "NRI-I",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242156,
+    "fee": "₹10,50,000*",
+    "stipend_year_1": "₹76,000",
+    "bond_years": "1*",
+    "bond_penalty": "₹15,00,000*",
+    "beds": "820",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882780,
+    "state": "Punjab",
+    "institute": {
+      "id": 274,
+      "name": "Sri Guru Ram Das Institute of Medical Sciences and Research, Sri Amritsar",
+      "short_name": "SDRD, Amritsar",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 53,
+      "name": "MD Paediatrics",
+      "short_name": "PAEDIATRICS"
+    },
+    "quota": {
+      "id": 551,
+      "name": "Punjab Domicile Seats",
+      "short_name": "PB Govt-All",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "BC",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242156,
+    "fee": "₹10,50,000*",
+    "stipend_year_1": "₹76,000",
+    "bond_years": "1*",
+    "bond_penalty": "₹15,00,000*",
+    "beds": "820",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882781,
+    "state": "Punjab",
+    "institute": {
+      "id": 274,
+      "name": "Sri Guru Ram Das Institute of Medical Sciences and Research, Sri Amritsar",
+      "short_name": "SDRD, Amritsar",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 55,
+      "name": "MD Pathology",
+      "short_name": "PATHOLOGY"
+    },
+    "quota": {
+      "id": 557,
+      "name": "Punjab NRI Quota",
+      "short_name": "PB NRI Quota",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "NRI-I",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242156,
+    "fee": "₹10,50,000*",
+    "stipend_year_1": "₹76,000",
+    "bond_years": "1*",
+    "bond_penalty": "₹15,00,000*",
+    "beds": "820",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882782,
+    "state": "Punjab",
+    "institute": {
+      "id": 274,
+      "name": "Sri Guru Ram Das Institute of Medical Sciences and Research, Sri Amritsar",
+      "short_name": "SDRD, Amritsar",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 55,
+      "name": "MD Pathology",
+      "short_name": "PATHOLOGY"
+    },
+    "quota": {
+      "id": 558,
+      "name": "Punjab Sikh Minority NRI Quota",
+      "short_name": "PB SGRD NRI",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "NRI-I",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242156,
+    "fee": "₹10,50,000*",
+    "stipend_year_1": "₹76,000",
+    "bond_years": "1*",
+    "bond_penalty": "₹15,00,000*",
+    "beds": "820",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882783,
+    "state": "Punjab",
+    "institute": {
+      "id": 274,
+      "name": "Sri Guru Ram Das Institute of Medical Sciences and Research, Sri Amritsar",
+      "short_name": "SDRD, Amritsar",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 57,
+      "name": "MD Pharmacology",
+      "short_name": "PHARMACOLOGY"
+    },
+    "quota": {
+      "id": 556,
+      "name": "Punjab SGRD Sikh Minority Quota",
+      "short_name": "PB SGRD-Minority",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "GEN",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242156,
+    "fee": "₹10,50,000*",
+    "stipend_year_1": "₹76,000",
+    "bond_years": "1*",
+    "bond_penalty": "₹15,00,000*",
+    "beds": "820",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882784,
+    "state": "Punjab",
+    "institute": {
+      "id": 274,
+      "name": "Sri Guru Ram Das Institute of Medical Sciences and Research, Sri Amritsar",
+      "short_name": "SDRD, Amritsar",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 57,
+      "name": "MD Pharmacology",
+      "short_name": "PHARMACOLOGY"
+    },
+    "quota": {
+      "id": 551,
+      "name": "Punjab Domicile Seats",
+      "short_name": "PB Govt-All",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "SC",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242156,
+    "fee": "₹10,50,000*",
+    "stipend_year_1": "₹76,000",
+    "bond_years": "1*",
+    "bond_penalty": "₹15,00,000*",
+    "beds": "820",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882785,
+    "state": "Punjab",
+    "institute": {
+      "id": 274,
+      "name": "Sri Guru Ram Das Institute of Medical Sciences and Research, Sri Amritsar",
+      "short_name": "SDRD, Amritsar",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 59,
+      "name": "MD Physiology",
+      "short_name": "PHYSIOLOGY"
+    },
+    "quota": {
+      "id": 556,
+      "name": "Punjab SGRD Sikh Minority Quota",
+      "short_name": "PB SGRD-Minority",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "GEN",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242156,
+    "fee": "₹10,50,000*",
+    "stipend_year_1": "₹76,000",
+    "bond_years": "1*",
+    "bond_penalty": "₹15,00,000*",
+    "beds": "820",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882786,
+    "state": "Punjab",
+    "institute": {
+      "id": 274,
+      "name": "Sri Guru Ram Das Institute of Medical Sciences and Research, Sri Amritsar",
+      "short_name": "SDRD, Amritsar",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 59,
+      "name": "MD Physiology",
+      "short_name": "PHYSIOLOGY"
+    },
+    "quota": {
+      "id": 557,
+      "name": "Punjab NRI Quota",
+      "short_name": "PB NRI Quota",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "NRI-I",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242156,
+    "fee": "₹10,50,000*",
+    "stipend_year_1": "₹76,000",
+    "bond_years": "1*",
+    "bond_penalty": "₹15,00,000*",
+    "beds": "820",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882787,
+    "state": "Punjab",
+    "institute": {
+      "id": 274,
+      "name": "Sri Guru Ram Das Institute of Medical Sciences and Research, Sri Amritsar",
+      "short_name": "SDRD, Amritsar",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 59,
+      "name": "MD Physiology",
+      "short_name": "PHYSIOLOGY"
+    },
+    "quota": {
+      "id": 558,
+      "name": "Punjab Sikh Minority NRI Quota",
+      "short_name": "PB SGRD NRI",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "NRI-I",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242156,
+    "fee": "₹10,50,000*",
+    "stipend_year_1": "₹76,000",
+    "bond_years": "1*",
+    "bond_penalty": "₹15,00,000*",
+    "beds": "820",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882788,
+    "state": "Punjab",
+    "institute": {
+      "id": 274,
+      "name": "Sri Guru Ram Das Institute of Medical Sciences and Research, Sri Amritsar",
+      "short_name": "SDRD, Amritsar",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 63,
+      "name": "MD Social & Preventive Medicine",
+      "short_name": "SPM"
+    },
+    "quota": {
+      "id": 557,
+      "name": "Punjab NRI Quota",
+      "short_name": "PB NRI Quota",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "NRI-I",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242156,
+    "fee": "₹10,50,000*",
+    "stipend_year_1": "₹76,000",
+    "bond_years": "1*",
+    "bond_penalty": "₹15,00,000*",
+    "beds": "820",
+    "choice_list_count": 0
+  },
+  {
+    "id": 882789,
+    "state": "Punjab",
+    "institute": {
+      "id": 274,
+      "name": "Sri Guru Ram Das Institute of Medical Sciences and Research, Sri Amritsar",
+      "short_name": "SDRD, Amritsar",
+      "comments": null,
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 61,
+      "name": "MD Radiation Oncology",
+      "short_name": "RADIATION ONCOLOGY"
+    },
+    "quota": {
+      "id": 551,
+      "name": "Punjab Domicile Seats",
+      "short_name": "PB Govt-All",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Punjab State Quota"
+    },
+    "category": "SC",
+    "counselling": {
+      "id": 24,
+      "name": "Punjab - PG Medical",
+      "short_name": "Punjab PG"
+    },
+    "fee_id": 1242156,
+    "fee": "₹10,50,000*",
+    "stipend_year_1": "₹76,000",
+    "bond_years": "1*",
+    "bond_penalty": "₹15,00,000*",
+    "beds": "820",
+    "choice_list_count": 0
   }
 ]

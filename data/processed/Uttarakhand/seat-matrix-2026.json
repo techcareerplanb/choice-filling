@@ -1,0 +1,2488 @@
+[
+  {
+    "optionId": 882997,
+    "instituteId": 364,
+    "courseId": 34,
+    "quotaId": 119,
+    "instituteCode": "",
+    "instituteName": "HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, DEHRADUN",
+    "programRaw": "Anatomy",
+    "totalSeats": 1,
+    "categorySeats": {
+      "3": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - All India / Management",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 408036,
+    "instituteId": 364,
+    "courseId": 37,
+    "quotaId": 119,
+    "instituteCode": "",
+    "instituteName": "HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, DEHRADUN",
+    "programRaw": "Biochemistry",
+    "totalSeats": 2,
+    "categorySeats": {
+      "3": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - All India / Management",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 413709,
+    "instituteId": 364,
+    "courseId": 59,
+    "quotaId": 119,
+    "instituteCode": "",
+    "instituteName": "HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, DEHRADUN",
+    "programRaw": "Physiology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "3": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - All India / Management",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 882198,
+    "instituteId": 364,
+    "courseId": 63,
+    "quotaId": 119,
+    "instituteCode": "",
+    "instituteName": "HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, DEHRADUN",
+    "programRaw": "Community Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "3": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - All India / Management",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 408039,
+    "instituteId": 364,
+    "courseId": 51,
+    "quotaId": 119,
+    "instituteCode": "",
+    "instituteName": "HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, DEHRADUN",
+    "programRaw": "Microbiology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "3": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - All India / Management",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 882213,
+    "instituteId": 364,
+    "courseId": 55,
+    "quotaId": 119,
+    "instituteCode": "",
+    "instituteName": "HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, DEHRADUN",
+    "programRaw": "Pathology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "3": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - All India / Management",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 413708,
+    "instituteId": 364,
+    "courseId": 57,
+    "quotaId": 119,
+    "instituteCode": "",
+    "instituteName": "HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, DEHRADUN",
+    "programRaw": "Pharmacology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "3": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - All India / Management",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 882197,
+    "instituteId": 364,
+    "courseId": 32,
+    "quotaId": 119,
+    "instituteCode": "",
+    "instituteName": "HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, DEHRADUN",
+    "programRaw": "Anesthesiology",
+    "totalSeats": 3,
+    "categorySeats": {
+      "3": 3
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - All India / Management",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 882199,
+    "instituteId": 364,
+    "courseId": 42,
+    "quotaId": 119,
+    "instituteCode": "",
+    "instituteName": "HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, DEHRADUN",
+    "programRaw": "Dermatology, Venereology & Leprosy",
+    "totalSeats": 1,
+    "categorySeats": {
+      "3": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - All India / Management",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 882202,
+    "instituteId": 364,
+    "courseId": 43,
+    "quotaId": 119,
+    "instituteCode": "",
+    "instituteName": "HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, DEHRADUN",
+    "programRaw": "Emergency Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "3": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - All India / Management",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 882206,
+    "instituteId": 364,
+    "courseId": 49,
+    "quotaId": 119,
+    "instituteCode": "",
+    "instituteName": "HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, DEHRADUN",
+    "programRaw": "Immuno Hematology & Blood Transfusion",
+    "totalSeats": 2,
+    "categorySeats": {
+      "3": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - All India / Management",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 882207,
+    "instituteId": 364,
+    "courseId": 70,
+    "quotaId": 119,
+    "instituteCode": "",
+    "instituteName": "HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, DEHRADUN",
+    "programRaw": "Obst.& Gynae.",
+    "totalSeats": 2,
+    "categorySeats": {
+      "3": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - All India / Management",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 882208,
+    "instituteId": 364,
+    "courseId": 71,
+    "quotaId": 119,
+    "instituteCode": "",
+    "instituteName": "HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, DEHRADUN",
+    "programRaw": "Ophthalmology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "3": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - All India / Management",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 882211,
+    "instituteId": 364,
+    "courseId": 72,
+    "quotaId": 119,
+    "instituteCode": "",
+    "instituteName": "HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, DEHRADUN",
+    "programRaw": "Orthopaedics",
+    "totalSeats": 2,
+    "categorySeats": {
+      "3": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - All India / Management",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 882212,
+    "instituteId": 364,
+    "courseId": 53,
+    "quotaId": 119,
+    "instituteCode": "",
+    "instituteName": "HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, DEHRADUN",
+    "programRaw": "Paediatrics",
+    "totalSeats": 2,
+    "categorySeats": {
+      "3": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - All India / Management",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 882216,
+    "instituteId": 364,
+    "courseId": 62,
+    "quotaId": 119,
+    "instituteCode": "",
+    "instituteName": "HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, DEHRADUN",
+    "programRaw": "Radio-diagnosis",
+    "totalSeats": 3,
+    "categorySeats": {
+      "3": 3
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - All India / Management",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 882215,
+    "instituteId": 364,
+    "courseId": 61,
+    "quotaId": 119,
+    "instituteCode": "",
+    "instituteName": "HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, DEHRADUN",
+    "programRaw": "Radiation Oncology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "3": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - All India / Management",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 882218,
+    "instituteId": 364,
+    "courseId": 67,
+    "quotaId": 119,
+    "instituteCode": "",
+    "instituteName": "HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, DEHRADUN",
+    "programRaw": "Respiratory Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "3": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - All India / Management",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 882998,
+    "instituteId": 367,
+    "courseId": 34,
+    "quotaId": 119,
+    "instituteCode": "",
+    "instituteName": "SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",
+    "programRaw": "Anatomy",
+    "totalSeats": 3,
+    "categorySeats": {
+      "3": 3
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - All India / Management",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 882999,
+    "instituteId": 367,
+    "courseId": 37,
+    "quotaId": 119,
+    "instituteCode": "",
+    "instituteName": "SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",
+    "programRaw": "Biochemistry",
+    "totalSeats": 3,
+    "categorySeats": {
+      "3": 3
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - All India / Management",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 450571,
+    "instituteId": 367,
+    "courseId": 59,
+    "quotaId": 119,
+    "instituteCode": "",
+    "instituteName": "SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",
+    "programRaw": "Physiology",
+    "totalSeats": 3,
+    "categorySeats": {
+      "3": 3
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - All India / Management",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 882221,
+    "instituteId": 367,
+    "courseId": 63,
+    "quotaId": 119,
+    "instituteCode": "",
+    "instituteName": "SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",
+    "programRaw": "Community Medicine",
+    "totalSeats": 5,
+    "categorySeats": {
+      "3": 5
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - All India / Management",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 450550,
+    "instituteId": 367,
+    "courseId": 51,
+    "quotaId": 119,
+    "instituteCode": "",
+    "instituteName": "SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",
+    "programRaw": "Microbiology",
+    "totalSeats": 5,
+    "categorySeats": {
+      "3": 5
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - All India / Management",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 882233,
+    "instituteId": 367,
+    "courseId": 55,
+    "quotaId": 119,
+    "instituteCode": "",
+    "instituteName": "SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",
+    "programRaw": "Pathology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "3": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - All India / Management",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 882234,
+    "instituteId": 367,
+    "courseId": 57,
+    "quotaId": 119,
+    "instituteCode": "",
+    "instituteName": "SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",
+    "programRaw": "Pharmacology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "3": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - All India / Management",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 882220,
+    "instituteId": 367,
+    "courseId": 32,
+    "quotaId": 119,
+    "instituteCode": "",
+    "instituteName": "SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",
+    "programRaw": "Anesthesiology",
+    "totalSeats": 3,
+    "categorySeats": {
+      "3": 3
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - All India / Management",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 882223,
+    "instituteId": 367,
+    "courseId": 68,
+    "quotaId": 119,
+    "instituteCode": "",
+    "instituteName": "SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",
+    "programRaw": "ENT",
+    "totalSeats": 2,
+    "categorySeats": {
+      "3": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - All India / Management",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 883000,
+    "instituteId": 367,
+    "courseId": 49,
+    "quotaId": 119,
+    "instituteCode": "",
+    "instituteName": "SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",
+    "programRaw": "Immuno Hematology & Blood Transfusion",
+    "totalSeats": 1,
+    "categorySeats": {
+      "3": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - All India / Management",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 882225,
+    "instituteId": 367,
+    "courseId": 46,
+    "quotaId": 119,
+    "instituteCode": "",
+    "instituteName": "SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",
+    "programRaw": "General Medicine",
+    "totalSeats": 3,
+    "categorySeats": {
+      "3": 3
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - All India / Management",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 882227,
+    "instituteId": 367,
+    "courseId": 69,
+    "quotaId": 119,
+    "instituteCode": "",
+    "instituteName": "SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",
+    "programRaw": "General Surgery",
+    "totalSeats": 3,
+    "categorySeats": {
+      "3": 3
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - All India / Management",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 882228,
+    "instituteId": 367,
+    "courseId": 70,
+    "quotaId": 119,
+    "instituteCode": "",
+    "instituteName": "SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",
+    "programRaw": "Obst.& Gynae.",
+    "totalSeats": 1,
+    "categorySeats": {
+      "3": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - All India / Management",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 882229,
+    "instituteId": 367,
+    "courseId": 71,
+    "quotaId": 119,
+    "instituteCode": "",
+    "instituteName": "SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",
+    "programRaw": "Ophthalmology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "3": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - All India / Management",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 882231,
+    "instituteId": 367,
+    "courseId": 72,
+    "quotaId": 119,
+    "instituteCode": "",
+    "instituteName": "SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",
+    "programRaw": "Orthopaedics",
+    "totalSeats": 4,
+    "categorySeats": {
+      "3": 4
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - All India / Management",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 882232,
+    "instituteId": 367,
+    "courseId": 53,
+    "quotaId": 119,
+    "instituteCode": "",
+    "instituteName": "SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",
+    "programRaw": "Paediatrics",
+    "totalSeats": 1,
+    "categorySeats": {
+      "3": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - All India / Management",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 882235,
+    "instituteId": 367,
+    "courseId": 60,
+    "quotaId": 119,
+    "instituteCode": "",
+    "instituteName": "SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",
+    "programRaw": "Psychiatry",
+    "totalSeats": 2,
+    "categorySeats": {
+      "3": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - All India / Management",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 882237,
+    "instituteId": 367,
+    "courseId": 62,
+    "quotaId": 119,
+    "instituteCode": "",
+    "instituteName": "SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",
+    "programRaw": "Radio-diagnosis",
+    "totalSeats": 1,
+    "categorySeats": {
+      "3": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - All India / Management",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 882236,
+    "instituteId": 367,
+    "courseId": 61,
+    "quotaId": 119,
+    "instituteCode": "",
+    "instituteName": "SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",
+    "programRaw": "Radiation Oncology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "3": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - All India / Management",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 882238,
+    "instituteId": 367,
+    "courseId": 67,
+    "quotaId": 119,
+    "instituteCode": "",
+    "instituteName": "SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",
+    "programRaw": "TB & Respiratory Medicine/Pulmonary Medicine",
+    "totalSeats": 3,
+    "categorySeats": {
+      "3": 3
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - All India / Management",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 882185,
+    "instituteId": 6371,
+    "courseId": 32,
+    "quotaId": 119,
+    "instituteCode": "",
+    "instituteName": "GAUTAM BUDDHA CHIKITSA MAHAVIDYALAYA, DEHRADUN",
+    "programRaw": "Anesthesiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "3": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - All India / Management",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 882186,
+    "instituteId": 6371,
+    "courseId": 42,
+    "quotaId": 119,
+    "instituteCode": "",
+    "instituteName": "GAUTAM BUDDHA CHIKITSA MAHAVIDYALAYA, DEHRADUN",
+    "programRaw": "Dermatology, Venereology & Leprosy",
+    "totalSeats": 1,
+    "categorySeats": {
+      "3": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - All India / Management",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 882187,
+    "instituteId": 6371,
+    "courseId": 46,
+    "quotaId": 119,
+    "instituteCode": "",
+    "instituteName": "GAUTAM BUDDHA CHIKITSA MAHAVIDYALAYA, DEHRADUN",
+    "programRaw": "General Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "3": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - All India / Management",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 882190,
+    "instituteId": 6371,
+    "courseId": 69,
+    "quotaId": 119,
+    "instituteCode": "",
+    "instituteName": "GAUTAM BUDDHA CHIKITSA MAHAVIDYALAYA, DEHRADUN",
+    "programRaw": "General Surgery",
+    "totalSeats": 1,
+    "categorySeats": {
+      "3": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - All India / Management",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 882192,
+    "instituteId": 6371,
+    "courseId": 71,
+    "quotaId": 119,
+    "instituteCode": "",
+    "instituteName": "GAUTAM BUDDHA CHIKITSA MAHAVIDYALAYA, DEHRADUN",
+    "programRaw": "Ophthalmology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "3": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - All India / Management",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 882193,
+    "instituteId": 6371,
+    "courseId": 72,
+    "quotaId": 119,
+    "instituteCode": "",
+    "instituteName": "GAUTAM BUDDHA CHIKITSA MAHAVIDYALAYA, DEHRADUN",
+    "programRaw": "Orthopaedics",
+    "totalSeats": 2,
+    "categorySeats": {
+      "3": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - All India / Management",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 882194,
+    "instituteId": 6371,
+    "courseId": 53,
+    "quotaId": 119,
+    "instituteCode": "",
+    "instituteName": "GAUTAM BUDDHA CHIKITSA MAHAVIDYALAYA, DEHRADUN",
+    "programRaw": "Paediatrics",
+    "totalSeats": 1,
+    "categorySeats": {
+      "3": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - All India / Management",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 882195,
+    "instituteId": 6371,
+    "courseId": 62,
+    "quotaId": 119,
+    "instituteCode": "",
+    "instituteName": "GAUTAM BUDDHA CHIKITSA MAHAVIDYALAYA, DEHRADUN",
+    "programRaw": "Radio-diagnosis",
+    "totalSeats": 1,
+    "categorySeats": {
+      "3": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - All India / Management",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 450540,
+    "instituteId": 366,
+    "courseId": 34,
+    "quotaId": 118,
+    "instituteCode": "",
+    "instituteName": "GOVERNMENT MEDICAL COLLEGE, HALDWANI",
+    "programRaw": "Anatomy",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "8": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 524727,
+    "instituteId": 366,
+    "courseId": 37,
+    "quotaId": 118,
+    "instituteCode": "",
+    "instituteName": "GOVERNMENT MEDICAL COLLEGE, HALDWANI",
+    "programRaw": "Biochemsitry",
+    "totalSeats": 2,
+    "categorySeats": {
+      "9": 1,
+      "15": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 524733,
+    "instituteId": 366,
+    "courseId": 59,
+    "quotaId": 118,
+    "instituteCode": "",
+    "instituteName": "GOVERNMENT MEDICAL COLLEGE, HALDWANI",
+    "programRaw": "Physiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 408075,
+    "instituteId": 366,
+    "courseId": 63,
+    "quotaId": 118,
+    "instituteCode": "",
+    "instituteName": "GOVERNMENT MEDICAL COLLEGE, HALDWANI",
+    "programRaw": "Community Medicine",
+    "totalSeats": 3,
+    "categorySeats": {
+      "12": 1,
+      "6": 1,
+      "14": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 883008,
+    "instituteId": 366,
+    "courseId": 51,
+    "quotaId": 118,
+    "instituteCode": "",
+    "instituteName": "GOVERNMENT MEDICAL COLLEGE, HALDWANI",
+    "programRaw": "Microbiology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "19": 1,
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 408073,
+    "instituteId": 366,
+    "courseId": 55,
+    "quotaId": 118,
+    "instituteCode": "",
+    "instituteName": "GOVERNMENT MEDICAL COLLEGE, HALDWANI",
+    "programRaw": "Pathology",
+    "totalSeats": 3,
+    "categorySeats": {
+      "1": 1,
+      "2": 1,
+      "13": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 408074,
+    "instituteId": 366,
+    "courseId": 57,
+    "quotaId": 118,
+    "instituteCode": "",
+    "instituteName": "GOVERNMENT MEDICAL COLLEGE, HALDWANI",
+    "programRaw": "Pharmacology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "7": 1,
+      "17": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 401381,
+    "instituteId": 366,
+    "courseId": 32,
+    "quotaId": 118,
+    "instituteCode": "",
+    "instituteName": "GOVERNMENT MEDICAL COLLEGE, HALDWANI",
+    "programRaw": "Anesthesia",
+    "totalSeats": 2,
+    "categorySeats": {
+      "4": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 408078,
+    "instituteId": 366,
+    "courseId": 68,
+    "quotaId": 118,
+    "instituteCode": "",
+    "instituteName": "GOVERNMENT MEDICAL COLLEGE, HALDWANI",
+    "programRaw": "ENT",
+    "totalSeats": 1,
+    "categorySeats": {
+      "14": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 401386,
+    "instituteId": 366,
+    "courseId": 46,
+    "quotaId": 118,
+    "instituteCode": "",
+    "instituteName": "GOVERNMENT MEDICAL COLLEGE, HALDWANI",
+    "programRaw": "General Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "20": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 401394,
+    "instituteId": 366,
+    "courseId": 69,
+    "quotaId": 118,
+    "instituteCode": "",
+    "instituteName": "GOVERNMENT MEDICAL COLLEGE, HALDWANI",
+    "programRaw": "General Surgery",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 401398,
+    "instituteId": 366,
+    "courseId": 71,
+    "quotaId": 118,
+    "instituteCode": "",
+    "instituteName": "GOVERNMENT MEDICAL COLLEGE, HALDWANI",
+    "programRaw": "Ophthalmology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "14": 1,
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 408076,
+    "instituteId": 366,
+    "courseId": 67,
+    "quotaId": 118,
+    "instituteCode": "",
+    "instituteName": "GOVERNMENT MEDICAL COLLEGE, HALDWANI",
+    "programRaw": "Respiratory Medicine",
+    "totalSeats": 2,
+    "categorySeats": {
+      "13": 1,
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 883017,
+    "instituteId": 368,
+    "courseId": 34,
+    "quotaId": 118,
+    "instituteCode": "",
+    "instituteName": "VEER CHANDRA SINGH GARHWALI GOVT. INSTITUTE OF MEDICAL SCIENCE & RESEARCH, SRINAGAR (GARHWAL)",
+    "programRaw": "Anatomy",
+    "totalSeats": 2,
+    "categorySeats": {
+      "9": 1,
+      "14": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 883019,
+    "instituteId": 368,
+    "courseId": 59,
+    "quotaId": 118,
+    "instituteCode": "",
+    "instituteName": "VEER CHANDRA SINGH GARHWALI GOVT. INSTITUTE OF MEDICAL SCIENCE & RESEARCH, SRINAGAR (GARHWAL)",
+    "programRaw": "Physiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 413740,
+    "instituteId": 368,
+    "courseId": 63,
+    "quotaId": 118,
+    "instituteCode": "",
+    "instituteName": "VEER CHANDRA SINGH GARHWALI GOVT. INSTITUTE OF MEDICAL SCIENCE & RESEARCH, SRINAGAR (GARHWAL)",
+    "programRaw": "Community Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "14": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 450574,
+    "instituteId": 368,
+    "courseId": 45,
+    "quotaId": 118,
+    "instituteCode": "",
+    "instituteName": "VEER CHANDRA SINGH GARHWALI GOVT. INSTITUTE OF MEDICAL SCIENCE & RESEARCH, SRINAGAR (GARHWAL)",
+    "programRaw": "Forensic Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 413738,
+    "instituteId": 368,
+    "courseId": 51,
+    "quotaId": 118,
+    "instituteCode": "",
+    "instituteName": "VEER CHANDRA SINGH GARHWALI GOVT. INSTITUTE OF MEDICAL SCIENCE & RESEARCH, SRINAGAR (GARHWAL)",
+    "programRaw": "Microbiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "5": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 413739,
+    "instituteId": 368,
+    "courseId": 55,
+    "quotaId": 118,
+    "instituteCode": "",
+    "instituteName": "VEER CHANDRA SINGH GARHWALI GOVT. INSTITUTE OF MEDICAL SCIENCE & RESEARCH, SRINAGAR (GARHWAL)",
+    "programRaw": "Pathology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "1": 1,
+      "8": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 450586,
+    "instituteId": 368,
+    "courseId": 57,
+    "quotaId": 118,
+    "instituteCode": "",
+    "instituteName": "VEER CHANDRA SINGH GARHWALI GOVT. INSTITUTE OF MEDICAL SCIENCE & RESEARCH, SRINAGAR (GARHWAL)",
+    "programRaw": "Pharmacology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 525341,
+    "instituteId": 368,
+    "courseId": 32,
+    "quotaId": 118,
+    "instituteCode": "",
+    "instituteName": "VEER CHANDRA SINGH GARHWALI GOVT. INSTITUTE OF MEDICAL SCIENCE & RESEARCH, SRINAGAR (GARHWAL)",
+    "programRaw": "Anaesthesiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "15": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 525344,
+    "instituteId": 368,
+    "courseId": 70,
+    "quotaId": 118,
+    "instituteCode": "",
+    "instituteName": "VEER CHANDRA SINGH GARHWALI GOVT. INSTITUTE OF MEDICAL SCIENCE & RESEARCH, SRINAGAR (GARHWAL)",
+    "programRaw": "Obst. & Gyane",
+    "totalSeats": 1,
+    "categorySeats": {
+      "12": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 883024,
+    "instituteId": 365,
+    "courseId": 34,
+    "quotaId": 118,
+    "instituteCode": "",
+    "instituteName": "GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",
+    "programRaw": "Anatomy",
+    "totalSeats": 1,
+    "categorySeats": {
+      "10": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 450602,
+    "instituteId": 365,
+    "courseId": 59,
+    "quotaId": 118,
+    "instituteCode": "",
+    "instituteName": "GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",
+    "programRaw": "Physiology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "8": 1,
+      "18": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 440770,
+    "instituteId": 365,
+    "courseId": 45,
+    "quotaId": 118,
+    "instituteCode": "",
+    "instituteName": "GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",
+    "programRaw": "Forensic Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "14": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 408061,
+    "instituteId": 365,
+    "courseId": 51,
+    "quotaId": 118,
+    "instituteCode": "",
+    "instituteName": "GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",
+    "programRaw": "Microbiology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "21": 1,
+      "8": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 413716,
+    "instituteId": 365,
+    "courseId": 55,
+    "quotaId": 118,
+    "instituteCode": "",
+    "instituteName": "GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",
+    "programRaw": "Pathalogy",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 408062,
+    "instituteId": 365,
+    "courseId": 57,
+    "quotaId": 118,
+    "instituteCode": "",
+    "instituteName": "GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",
+    "programRaw": "Pharmacology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "7": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 450575,
+    "instituteId": 365,
+    "courseId": 32,
+    "quotaId": 118,
+    "instituteCode": "",
+    "instituteName": "GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",
+    "programRaw": "Anaesthesiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "13": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 413720,
+    "instituteId": 365,
+    "courseId": 69,
+    "quotaId": 118,
+    "instituteCode": "",
+    "instituteName": "GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",
+    "programRaw": "General Surgery",
+    "totalSeats": 1,
+    "categorySeats": {
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 413721,
+    "instituteId": 365,
+    "courseId": 70,
+    "quotaId": 118,
+    "instituteCode": "",
+    "instituteName": "GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",
+    "programRaw": "Obst. & Gyane",
+    "totalSeats": 3,
+    "categorySeats": {
+      "22": 1,
+      "12": 1,
+      "14": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 401378,
+    "instituteId": 365,
+    "courseId": 72,
+    "quotaId": 118,
+    "instituteCode": "",
+    "instituteName": "GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",
+    "programRaw": "Orthopaedics",
+    "totalSeats": 2,
+    "categorySeats": {
+      "8": 1,
+      "14": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 882164,
+    "instituteId": 365,
+    "courseId": 37,
+    "quotaId": 118,
+    "instituteCode": "",
+    "instituteName": "GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",
+    "programRaw": "Biochemisty",
+    "totalSeats": 1,
+    "categorySeats": {
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 408063,
+    "instituteId": 365,
+    "courseId": 63,
+    "quotaId": 118,
+    "instituteCode": "",
+    "instituteName": "GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",
+    "programRaw": "Community Medicine",
+    "totalSeats": 3,
+    "categorySeats": {
+      "14": 2,
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 883036,
+    "instituteId": 365,
+    "courseId": 42,
+    "quotaId": 118,
+    "instituteCode": "",
+    "instituteName": "GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",
+    "programRaw": "Dermatology, Venereology & Leprosy",
+    "totalSeats": 1,
+    "categorySeats": {
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 882165,
+    "instituteId": 365,
+    "courseId": 68,
+    "quotaId": 118,
+    "instituteCode": "",
+    "instituteName": "GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",
+    "programRaw": "ENT",
+    "totalSeats": 1,
+    "categorySeats": {
+      "16": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 401372,
+    "instituteId": 365,
+    "courseId": 46,
+    "quotaId": 118,
+    "instituteCode": "",
+    "instituteName": "GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",
+    "programRaw": "General Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 883038,
+    "instituteId": 365,
+    "courseId": 46,
+    "quotaId": 118,
+    "instituteCode": "",
+    "instituteName": "GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",
+    "programRaw": "General Medicine-1I",
+    "totalSeats": 1,
+    "categorySeats": {
+      "14": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 883039,
+    "instituteId": 365,
+    "courseId": 62,
+    "quotaId": 118,
+    "instituteCode": "",
+    "instituteName": "GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",
+    "programRaw": "Radiodiagnosis",
+    "totalSeats": 1,
+    "categorySeats": {
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 518258,
+    "instituteId": 365,
+    "courseId": 67,
+    "quotaId": 118,
+    "instituteCode": "",
+    "instituteName": "GOVERNMENT DOON MEDICAL COLLEGE, DEHRADUN",
+    "programRaw": "Respiratory Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 882240,
+    "instituteId": 6066,
+    "courseId": 34,
+    "quotaId": 118,
+    "instituteCode": "",
+    "instituteName": "SOBHAN SINGH JEENA GOVT. INSTITUTE OF MEDICAL SCIENCE & RESEARCH, ALMORA",
+    "programRaw": "Anatomy",
+    "totalSeats": 2,
+    "categorySeats": {
+      "14": 1,
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 883042,
+    "instituteId": 6066,
+    "courseId": 59,
+    "quotaId": 118,
+    "instituteCode": "",
+    "instituteName": "SOBHAN SINGH JEENA GOVT. INSTITUTE OF MEDICAL SCIENCE & RESEARCH, ALMORA",
+    "programRaw": "Physiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "8": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 518275,
+    "instituteId": 6066,
+    "courseId": 45,
+    "quotaId": 118,
+    "instituteCode": "",
+    "instituteName": "SOBHAN SINGH JEENA GOVT. INSTITUTE OF MEDICAL SCIENCE & RESEARCH, ALMORA",
+    "programRaw": "Forensic Medicine",
+    "totalSeats": 2,
+    "categorySeats": {
+      "6": 1,
+      "14": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 882242,
+    "instituteId": 6066,
+    "courseId": 51,
+    "quotaId": 118,
+    "instituteCode": "",
+    "instituteName": "SOBHAN SINGH JEENA GOVT. INSTITUTE OF MEDICAL SCIENCE & RESEARCH, ALMORA",
+    "programRaw": "Microbiology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "14": 1,
+      "15": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 518280,
+    "instituteId": 6066,
+    "courseId": 57,
+    "quotaId": 118,
+    "instituteCode": "",
+    "instituteName": "SOBHAN SINGH JEENA GOVT. INSTITUTE OF MEDICAL SCIENCE & RESEARCH, ALMORA",
+    "programRaw": "Pharmacology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "6": 1,
+      "14": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 518274,
+    "instituteId": 6066,
+    "courseId": 32,
+    "quotaId": 118,
+    "instituteCode": "",
+    "instituteName": "SOBHAN SINGH JEENA GOVT. INSTITUTE OF MEDICAL SCIENCE & RESEARCH, ALMORA",
+    "programRaw": "Anaesthesiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 882241,
+    "instituteId": 6066,
+    "courseId": 46,
+    "quotaId": 118,
+    "instituteCode": "",
+    "instituteName": "SOBHAN SINGH JEENA GOVT. INSTITUTE OF MEDICAL SCIENCE & RESEARCH, ALMORA",
+    "programRaw": "General Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "14": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 518282,
+    "instituteId": 6066,
+    "courseId": 70,
+    "quotaId": 118,
+    "instituteCode": "",
+    "instituteName": "SOBHAN SINGH JEENA GOVT. INSTITUTE OF MEDICAL SCIENCE & RESEARCH, ALMORA",
+    "programRaw": "Obst. & Gyane",
+    "totalSeats": 1,
+    "categorySeats": {
+      "8": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 883046,
+    "instituteId": 364,
+    "courseId": 34,
+    "quotaId": 120,
+    "instituteCode": "",
+    "instituteName": "HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",
+    "programRaw": "Anatomy",
+    "totalSeats": 2,
+    "categorySeats": {
+      "14": 1,
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 883048,
+    "instituteId": 364,
+    "courseId": 37,
+    "quotaId": 120,
+    "instituteCode": "",
+    "instituteName": "HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",
+    "programRaw": "Biochemistry",
+    "totalSeats": 1,
+    "categorySeats": {
+      "14": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 883049,
+    "instituteId": 364,
+    "courseId": 59,
+    "quotaId": 120,
+    "instituteCode": "",
+    "instituteName": "HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",
+    "programRaw": "Physiology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "2": 1,
+      "4": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 408048,
+    "instituteId": 364,
+    "courseId": 63,
+    "quotaId": 120,
+    "instituteCode": "",
+    "instituteName": "HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",
+    "programRaw": "Community Medicine",
+    "totalSeats": 2,
+    "categorySeats": {
+      "14": 1,
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 883051,
+    "instituteId": 364,
+    "courseId": 51,
+    "quotaId": 120,
+    "instituteCode": "",
+    "instituteName": "HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",
+    "programRaw": "Microbiology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "5": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 408042,
+    "instituteId": 364,
+    "courseId": 55,
+    "quotaId": 120,
+    "instituteCode": "",
+    "instituteName": "HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",
+    "programRaw": "Pathology",
+    "totalSeats": 4,
+    "categorySeats": {
+      "2": 1,
+      "1": 1,
+      "12": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 883056,
+    "instituteId": 364,
+    "courseId": 57,
+    "quotaId": 120,
+    "instituteCode": "",
+    "instituteName": "HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",
+    "programRaw": "Pharmacology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "14": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 401348,
+    "instituteId": 364,
+    "courseId": 32,
+    "quotaId": 120,
+    "instituteCode": "",
+    "instituteName": "HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",
+    "programRaw": "Anesthesiology",
+    "totalSeats": 5,
+    "categorySeats": {
+      "15": 1,
+      "17": 1,
+      "14": 2,
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 413706,
+    "instituteId": 364,
+    "courseId": 43,
+    "quotaId": 120,
+    "instituteCode": "",
+    "instituteName": "HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",
+    "programRaw": "Emergency Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "20": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 408050,
+    "instituteId": 364,
+    "courseId": 68,
+    "quotaId": 120,
+    "instituteCode": "",
+    "instituteName": "HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",
+    "programRaw": "ENT",
+    "totalSeats": 1,
+    "categorySeats": {
+      "13": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 440764,
+    "instituteId": 364,
+    "courseId": 49,
+    "quotaId": 120,
+    "instituteCode": "",
+    "instituteName": "HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",
+    "programRaw": "Immuno Hematology & Blood Transfusion",
+    "totalSeats": 1,
+    "categorySeats": {
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 401352,
+    "instituteId": 364,
+    "courseId": 46,
+    "quotaId": 120,
+    "instituteCode": "",
+    "instituteName": "HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",
+    "programRaw": "General Medicine",
+    "totalSeats": 2,
+    "categorySeats": {
+      "14": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 408053,
+    "instituteId": 364,
+    "courseId": 69,
+    "quotaId": 120,
+    "instituteCode": "",
+    "instituteName": "HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",
+    "programRaw": "General Surgery",
+    "totalSeats": 3,
+    "categorySeats": {
+      "6": 1,
+      "16": 1,
+      "22": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 401367,
+    "instituteId": 364,
+    "courseId": 70,
+    "quotaId": 120,
+    "instituteCode": "",
+    "instituteName": "HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",
+    "programRaw": "Obst. & Gyane",
+    "totalSeats": 1,
+    "categorySeats": {
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 401370,
+    "instituteId": 364,
+    "courseId": 72,
+    "quotaId": 120,
+    "instituteCode": "",
+    "instituteName": "HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",
+    "programRaw": "Orthopaedics",
+    "totalSeats": 2,
+    "categorySeats": {
+      "12": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 401355,
+    "instituteId": 364,
+    "courseId": 53,
+    "quotaId": 120,
+    "instituteCode": "",
+    "instituteName": "HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",
+    "programRaw": "Paediatrics",
+    "totalSeats": 5,
+    "categorySeats": {
+      "2": 1,
+      "14": 2,
+      "6": 1,
+      "23": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 413710,
+    "instituteId": 364,
+    "courseId": 60,
+    "quotaId": 120,
+    "instituteCode": "",
+    "instituteName": "HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",
+    "programRaw": "Psychiatry",
+    "totalSeats": 1,
+    "categorySeats": {
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 401360,
+    "instituteId": 364,
+    "courseId": 62,
+    "quotaId": 120,
+    "instituteCode": "",
+    "instituteName": "HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",
+    "programRaw": "Radiodiagnosis",
+    "totalSeats": 1,
+    "categorySeats": {
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 524712,
+    "instituteId": 364,
+    "courseId": 61,
+    "quotaId": 120,
+    "instituteCode": "",
+    "instituteName": "HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",
+    "programRaw": "Radiation Oncology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "15": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 408049,
+    "instituteId": 364,
+    "courseId": 67,
+    "quotaId": 120,
+    "instituteCode": "",
+    "instituteName": "HIMALAYAN INSTITUTE OF MEDICAL SCIENCES, JOLLY GRANT, DEHRADUN",
+    "programRaw": "Respiratory Medicine",
+    "totalSeats": 2,
+    "categorySeats": {
+      "14": 1,
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 883073,
+    "instituteId": 367,
+    "courseId": 34,
+    "quotaId": 120,
+    "instituteCode": "",
+    "instituteName": "SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",
+    "programRaw": "Anatomy",
+    "totalSeats": 3,
+    "categorySeats": {
+      "14": 2,
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 883075,
+    "instituteId": 367,
+    "courseId": 37,
+    "quotaId": 120,
+    "instituteCode": "",
+    "instituteName": "SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",
+    "programRaw": "Biochemistry",
+    "totalSeats": 2,
+    "categorySeats": {
+      "14": 1,
+      "23": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 883077,
+    "instituteId": 367,
+    "courseId": 59,
+    "quotaId": 120,
+    "instituteCode": "",
+    "instituteName": "SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",
+    "programRaw": "Physiology",
+    "totalSeats": 3,
+    "categorySeats": {
+      "2": 1,
+      "9": 1,
+      "14": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 408096,
+    "instituteId": 367,
+    "courseId": 63,
+    "quotaId": 120,
+    "instituteCode": "",
+    "instituteName": "SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",
+    "programRaw": "Community Medicine",
+    "totalSeats": 5,
+    "categorySeats": {
+      "14": 2,
+      "2": 1,
+      "6": 1,
+      "5": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 493398,
+    "instituteId": 367,
+    "courseId": 51,
+    "quotaId": 120,
+    "instituteCode": "",
+    "instituteName": "SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",
+    "programRaw": "Microbiology",
+    "totalSeats": 4,
+    "categorySeats": {
+      "1": 1,
+      "2": 1,
+      "12": 1,
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 408091,
+    "instituteId": 367,
+    "courseId": 55,
+    "quotaId": 120,
+    "instituteCode": "",
+    "instituteName": "SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",
+    "programRaw": "Pathology",
+    "totalSeats": 7,
+    "categorySeats": {
+      "14": 3,
+      "1": 1,
+      "2": 1,
+      "6": 1,
+      "15": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 493400,
+    "instituteId": 367,
+    "courseId": 57,
+    "quotaId": 120,
+    "instituteCode": "",
+    "instituteName": "SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",
+    "programRaw": "Pharmacology",
+    "totalSeats": 3,
+    "categorySeats": {
+      "14": 1,
+      "2": 1,
+      "9": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 408083,
+    "instituteId": 367,
+    "courseId": 32,
+    "quotaId": 120,
+    "instituteCode": "",
+    "instituteName": "SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",
+    "programRaw": "Anaesthesiology",
+    "totalSeats": 7,
+    "categorySeats": {
+      "4": 1,
+      "14": 1,
+      "13": 1,
+      "18": 1,
+      "19": 1,
+      "1": 1,
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 408085,
+    "instituteId": 367,
+    "courseId": 42,
+    "quotaId": 120,
+    "instituteCode": "",
+    "instituteName": "SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",
+    "programRaw": "Dermatolgy",
+    "totalSeats": 1,
+    "categorySeats": {
+      "14": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 521257,
+    "instituteId": 367,
+    "courseId": 43,
+    "quotaId": 120,
+    "instituteCode": "",
+    "instituteName": "SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",
+    "programRaw": "Emergency Medicine",
+    "totalSeats": 1,
+    "categorySeats": {
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 413735,
+    "instituteId": 367,
+    "courseId": 68,
+    "quotaId": 120,
+    "instituteCode": "",
+    "instituteName": "SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",
+    "programRaw": "ENT",
+    "totalSeats": 4,
+    "categorySeats": {
+      "9": 1,
+      "14": 1,
+      "16": 1,
+      "5": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 401402,
+    "instituteId": 367,
+    "courseId": 46,
+    "quotaId": 120,
+    "instituteCode": "",
+    "instituteName": "SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",
+    "programRaw": "General Medicine",
+    "totalSeats": 3,
+    "categorySeats": {
+      "12": 1,
+      "2": 1,
+      "17": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 401410,
+    "instituteId": 367,
+    "courseId": 69,
+    "quotaId": 120,
+    "instituteCode": "",
+    "instituteName": "SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",
+    "programRaw": "General Surgery",
+    "totalSeats": 4,
+    "categorySeats": {
+      "14": 2,
+      "9": 1,
+      "20": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 401412,
+    "instituteId": 367,
+    "courseId": 70,
+    "quotaId": 120,
+    "instituteCode": "",
+    "instituteName": "SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",
+    "programRaw": "Obst. & Gyane",
+    "totalSeats": 4,
+    "categorySeats": {
+      "13": 1,
+      "4": 1,
+      "6": 1,
+      "1": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 408108,
+    "instituteId": 367,
+    "courseId": 71,
+    "quotaId": 120,
+    "instituteCode": "",
+    "instituteName": "SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",
+    "programRaw": "Ophthalmology",
+    "totalSeats": 4,
+    "categorySeats": {
+      "14": 1,
+      "15": 1,
+      "5": 1,
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 401414,
+    "instituteId": 367,
+    "courseId": 72,
+    "quotaId": 120,
+    "instituteCode": "",
+    "instituteName": "SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",
+    "programRaw": "Orthopaedics",
+    "totalSeats": 6,
+    "categorySeats": {
+      "10": 1,
+      "12": 1,
+      "14": 1,
+      "9": 1,
+      "2": 1,
+      "5": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 401405,
+    "instituteId": 367,
+    "courseId": 53,
+    "quotaId": 120,
+    "instituteCode": "",
+    "instituteName": "SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",
+    "programRaw": "Pediatrics",
+    "totalSeats": 3,
+    "categorySeats": {
+      "21": 1,
+      "6": 2
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 413733,
+    "instituteId": 367,
+    "courseId": 60,
+    "quotaId": 120,
+    "instituteCode": "",
+    "instituteName": "SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",
+    "programRaw": "Psychiatry",
+    "totalSeats": 2,
+    "categorySeats": {
+      "14": 1,
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 401409,
+    "instituteId": 367,
+    "courseId": 62,
+    "quotaId": 120,
+    "instituteCode": "",
+    "instituteName": "SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",
+    "programRaw": "Radiodiagnosis",
+    "totalSeats": 2,
+    "categorySeats": {
+      "9": 1,
+      "15": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 883119,
+    "instituteId": 367,
+    "courseId": 61,
+    "quotaId": 120,
+    "instituteCode": "",
+    "instituteName": "SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",
+    "programRaw": "Radidtion Oncology",
+    "totalSeats": 1,
+    "categorySeats": {
+      "12": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 408098,
+    "instituteId": 367,
+    "courseId": 67,
+    "quotaId": 120,
+    "instituteCode": "",
+    "instituteName": "SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",
+    "programRaw": "TB & Respiratory Medicine/Pulmonary Medicine",
+    "totalSeats": 3,
+    "categorySeats": {
+      "19": 1,
+      "2": 1,
+      "14": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 883122,
+    "instituteId": 367,
+    "courseId": 49,
+    "quotaId": 120,
+    "instituteCode": "",
+    "instituteName": "SHRI GURU RAM RAI INSTITUTE OF MEDICAL & HEALTH SCIENCES, DEHRADUN",
+    "programRaw": "Immuno Haematology & Blood Transfusion",
+    "totalSeats": 1,
+    "categorySeats": {
+      "13": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 521261,
+    "instituteId": 6371,
+    "courseId": 32,
+    "quotaId": 120,
+    "instituteCode": "",
+    "instituteName": "GAUTAM BUDDHA CHIKITSA MAHAVIDYALAYA, DEHRADUN",
+    "programRaw": "Anesthesia",
+    "totalSeats": 2,
+    "categorySeats": {
+      "9": 1,
+      "14": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 524788,
+    "instituteId": 6371,
+    "courseId": 69,
+    "quotaId": 120,
+    "instituteCode": "",
+    "instituteName": "GAUTAM BUDDHA CHIKITSA MAHAVIDYALAYA, DEHRADUN",
+    "programRaw": "General Surgery",
+    "totalSeats": 1,
+    "categorySeats": {
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 883125,
+    "instituteId": 6371,
+    "courseId": 71,
+    "quotaId": 120,
+    "instituteCode": "",
+    "instituteName": "GAUTAM BUDDHA CHIKITSA MAHAVIDYALAYA, DEHRADUN",
+    "programRaw": "Ophthalmology",
+    "totalSeats": 2,
+    "categorySeats": {
+      "15": 1,
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 521272,
+    "instituteId": 6371,
+    "courseId": 72,
+    "quotaId": 120,
+    "instituteCode": "",
+    "instituteName": "GAUTAM BUDDHA CHIKITSA MAHAVIDYALAYA, DEHRADUN",
+    "programRaw": "Orthopaedics",
+    "totalSeats": 1,
+    "categorySeats": {
+      "6": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  },
+  {
+    "optionId": 524784,
+    "instituteId": 6371,
+    "courseId": 53,
+    "quotaId": 120,
+    "instituteCode": "",
+    "instituteName": "GAUTAM BUDDHA CHIKITSA MAHAVIDYALAYA, DEHRADUN",
+    "programRaw": "Paediatrics",
+    "totalSeats": 2,
+    "categorySeats": {
+      "4": 1,
+      "2": 1
+    },
+    "year": 2026,
+    "round": 2,
+    "sourceType": "Uttarakhand Private Seats - Govt Quota",
+    "source": "Uttarakhand State Counselling"
+  }
+]
