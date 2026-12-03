@@ -303220,7 +303220,18 @@
     "bond_years": "1*",
     "bond_penalty": "₹25,00,000*",
     "beds": "531",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_1": {
+      "value": "7748(1)",
+      "session": "2026",
+      "round": "1",
+      "closing_rank": 7748,
+      "counselling_rank": 7748,
+      "ai_rank": 7748,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 369966,
@@ -508496,9 +508507,9 @@
     "id": 421337,
     "state": "Uttar Pradesh",
     "institute": {
-      "id": 3135,
-      "name": "Homi Bhabha Cancer Hospital, Varanasi, Uttar Pradesh-221002",
-      "short_name": "HomiBhabhaCancHosp,Varanasi,UP",
+      "id": 1942,
+      "name": "Homi Bhabha Cancer Hospital, Varanasi, Uttar Pradesh",
+      "short_name": "Homi Bhabha CancHosp, Varanasi",
       "logo_url": null,
       "district": null
     },
@@ -794912,9 +794923,9 @@
     "id": 498150,
     "state": "Uttar Pradesh",
     "institute": {
-      "id": 3135,
-      "name": "Homi Bhabha Cancer Hospital, Varanasi, Uttar Pradesh-221002",
-      "short_name": "HomiBhabhaCancHosp,Varanasi,UP",
+      "id": 1942,
+      "name": "Homi Bhabha Cancer Hospital, Varanasi, Uttar Pradesh",
+      "short_name": "Homi Bhabha CancHosp, Varanasi",
       "logo_url": null,
       "district": null
     },
@@ -930237,9 +930248,9 @@
     "id": 498148,
     "state": "Uttar Pradesh",
     "institute": {
-      "id": 3135,
-      "name": "Homi Bhabha Cancer Hospital, Varanasi, Uttar Pradesh-221002",
-      "short_name": "HomiBhabhaCancHosp,Varanasi,UP",
+      "id": 1942,
+      "name": "Homi Bhabha Cancer Hospital, Varanasi, Uttar Pradesh",
+      "short_name": "Homi Bhabha CancHosp, Varanasi",
       "logo_url": null,
       "district": null
     },
@@ -1075386,9 +1075397,9 @@
     "id": 514766,
     "state": "Uttar Pradesh",
     "institute": {
-      "id": 3135,
-      "name": "Homi Bhabha Cancer Hospital, Varanasi, Uttar Pradesh-221002",
-      "short_name": "HomiBhabhaCancHosp,Varanasi,UP",
+      "id": 1942,
+      "name": "Homi Bhabha Cancer Hospital, Varanasi, Uttar Pradesh",
+      "short_name": "Homi Bhabha CancHosp, Varanasi",
       "logo_url": null,
       "district": null
     },
@@ -1291012,9 +1291023,9 @@
     "id": 498149,
     "state": "Uttar Pradesh",
     "institute": {
-      "id": 3135,
-      "name": "Homi Bhabha Cancer Hospital, Varanasi, Uttar Pradesh-221002",
-      "short_name": "HomiBhabhaCancHosp,Varanasi,UP",
+      "id": 1942,
+      "name": "Homi Bhabha Cancer Hospital, Varanasi, Uttar Pradesh",
+      "short_name": "Homi Bhabha CancHosp, Varanasi",
       "logo_url": null,
       "district": null
     },
@@ -1414968,7 +1414979,18 @@
     "bond_years": "1*",
     "bond_penalty": "₹25,00,000*",
     "beds": "531",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_1": {
+      "value": "19878(1)",
+      "session": "2026",
+      "round": "1",
+      "closing_rank": 19878,
+      "counselling_rank": 19878,
+      "ai_rank": 19878,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 368746,
@@ -2141051,108 +2141073,12 @@
     "choice_list_count": 0
   },
   {
-    "id": 532983,
-    "state": "Uttar Pradesh",
-    "institute": {
-      "id": 3135,
-      "name": "Homi Bhabha Cancer Hospital, Varanasi, Uttar Pradesh-221002",
-      "short_name": "HomiBhabhaCancHosp,Varanasi,UP",
-      "logo_url": null,
-      "district": null
-    },
-    "course": {
-      "id": 32,
-      "name": "MD Anaesthesiology",
-      "short_name": "ANAESTHESIOLOGY"
-    },
-    "quota": {
-      "id": 1,
-      "name": "AIQ",
-      "short_name": "AIQ",
-      "tooltip_content": null,
-      "tooltip_content_html": null,
-      "master_quota": "AIQ"
-    },
-    "category": "GEN",
-    "counselling": {
-      "id": 1,
-      "name": "All India Counseling - PG Medical",
-      "short_name": "All India PG"
-    },
-    "cr_2026_1": {
-      "value": "19878(1)",
-      "session": "2026",
-      "round": "1",
-      "closing_rank": 19878,
-      "counselling_rank": 19878,
-      "ai_rank": 19878,
-      "allotments_count": 1,
-      "inservice_candidate": false,
-      "candidate_flag": null
-    },
-    "fee_id": null,
-    "fee": null,
-    "stipend_year_1": null,
-    "bond_years": null,
-    "bond_penalty": null,
-    "beds": null,
-    "choice_list_count": 0
-  },
-  {
-    "id": 532984,
-    "state": "Uttar Pradesh",
-    "institute": {
-      "id": 3135,
-      "name": "Homi Bhabha Cancer Hospital, Varanasi, Uttar Pradesh-221002",
-      "short_name": "HomiBhabhaCancHosp,Varanasi,UP",
-      "logo_url": null,
-      "district": null
-    },
-    "course": {
-      "id": 61,
-      "name": "MD Radiation Oncology",
-      "short_name": "RADIATION ONCOLOGY"
-    },
-    "quota": {
-      "id": 1,
-      "name": "AIQ",
-      "short_name": "AIQ",
-      "tooltip_content": null,
-      "tooltip_content_html": null,
-      "master_quota": "AIQ"
-    },
-    "category": "GEN",
-    "counselling": {
-      "id": 1,
-      "name": "All India Counseling - PG Medical",
-      "short_name": "All India PG"
-    },
-    "cr_2026_1": {
-      "value": "7748(1)",
-      "session": "2026",
-      "round": "1",
-      "closing_rank": 7748,
-      "counselling_rank": 7748,
-      "ai_rank": 7748,
-      "allotments_count": 1,
-      "inservice_candidate": false,
-      "candidate_flag": null
-    },
-    "fee_id": null,
-    "fee": null,
-    "stipend_year_1": null,
-    "bond_years": null,
-    "bond_penalty": null,
-    "beds": null,
-    "choice_list_count": 0
-  },
-  {
     "id": 532985,
     "state": "Uttar Pradesh",
     "institute": {
-      "id": 3135,
-      "name": "Homi Bhabha Cancer Hospital, Varanasi, Uttar Pradesh-221002",
-      "short_name": "HomiBhabhaCancHosp,Varanasi,UP",
+      "id": 1942,
+      "name": "Homi Bhabha Cancer Hospital, Varanasi, Uttar Pradesh",
+      "short_name": "Homi Bhabha CancHosp, Varanasi",
       "logo_url": null,
       "district": null
     },
@@ -2141198,9 +2141124,9 @@
     "id": 532986,
     "state": "Uttar Pradesh",
     "institute": {
-      "id": 3135,
-      "name": "Homi Bhabha Cancer Hospital, Varanasi, Uttar Pradesh-221002",
-      "short_name": "HomiBhabhaCancHosp,Varanasi,UP",
+      "id": 1942,
+      "name": "Homi Bhabha Cancer Hospital, Varanasi, Uttar Pradesh",
+      "short_name": "Homi Bhabha CancHosp, Varanasi",
       "logo_url": null,
       "district": null
     },
@@ -2141246,9 +2141172,9 @@
     "id": 532987,
     "state": "Uttar Pradesh",
     "institute": {
-      "id": 3135,
-      "name": "Homi Bhabha Cancer Hospital, Varanasi, Uttar Pradesh-221002",
-      "short_name": "HomiBhabhaCancHosp,Varanasi,UP",
+      "id": 1942,
+      "name": "Homi Bhabha Cancer Hospital, Varanasi, Uttar Pradesh",
+      "short_name": "Homi Bhabha CancHosp, Varanasi",
       "logo_url": null,
       "district": null
     },

@@ -1,8 +1,8 @@
 {
   "datasetVersion": "1.0.0",
   "source": "All-India.json",
-  "retrievedAt": "2026-12-01T09:05:11.158Z",
-  "recordCount": 30604,
+  "retrievedAt": "2026-12-03T05:23:04.217Z",
+  "recordCount": 30602,
   "historicalYears": [
     2024,
     2025,
@@ -15,5 +15,5 @@
     4,
     5
   ],
-  "generatedAt": "2026-12-01T09:05:11.160Z"
+  "generatedAt": "2026-12-03T05:23:04.229Z"
 }
