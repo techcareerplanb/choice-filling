@@ -207,7 +207,18 @@
     "bond_years": "3*",
     "bond_penalty": "₹30,00,000*",
     "beds": "1754",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "43(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 43,
+      "counselling_rank": 43,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 800652,
@@ -491,7 +502,18 @@
     "bond_years": "3*",
     "bond_penalty": "₹30,00,000*",
     "beds": "540",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "88(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 88,
+      "counselling_rank": 88,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 800654,
@@ -893,7 +915,18 @@
     "bond_years": "3*",
     "bond_penalty": "₹30,00,000*",
     "beds": "1754",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "208(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 208,
+      "counselling_rank": 208,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 800656,
@@ -1118,7 +1151,18 @@
     "bond_years": "3*",
     "bond_penalty": "₹30,00,000*",
     "beds": "1754",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "269(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 269,
+      "counselling_rank": 269,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 800657,
@@ -2184,7 +2228,18 @@
     "bond_years": "3*",
     "bond_penalty": "₹30,00,000*",
     "beds": "1754",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "9(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 9,
+      "counselling_rank": 9,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 404076,
@@ -2431,7 +2486,18 @@
     "bond_years": "3*",
     "bond_penalty": "₹30,00,000*",
     "beds": "1754",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "29(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 29,
+      "counselling_rank": 29,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 404038,
@@ -2501,7 +2567,18 @@
     "bond_years": "3*",
     "bond_penalty": "₹30,00,000*",
     "beds": "540",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "32(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 32,
+      "counselling_rank": 32,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 800662,
@@ -2630,7 +2707,18 @@
     "bond_years": "3*",
     "bond_penalty": "₹30,00,000*",
     "beds": "1754",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "17(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 17,
+      "counselling_rank": 17,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 425351,
@@ -3194,7 +3282,18 @@
     "bond_years": "3*",
     "bond_penalty": "₹30,00,000*",
     "beds": "1754",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "71(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 71,
+      "counselling_rank": 71,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 404111,
@@ -3563,7 +3662,18 @@
     "bond_years": "3*",
     "bond_penalty": "₹30,00,000*",
     "beds": "540",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "108(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 108,
+      "counselling_rank": 108,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 404101,
@@ -3799,7 +3909,18 @@
     "bond_years": "3*",
     "bond_penalty": "₹30,00,000*",
     "beds": "540",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "85(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 85,
+      "counselling_rank": 85,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 425336,
@@ -4061,7 +4182,18 @@
     "bond_years": "3*",
     "bond_penalty": "₹30,00,000*",
     "beds": "540",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "147(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 147,
+      "counselling_rank": 147,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 521312,
@@ -4109,7 +4241,18 @@
     "bond_years": "3*",
     "bond_penalty": "₹30,00,000*",
     "beds": "560",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "92(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 92,
+      "counselling_rank": 92,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 404064,
@@ -4179,7 +4322,18 @@
     "bond_years": "3*",
     "bond_penalty": "₹30,00,000*",
     "beds": "1754",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "126(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 126,
+      "counselling_rank": 126,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 800665,
@@ -4308,7 +4462,18 @@
     "bond_years": "3*",
     "bond_penalty": "₹30,00,000*",
     "beds": "1754",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "114(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 114,
+      "counselling_rank": 114,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 800666,
@@ -4415,7 +4580,18 @@
     "bond_years": "3*",
     "bond_penalty": "₹30,00,000*",
     "beds": "1754",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "185(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 185,
+      "counselling_rank": 185,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 525624,
@@ -4736,7 +4912,18 @@
     "bond_years": "3*",
     "bond_penalty": "₹30,00,000*",
     "beds": "1754",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "160(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 160,
+      "counselling_rank": 160,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 800668,
@@ -5647,7 +5834,18 @@
     "bond_years": "3*",
     "bond_penalty": "₹30,00,000*",
     "beds": "560",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "201(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 201,
+      "counselling_rank": 201,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 404087,
@@ -5728,7 +5926,18 @@
     "bond_years": "3*",
     "bond_penalty": "₹30,00,000*",
     "beds": "1754",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "245(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 245,
+      "counselling_rank": 245,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 503761,
@@ -5787,7 +5996,18 @@
     "bond_years": "3*",
     "bond_penalty": "₹30,00,000*",
     "beds": "560",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "234(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 234,
+      "counselling_rank": 234,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 800671,
@@ -6654,7 +6874,18 @@
     "bond_years": "3*",
     "bond_penalty": "₹30,00,000*",
     "beds": "560",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "281(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 281,
+      "counselling_rank": 281,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 425340,
@@ -6975,7 +7206,18 @@
     "bond_years": "3*",
     "bond_penalty": "₹30,00,000*",
     "beds": "1754",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "302(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 302,
+      "counselling_rank": 302,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 800678,
@@ -7093,7 +7335,18 @@
     "bond_years": "3*",
     "bond_penalty": "₹30,00,000*",
     "beds": "1754",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "331(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 331,
+      "counselling_rank": 331,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 404035,
@@ -7307,7 +7560,18 @@
     "bond_years": "3*",
     "bond_penalty": "₹30,00,000*",
     "beds": "1754",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "318(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 318,
+      "counselling_rank": 318,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 800679,
@@ -7547,7 +7811,18 @@
     "bond_years": "3*",
     "bond_penalty": "₹30,00,000*",
     "beds": "1754",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "72(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 72,
+      "counselling_rank": 72,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 404077,
@@ -7595,7 +7870,18 @@
     "bond_years": "3*",
     "bond_penalty": "₹30,00,000*",
     "beds": "1754",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "142(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 142,
+      "counselling_rank": 142,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 499732,
@@ -7787,7 +8073,18 @@
     "bond_years": "3*",
     "bond_penalty": "₹30,00,000*",
     "beds": "560",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "98(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 98,
+      "counselling_rank": 98,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 499735,
@@ -7979,7 +8276,18 @@
     "bond_years": "3*",
     "bond_penalty": "₹30,00,000*",
     "beds": "560",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "115(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 115,
+      "counselling_rank": 115,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 404050,
@@ -8038,7 +8346,18 @@
     "bond_years": "3*",
     "bond_penalty": "₹30,00,000*",
     "beds": "540",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "125(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 125,
+      "counselling_rank": 125,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 425337,
@@ -8662,7 +8981,18 @@
     "bond_years": "3*",
     "bond_penalty": "₹30,00,000*",
     "beds": "540",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "306(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 306,
+      "counselling_rank": 306,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 499738,
@@ -8998,7 +9328,18 @@
     "bond_years": "3*",
     "bond_penalty": "₹30,00,000*",
     "beds": "540",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "334(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 334,
+      "counselling_rank": 334,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 430876,
@@ -9164,7 +9505,18 @@
     "bond_years": "3*",
     "bond_penalty": "₹30,00,000*",
     "beds": "1754",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "314(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 314,
+      "counselling_rank": 314,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 883474,
@@ -9349,7 +9701,18 @@
     "bond_years": "3*",
     "bond_penalty": "₹30,00,000*",
     "beds": "560",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "161(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 161,
+      "counselling_rank": 161,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 883479,
@@ -9386,7 +9749,18 @@
     "bond_years": "3*",
     "bond_penalty": "₹30,00,000*",
     "beds": "560",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "75(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 75,
+      "counselling_rank": 75,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 883480,
@@ -9423,7 +9797,18 @@
     "bond_years": "3*",
     "bond_penalty": "₹30,00,000*",
     "beds": "560",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "209(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 209,
+      "counselling_rank": 209,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 883481,
@@ -9453,6 +9838,630 @@
       "id": 16,
       "name": "Jharkhand - PG Medical",
       "short_name": "JH PG"
+    },
+    "fee_id": 1092918,
+    "fee": "₹1,550*",
+    "stipend_year_1": "₹54,500",
+    "bond_years": "3*",
+    "bond_penalty": "₹30,00,000*",
+    "beds": "560",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886239,
+    "state": "Jharkhand",
+    "institute": {
+      "id": 102,
+      "name": "MGM Medical College, Jamshedpur",
+      "short_name": "MGM Med Coll, Jamshedpur",
+      "logo_url": "",
+      "district": null
+    },
+    "course": {
+      "id": 32,
+      "name": "MD Anaesthesiology",
+      "short_name": "ANAESTHESIOLOGY"
+    },
+    "quota": {
+      "id": 63,
+      "name": "Jharkhand Govt Quota",
+      "short_name": "JHKND Govt Quota",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Jharkhand Govt Quota"
+    },
+    "category": "ST",
+    "counselling": {
+      "id": 14,
+      "name": "Jharkhand - PG Medical",
+      "short_name": "Jharkhand PG"
+    },
+    "cr_2026_2": {
+      "value": "307(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 307,
+      "counselling_rank": 307,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    },
+    "fee_id": 1092916,
+    "fee": "₹1,500*",
+    "stipend_year_1": "₹54,500",
+    "bond_years": "3*",
+    "bond_penalty": "₹30,00,000*",
+    "beds": "540",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886240,
+    "state": "Jharkhand",
+    "institute": {
+      "id": 102,
+      "name": "MGM Medical College, Jamshedpur",
+      "short_name": "MGM Med Coll, Jamshedpur",
+      "logo_url": "",
+      "district": null
+    },
+    "course": {
+      "id": 71,
+      "name": "MS Ophthalmology",
+      "short_name": "OPHTHALMOLOGY"
+    },
+    "quota": {
+      "id": 63,
+      "name": "Jharkhand Govt Quota",
+      "short_name": "JHKND Govt Quota",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Jharkhand Govt Quota"
+    },
+    "category": "BC-I",
+    "counselling": {
+      "id": 14,
+      "name": "Jharkhand - PG Medical",
+      "short_name": "Jharkhand PG"
+    },
+    "cr_2026_2": {
+      "value": "150(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 150,
+      "counselling_rank": 150,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    },
+    "fee_id": 1092916,
+    "fee": "₹1,500*",
+    "stipend_year_1": "₹54,500",
+    "bond_years": "3*",
+    "bond_penalty": "₹30,00,000*",
+    "beds": "540",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886241,
+    "state": "Jharkhand",
+    "institute": {
+      "id": 103,
+      "name": "Rajendra Institute of Medical Sciences, Ranchi",
+      "short_name": "Rajendra IMS, Ranchi",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 32,
+      "name": "MD Anaesthesiology",
+      "short_name": "ANAESTHESIOLOGY"
+    },
+    "quota": {
+      "id": 63,
+      "name": "Jharkhand Govt Quota",
+      "short_name": "JHKND Govt Quota",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Jharkhand Govt Quota"
+    },
+    "category": "SC",
+    "counselling": {
+      "id": 14,
+      "name": "Jharkhand - PG Medical",
+      "short_name": "Jharkhand PG"
+    },
+    "cr_2026_2": {
+      "value": "217(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 217,
+      "counselling_rank": 217,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    },
+    "fee_id": 1092906,
+    "fee": "₹1,500*",
+    "stipend_year_1": "₹1,00,770*",
+    "bond_years": "3*",
+    "bond_penalty": "₹30,00,000*",
+    "beds": "1754",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886242,
+    "state": "Jharkhand",
+    "institute": {
+      "id": 103,
+      "name": "Rajendra Institute of Medical Sciences, Ranchi",
+      "short_name": "Rajendra IMS, Ranchi",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 51,
+      "name": "MD Microbiology",
+      "short_name": "MICROBIOLOGY"
+    },
+    "quota": {
+      "id": 63,
+      "name": "Jharkhand Govt Quota",
+      "short_name": "JHKND Govt Quota",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Jharkhand Govt Quota"
+    },
+    "category": "ST",
+    "counselling": {
+      "id": 14,
+      "name": "Jharkhand - PG Medical",
+      "short_name": "Jharkhand PG"
+    },
+    "cr_2026_2": {
+      "value": "339(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 339,
+      "counselling_rank": 339,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    },
+    "fee_id": 1092906,
+    "fee": "₹1,500*",
+    "stipend_year_1": "₹1,00,770*",
+    "bond_years": "3*",
+    "bond_penalty": "₹30,00,000*",
+    "beds": "1754",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886243,
+    "state": "Jharkhand",
+    "institute": {
+      "id": 103,
+      "name": "Rajendra Institute of Medical Sciences, Ranchi",
+      "short_name": "Rajendra IMS, Ranchi",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 57,
+      "name": "MD Pharmacology",
+      "short_name": "PHARMACOLOGY"
+    },
+    "quota": {
+      "id": 63,
+      "name": "Jharkhand Govt Quota",
+      "short_name": "JHKND Govt Quota",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Jharkhand Govt Quota"
+    },
+    "category": "ST",
+    "counselling": {
+      "id": 14,
+      "name": "Jharkhand - PG Medical",
+      "short_name": "Jharkhand PG"
+    },
+    "cr_2026_2": {
+      "value": "338(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 338,
+      "counselling_rank": 338,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    },
+    "fee_id": 1092906,
+    "fee": "₹1,500*",
+    "stipend_year_1": "₹1,00,770*",
+    "bond_years": "3*",
+    "bond_penalty": "₹30,00,000*",
+    "beds": "1754",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886244,
+    "state": "Jharkhand",
+    "institute": {
+      "id": 103,
+      "name": "Rajendra Institute of Medical Sciences, Ranchi",
+      "short_name": "Rajendra IMS, Ranchi",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 63,
+      "name": "MD Social & Preventive Medicine",
+      "short_name": "SPM"
+    },
+    "quota": {
+      "id": 63,
+      "name": "Jharkhand Govt Quota",
+      "short_name": "JHKND Govt Quota",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Jharkhand Govt Quota"
+    },
+    "category": "BC-I",
+    "counselling": {
+      "id": 14,
+      "name": "Jharkhand - PG Medical",
+      "short_name": "Jharkhand PG"
+    },
+    "cr_2026_2": {
+      "value": "278(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 278,
+      "counselling_rank": 278,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    },
+    "fee_id": 1092906,
+    "fee": "₹1,500*",
+    "stipend_year_1": "₹1,00,770*",
+    "bond_years": "3*",
+    "bond_penalty": "₹30,00,000*",
+    "beds": "1754",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886245,
+    "state": "Jharkhand",
+    "institute": {
+      "id": 103,
+      "name": "Rajendra Institute of Medical Sciences, Ranchi",
+      "short_name": "Rajendra IMS, Ranchi",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 70,
+      "name": "MS Obstetrics & Gynaecology",
+      "short_name": "OBG"
+    },
+    "quota": {
+      "id": 63,
+      "name": "Jharkhand Govt Quota",
+      "short_name": "JHKND Govt Quota",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Jharkhand Govt Quota"
+    },
+    "category": "EWS",
+    "counselling": {
+      "id": 14,
+      "name": "Jharkhand - PG Medical",
+      "short_name": "Jharkhand PG"
+    },
+    "cr_2026_2": {
+      "value": "95(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 95,
+      "counselling_rank": 95,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    },
+    "fee_id": 1092906,
+    "fee": "₹1,500*",
+    "stipend_year_1": "₹1,00,770*",
+    "bond_years": "3*",
+    "bond_penalty": "₹30,00,000*",
+    "beds": "1754",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886246,
+    "state": "Jharkhand",
+    "institute": {
+      "id": 103,
+      "name": "Rajendra Institute of Medical Sciences, Ranchi",
+      "short_name": "Rajendra IMS, Ranchi",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 71,
+      "name": "MS Ophthalmology",
+      "short_name": "OPHTHALMOLOGY"
+    },
+    "quota": {
+      "id": 63,
+      "name": "Jharkhand Govt Quota",
+      "short_name": "JHKND Govt Quota",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Jharkhand Govt Quota"
+    },
+    "category": "BC-II",
+    "counselling": {
+      "id": 14,
+      "name": "Jharkhand - PG Medical",
+      "short_name": "Jharkhand PG"
+    },
+    "cr_2026_2": {
+      "value": "144(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 144,
+      "counselling_rank": 144,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    },
+    "fee_id": 1092906,
+    "fee": "₹1,500*",
+    "stipend_year_1": "₹1,00,770*",
+    "bond_years": "3*",
+    "bond_penalty": "₹30,00,000*",
+    "beds": "1754",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886247,
+    "state": "Jharkhand",
+    "institute": {
+      "id": 5328,
+      "name": "Shaheed Nirmal Mahto Medical College & Hospital, Dhanbad (Prev. Patliputra Medical College, Dhanbad)",
+      "short_name": "Shaheed Nirmal Mahto, Dhanbad",
+      "logo_url": "",
+      "district": null
+    },
+    "course": {
+      "id": 53,
+      "name": "MD Paediatrics",
+      "short_name": "PAEDIATRICS"
+    },
+    "quota": {
+      "id": 63,
+      "name": "Jharkhand Govt Quota",
+      "short_name": "JHKND Govt Quota",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Jharkhand Govt Quota"
+    },
+    "category": "SC",
+    "counselling": {
+      "id": 14,
+      "name": "Jharkhand - PG Medical",
+      "short_name": "Jharkhand PG"
+    },
+    "cr_2026_2": {
+      "value": "175(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 175,
+      "counselling_rank": 175,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    },
+    "fee_id": 1092918,
+    "fee": "₹1,550*",
+    "stipend_year_1": "₹54,500",
+    "bond_years": "3*",
+    "bond_penalty": "₹30,00,000*",
+    "beds": "560",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886248,
+    "state": "Jharkhand",
+    "institute": {
+      "id": 5328,
+      "name": "Shaheed Nirmal Mahto Medical College & Hospital, Dhanbad (Prev. Patliputra Medical College, Dhanbad)",
+      "short_name": "Shaheed Nirmal Mahto, Dhanbad",
+      "logo_url": "",
+      "district": null
+    },
+    "course": {
+      "id": 53,
+      "name": "MD Paediatrics",
+      "short_name": "PAEDIATRICS"
+    },
+    "quota": {
+      "id": 63,
+      "name": "Jharkhand Govt Quota",
+      "short_name": "JHKND Govt Quota",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Jharkhand Govt Quota"
+    },
+    "category": "ST",
+    "counselling": {
+      "id": 14,
+      "name": "Jharkhand - PG Medical",
+      "short_name": "Jharkhand PG"
+    },
+    "cr_2026_2": {
+      "value": "275(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 275,
+      "counselling_rank": 275,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    },
+    "fee_id": 1092918,
+    "fee": "₹1,550*",
+    "stipend_year_1": "₹54,500",
+    "bond_years": "3*",
+    "bond_penalty": "₹30,00,000*",
+    "beds": "560",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886249,
+    "state": "Jharkhand",
+    "institute": {
+      "id": 5328,
+      "name": "Shaheed Nirmal Mahto Medical College & Hospital, Dhanbad (Prev. Patliputra Medical College, Dhanbad)",
+      "short_name": "Shaheed Nirmal Mahto, Dhanbad",
+      "logo_url": "",
+      "district": null
+    },
+    "course": {
+      "id": 55,
+      "name": "MD Pathology",
+      "short_name": "PATHOLOGY"
+    },
+    "quota": {
+      "id": 63,
+      "name": "Jharkhand Govt Quota",
+      "short_name": "JHKND Govt Quota",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Jharkhand Govt Quota"
+    },
+    "category": "BC-I",
+    "counselling": {
+      "id": 14,
+      "name": "Jharkhand - PG Medical",
+      "short_name": "Jharkhand PG"
+    },
+    "cr_2026_2": {
+      "value": "295(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 295,
+      "counselling_rank": 295,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    },
+    "fee_id": 1092918,
+    "fee": "₹1,550*",
+    "stipend_year_1": "₹54,500",
+    "bond_years": "3*",
+    "bond_penalty": "₹30,00,000*",
+    "beds": "560",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886250,
+    "state": "Jharkhand",
+    "institute": {
+      "id": 5328,
+      "name": "Shaheed Nirmal Mahto Medical College & Hospital, Dhanbad (Prev. Patliputra Medical College, Dhanbad)",
+      "short_name": "Shaheed Nirmal Mahto, Dhanbad",
+      "logo_url": "",
+      "district": null
+    },
+    "course": {
+      "id": 70,
+      "name": "MS Obstetrics & Gynaecology",
+      "short_name": "OBG"
+    },
+    "quota": {
+      "id": 63,
+      "name": "Jharkhand Govt Quota",
+      "short_name": "JHKND Govt Quota",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Jharkhand Govt Quota"
+    },
+    "category": "BC-I",
+    "counselling": {
+      "id": 14,
+      "name": "Jharkhand - PG Medical",
+      "short_name": "Jharkhand PG"
+    },
+    "cr_2026_2": {
+      "value": "102(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 102,
+      "counselling_rank": 102,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    },
+    "fee_id": 1092918,
+    "fee": "₹1,550*",
+    "stipend_year_1": "₹54,500",
+    "bond_years": "3*",
+    "bond_penalty": "₹30,00,000*",
+    "beds": "560",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886251,
+    "state": "Jharkhand",
+    "institute": {
+      "id": 5328,
+      "name": "Shaheed Nirmal Mahto Medical College & Hospital, Dhanbad (Prev. Patliputra Medical College, Dhanbad)",
+      "short_name": "Shaheed Nirmal Mahto, Dhanbad",
+      "logo_url": "",
+      "district": null
+    },
+    "course": {
+      "id": 71,
+      "name": "MS Ophthalmology",
+      "short_name": "OPHTHALMOLOGY"
+    },
+    "quota": {
+      "id": 63,
+      "name": "Jharkhand Govt Quota",
+      "short_name": "JHKND Govt Quota",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Jharkhand Govt Quota"
+    },
+    "category": "ST",
+    "counselling": {
+      "id": 14,
+      "name": "Jharkhand - PG Medical",
+      "short_name": "Jharkhand PG"
+    },
+    "cr_2026_2": {
+      "value": "309(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 309,
+      "counselling_rank": 309,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
     },
     "fee_id": 1092918,
     "fee": "₹1,550*",

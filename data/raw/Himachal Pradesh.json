@@ -56,7 +56,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "828",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "205(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 205,
+      "counselling_rank": 205,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 404550,
@@ -159,7 +170,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "1031",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "44(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 44,
+      "counselling_rank": 44,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 404576,
@@ -251,7 +273,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "1031",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "62(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 62,
+      "counselling_rank": 62,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 430288,
@@ -332,7 +365,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "1031",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "261(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 261,
+      "counselling_rank": 261,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 404596,
@@ -424,7 +468,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "828",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "53(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 53,
+      "counselling_rank": 53,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 430296,
@@ -494,7 +549,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "1031",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "67(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 67,
+      "counselling_rank": 67,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 404612,
@@ -608,7 +674,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "828",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "75(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 75,
+      "counselling_rank": 75,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 423500,
@@ -877,7 +954,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "828",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "292(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 292,
+      "counselling_rank": 292,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 404580,
@@ -1050,7 +1138,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "828",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "89(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 89,
+      "counselling_rank": 89,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 516603,
@@ -1238,7 +1337,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "500",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "457(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 457,
+      "counselling_rank": 457,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 404561,
@@ -1606,7 +1716,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "500",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "355(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 355,
+      "counselling_rank": 355,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 430278,
@@ -1687,7 +1808,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "1031",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "485(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 485,
+      "counselling_rank": 485,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 430352,
@@ -1871,7 +2003,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "828",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "451(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 451,
+      "counselling_rank": 451,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 404540,
@@ -1974,7 +2117,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "1031",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "127(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 127,
+      "counselling_rank": 127,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 516599,
@@ -2055,7 +2209,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "500",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "123(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 123,
+      "counselling_rank": 123,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 404551,
@@ -2265,7 +2430,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "1031",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "643(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 643,
+      "counselling_rank": 643,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 430297,
@@ -2346,7 +2522,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "1031",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "547(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 547,
+      "counselling_rank": 547,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 430312,
@@ -2427,7 +2614,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "828",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "616(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 616,
+      "counselling_rank": 616,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 516634,
@@ -2486,7 +2684,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "500",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "510(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 510,
+      "counselling_rank": 510,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 404630,
@@ -2600,7 +2809,18 @@
     "bond_years": "1",
     "bond_penalty": "₹10,00,000",
     "beds": "720",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "576(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 576,
+      "counselling_rank": 576,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 516637,
@@ -2696,7 +2916,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "630",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "587(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 587,
+      "counselling_rank": 587,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 404591,
@@ -2847,7 +3078,18 @@
     "bond_years": "1",
     "bond_penalty": "₹10,00,000",
     "beds": "720",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "468(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 468,
+      "counselling_rank": 468,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 430291,
@@ -2917,7 +3159,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "828",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "410(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 410,
+      "counselling_rank": 410,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 430342,
@@ -3046,7 +3299,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "828",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "813(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 813,
+      "counselling_rank": 813,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 516629,
@@ -3105,7 +3369,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "300",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "594(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 594,
+      "counselling_rank": 594,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 430262,
@@ -3208,7 +3483,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "828",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "692(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 692,
+      "counselling_rank": 692,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 404585,
@@ -3278,7 +3564,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "828",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "491(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 491,
+      "counselling_rank": 491,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 450712,
@@ -3462,7 +3759,18 @@
     "bond_years": "1",
     "bond_penalty": "₹10,00,000",
     "beds": "720",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "785(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 785,
+      "counselling_rank": 785,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 404635,
@@ -3554,7 +3862,18 @@
     "bond_years": "1",
     "bond_penalty": "₹10,00,000",
     "beds": "720",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "685(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 685,
+      "counselling_rank": 685,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 404552,
@@ -3613,7 +3932,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "1031",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "295(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 295,
+      "counselling_rank": 295,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 430284,
@@ -3727,7 +4057,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "1031",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "585(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 585,
+      "counselling_rank": 585,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 430350,
@@ -3797,7 +4138,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "300",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "579(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 579,
+      "counselling_rank": 579,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 430295,
@@ -3900,7 +4252,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "1031",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "653(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 653,
+      "counselling_rank": 653,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 430258,
@@ -4018,7 +4381,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "828",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "800(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 800,
+      "counselling_rank": 800,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 430290,
@@ -4213,7 +4587,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "300",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "788(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 788,
+      "counselling_rank": 788,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 404649,
@@ -4692,7 +5077,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "323",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "718(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 718,
+      "counselling_rank": 718,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 523974,
@@ -5105,7 +5501,18 @@
     "bond_years": "1",
     "bond_penalty": "₹10,00,000",
     "beds": "720",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "808(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 808,
+      "counselling_rank": 808,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 423498,
@@ -5584,7 +5991,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "828",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "229(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 229,
+      "counselling_rank": 229,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 450708,
@@ -6192,7 +6610,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "1031",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "502(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 502,
+      "counselling_rank": 502,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 523978,
@@ -7564,7 +7993,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "630",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "28(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 28,
+      "counselling_rank": 28,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 404547,
@@ -7656,7 +8096,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "1031",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "14(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 14,
+      "counselling_rank": 14,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 404592,
@@ -7748,7 +8199,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "828",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "27(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 27,
+      "counselling_rank": 27,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 516604,
@@ -8006,7 +8468,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "828",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "61(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 61,
+      "counselling_rank": 61,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 516597,
@@ -8183,7 +8656,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "1031",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "490(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 490,
+      "counselling_rank": 490,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 404565,
@@ -8301,7 +8785,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "1031",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "390(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 390,
+      "counselling_rank": 390,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 499358,
@@ -8371,7 +8866,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "828",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "290(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 290,
+      "counselling_rank": 290,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 430326,
@@ -8441,7 +8947,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "828",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "494(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 494,
+      "counselling_rank": 494,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 499350,
@@ -8629,7 +9146,18 @@
     "bond_years": "1",
     "bond_penalty": "₹10,00,000",
     "beds": "720",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "493(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 493,
+      "counselling_rank": 493,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 423486,
@@ -8677,7 +9205,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "1031",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "260(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 260,
+      "counselling_rank": 260,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 516586,
@@ -8806,7 +9345,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "1031",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "263(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 263,
+      "counselling_rank": 263,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 430362,
@@ -8913,7 +9463,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "1031",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "242(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 242,
+      "counselling_rank": 242,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 423491,
@@ -9057,7 +9618,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "1031",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "289(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 289,
+      "counselling_rank": 289,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 423493,
@@ -9105,7 +9677,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "1031",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "769(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 769,
+      "counselling_rank": 769,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 430248,
@@ -9308,7 +9891,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "500",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "586(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 586,
+      "counselling_rank": 586,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 404600,
@@ -9404,7 +9998,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "828",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "484(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 484,
+      "counselling_rank": 484,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 430331,
@@ -9511,7 +10116,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "828",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "724(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 724,
+      "counselling_rank": 724,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 444349,
@@ -9570,7 +10186,18 @@
     "bond_years": "1",
     "bond_penalty": "₹10,00,000",
     "beds": "720",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "581(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 581,
+      "counselling_rank": 581,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 430330,
@@ -9618,7 +10245,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "300",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "503(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 503,
+      "counselling_rank": 503,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 516631,
@@ -9666,7 +10304,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "550",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "561(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 561,
+      "counselling_rank": 561,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 444347,
@@ -10197,7 +10846,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "297",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "610(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 610,
+      "counselling_rank": 610,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 430360,
@@ -10245,7 +10905,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "550",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "574(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 574,
+      "counselling_rank": 574,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 430345,
@@ -10293,7 +10964,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "828",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "524(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 524,
+      "counselling_rank": 524,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 430298,
@@ -10389,7 +11071,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "1031",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "348(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 348,
+      "counselling_rank": 348,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 430364,
@@ -10448,7 +11141,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "550",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "752(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 752,
+      "counselling_rank": 752,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 430319,
@@ -10518,7 +11222,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "828",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "815(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 815,
+      "counselling_rank": 815,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 444343,
@@ -10577,7 +11292,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "1031",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "682(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 682,
+      "counselling_rank": 682,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 430353,
@@ -10625,7 +11351,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "1031",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "654(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 654,
+      "counselling_rank": 654,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 504910,
@@ -10861,7 +11598,18 @@
     "bond_years": "1",
     "bond_penalty": "₹10,00,000",
     "beds": "720",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "826(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 826,
+      "counselling_rank": 826,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 430367,
@@ -11945,7 +12693,18 @@
     "bond_years": "1",
     "bond_penalty": "₹10,00,000",
     "beds": "720",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "801(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 801,
+      "counselling_rank": 801,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 404660,
@@ -12273,7 +13032,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "1031",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "7(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 7,
+      "counselling_rank": 7,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 425969,
@@ -12380,7 +13150,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "1031",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "19(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 19,
+      "counselling_rank": 19,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 425981,
@@ -12616,7 +13397,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "828",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "108(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 108,
+      "counselling_rank": 108,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 404578,
@@ -12793,7 +13585,18 @@
     "bond_years": "1",
     "bond_penalty": "₹10,00,000",
     "beds": "720",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "527(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 527,
+      "counselling_rank": 527,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 404574,
@@ -12911,7 +13714,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "500",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "441(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 441,
+      "counselling_rank": 441,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 404599,
@@ -12959,7 +13773,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "828",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "389(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 389,
+      "counselling_rank": 389,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 499359,
@@ -13557,7 +14382,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "828",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "528(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 528,
+      "counselling_rank": 528,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 430299,
@@ -13605,7 +14441,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹40,00,000*",
     "beds": "1031",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "315(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 315,
+      "counselling_rank": 315,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 450707,
@@ -15280,6 +16127,1494 @@
     "bond_years": "1",
     "bond_penalty": "₹10,00,000",
     "beds": "720",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886208,
+    "state": "Himachal Pradesh",
+    "institute": {
+      "id": 95,
+      "name": "Indira Gandhi Medical College, Shimla",
+      "short_name": "IGMC, Shimla",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 42,
+      "name": "MD Dermatology, Venereology & Leprosy",
+      "short_name": "DERMATOLOGY"
+    },
+    "quota": {
+      "id": 8056,
+      "name": "HP State Quota (In-Service)",
+      "short_name": "HP Govt Quota (In-Service)",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "HP State Quota"
+    },
+    "category": "GEN-GDO",
+    "counselling": {
+      "id": 12,
+      "name": "Himachal Pradesh - PG Medical",
+      "short_name": "HP PG"
+    },
+    "cr_2026_2": {
+      "value": "15(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 15,
+      "counselling_rank": 15,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    },
+    "fee_id": 640639,
+    "fee": "₹24,000*",
+    "stipend_year_1": "₹40,000*",
+    "bond_years": "2*",
+    "bond_penalty": "₹40,00,000*",
+    "beds": "1031",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886209,
+    "state": "Himachal Pradesh",
+    "institute": {
+      "id": 95,
+      "name": "Indira Gandhi Medical College, Shimla",
+      "short_name": "IGMC, Shimla",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 45,
+      "name": "MD Forensic Medicine",
+      "short_name": "FORENSIC MEDICINE"
+    },
+    "quota": {
+      "id": 56,
+      "name": "HP State Quota",
+      "short_name": "HP Govt Quota",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "HP State Quota"
+    },
+    "category": "SC",
+    "counselling": {
+      "id": 12,
+      "name": "Himachal Pradesh - PG Medical",
+      "short_name": "HP PG"
+    },
+    "cr_2026_2": {
+      "value": "639(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 639,
+      "counselling_rank": 639,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    },
+    "fee_id": 640638,
+    "fee": "₹24,000*",
+    "stipend_year_1": "₹40,000*",
+    "bond_years": "2*",
+    "bond_penalty": "₹40,00,000*",
+    "beds": "1031",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886210,
+    "state": "Himachal Pradesh",
+    "institute": {
+      "id": 95,
+      "name": "Indira Gandhi Medical College, Shimla",
+      "short_name": "IGMC, Shimla",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 46,
+      "name": "MD General Medicine",
+      "short_name": "GENERAL MEDICINE"
+    },
+    "quota": {
+      "id": 56,
+      "name": "HP State Quota",
+      "short_name": "HP Govt Quota",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "HP State Quota"
+    },
+    "category": "SC",
+    "counselling": {
+      "id": 12,
+      "name": "Himachal Pradesh - PG Medical",
+      "short_name": "HP PG"
+    },
+    "cr_2026_2": {
+      "value": "164(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 164,
+      "counselling_rank": 164,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    },
+    "fee_id": 640638,
+    "fee": "₹24,000*",
+    "stipend_year_1": "₹40,000*",
+    "bond_years": "2*",
+    "bond_penalty": "₹40,00,000*",
+    "beds": "1031",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886211,
+    "state": "Himachal Pradesh",
+    "institute": {
+      "id": 95,
+      "name": "Indira Gandhi Medical College, Shimla",
+      "short_name": "IGMC, Shimla",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 49,
+      "name": "MD Immuno Haematology & Blood Transfusion",
+      "short_name": "IHBT"
+    },
+    "quota": {
+      "id": 8056,
+      "name": "HP State Quota (In-Service)",
+      "short_name": "HP Govt Quota (In-Service)",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "HP State Quota"
+    },
+    "category": "GEN-GDO",
+    "counselling": {
+      "id": 12,
+      "name": "Himachal Pradesh - PG Medical",
+      "short_name": "HP PG"
+    },
+    "cr_2026_2": {
+      "value": "566(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 566,
+      "counselling_rank": 566,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    },
+    "fee_id": 640639,
+    "fee": "₹24,000*",
+    "stipend_year_1": "₹40,000*",
+    "bond_years": "2*",
+    "bond_penalty": "₹40,00,000*",
+    "beds": "1031",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886212,
+    "state": "Himachal Pradesh",
+    "institute": {
+      "id": 95,
+      "name": "Indira Gandhi Medical College, Shimla",
+      "short_name": "IGMC, Shimla",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 57,
+      "name": "MD Pharmacology",
+      "short_name": "PHARMACOLOGY"
+    },
+    "quota": {
+      "id": 56,
+      "name": "HP State Quota",
+      "short_name": "HP Govt Quota",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "HP State Quota"
+    },
+    "category": "GEN",
+    "counselling": {
+      "id": 12,
+      "name": "Himachal Pradesh - PG Medical",
+      "short_name": "HP PG"
+    },
+    "cr_2026_2": {
+      "value": "558(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 558,
+      "counselling_rank": 558,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    },
+    "fee_id": 640638,
+    "fee": "₹24,000*",
+    "stipend_year_1": "₹40,000*",
+    "bond_years": "2*",
+    "bond_penalty": "₹40,00,000*",
+    "beds": "1031",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886213,
+    "state": "Himachal Pradesh",
+    "institute": {
+      "id": 95,
+      "name": "Indira Gandhi Medical College, Shimla",
+      "short_name": "IGMC, Shimla",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 60,
+      "name": "MD Psychiatry",
+      "short_name": "PSYCHIATRY"
+    },
+    "quota": {
+      "id": 56,
+      "name": "HP State Quota",
+      "short_name": "HP Govt Quota",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "HP State Quota"
+    },
+    "category": "GEN",
+    "counselling": {
+      "id": 12,
+      "name": "Himachal Pradesh - PG Medical",
+      "short_name": "HP PG"
+    },
+    "cr_2026_2": {
+      "value": "92(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 92,
+      "counselling_rank": 92,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    },
+    "fee_id": 640638,
+    "fee": "₹24,000*",
+    "stipend_year_1": "₹40,000*",
+    "bond_years": "2*",
+    "bond_penalty": "₹40,00,000*",
+    "beds": "1031",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886214,
+    "state": "Himachal Pradesh",
+    "institute": {
+      "id": 95,
+      "name": "Indira Gandhi Medical College, Shimla",
+      "short_name": "IGMC, Shimla",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 61,
+      "name": "MD Radiation Oncology",
+      "short_name": "RADIATION ONCOLOGY"
+    },
+    "quota": {
+      "id": 56,
+      "name": "HP State Quota",
+      "short_name": "HP Govt Quota",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "HP State Quota"
+    },
+    "category": "SC",
+    "counselling": {
+      "id": 12,
+      "name": "Himachal Pradesh - PG Medical",
+      "short_name": "HP PG"
+    },
+    "cr_2026_2": {
+      "value": "312(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 312,
+      "counselling_rank": 312,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    },
+    "fee_id": 640638,
+    "fee": "₹24,000*",
+    "stipend_year_1": "₹40,000*",
+    "bond_years": "2*",
+    "bond_penalty": "₹40,00,000*",
+    "beds": "1031",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886215,
+    "state": "Himachal Pradesh",
+    "institute": {
+      "id": 95,
+      "name": "Indira Gandhi Medical College, Shimla",
+      "short_name": "IGMC, Shimla",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 63,
+      "name": "MD Social & Preventive Medicine",
+      "short_name": "SPM"
+    },
+    "quota": {
+      "id": 8056,
+      "name": "HP State Quota (In-Service)",
+      "short_name": "HP Govt Quota (In-Service)",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "HP State Quota"
+    },
+    "category": "GEN-GDO",
+    "counselling": {
+      "id": 12,
+      "name": "Himachal Pradesh - PG Medical",
+      "short_name": "HP PG"
+    },
+    "cr_2026_2": {
+      "value": "726(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 726,
+      "counselling_rank": 726,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    },
+    "fee_id": 640639,
+    "fee": "₹24,000*",
+    "stipend_year_1": "₹40,000*",
+    "bond_years": "2*",
+    "bond_penalty": "₹40,00,000*",
+    "beds": "1031",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886216,
+    "state": "Himachal Pradesh",
+    "institute": {
+      "id": 96,
+      "name": "Dr Rajendra Prasad Government Medical College, Tanda",
+      "short_name": "RPG, Tanda",
+      "logo_url": "",
+      "district": null
+    },
+    "course": {
+      "id": 32,
+      "name": "MD Anaesthesiology",
+      "short_name": "ANAESTHESIOLOGY"
+    },
+    "quota": {
+      "id": 56,
+      "name": "HP State Quota",
+      "short_name": "HP Govt Quota",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "HP State Quota"
+    },
+    "category": "ST",
+    "counselling": {
+      "id": 12,
+      "name": "Himachal Pradesh - PG Medical",
+      "short_name": "HP PG"
+    },
+    "cr_2026_2": {
+      "value": "656(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 656,
+      "counselling_rank": 656,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    },
+    "fee_id": 830901,
+    "fee": "₹24,000*",
+    "stipend_year_1": "₹40,000*",
+    "bond_years": "2*",
+    "bond_penalty": "₹40,00,000*",
+    "beds": "828",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886217,
+    "state": "Himachal Pradesh",
+    "institute": {
+      "id": 96,
+      "name": "Dr Rajendra Prasad Government Medical College, Tanda",
+      "short_name": "RPG, Tanda",
+      "logo_url": "",
+      "district": null
+    },
+    "course": {
+      "id": 42,
+      "name": "MD Dermatology, Venereology & Leprosy",
+      "short_name": "DERMATOLOGY"
+    },
+    "quota": {
+      "id": 56,
+      "name": "HP State Quota",
+      "short_name": "HP Govt Quota",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "HP State Quota"
+    },
+    "category": "GEN",
+    "counselling": {
+      "id": 12,
+      "name": "Himachal Pradesh - PG Medical",
+      "short_name": "HP PG"
+    },
+    "cr_2026_2": {
+      "value": "23(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 23,
+      "counselling_rank": 23,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    },
+    "fee_id": 830901,
+    "fee": "₹24,000*",
+    "stipend_year_1": "₹40,000*",
+    "bond_years": "2*",
+    "bond_penalty": "₹40,00,000*",
+    "beds": "828",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886218,
+    "state": "Himachal Pradesh",
+    "institute": {
+      "id": 96,
+      "name": "Dr Rajendra Prasad Government Medical College, Tanda",
+      "short_name": "RPG, Tanda",
+      "logo_url": "",
+      "district": null
+    },
+    "course": {
+      "id": 62,
+      "name": "MD Radio Diagnosis",
+      "short_name": "RADIO DIAGNOSIS"
+    },
+    "quota": {
+      "id": 56,
+      "name": "HP State Quota",
+      "short_name": "HP Govt Quota",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "HP State Quota"
+    },
+    "category": "GEN",
+    "counselling": {
+      "id": 12,
+      "name": "Himachal Pradesh - PG Medical",
+      "short_name": "HP PG"
+    },
+    "cr_2026_2": {
+      "value": "8(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 8,
+      "counselling_rank": 8,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    },
+    "fee_id": 830901,
+    "fee": "₹24,000*",
+    "stipend_year_1": "₹40,000*",
+    "bond_years": "2*",
+    "bond_penalty": "₹40,00,000*",
+    "beds": "828",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886219,
+    "state": "Himachal Pradesh",
+    "institute": {
+      "id": 96,
+      "name": "Dr Rajendra Prasad Government Medical College, Tanda",
+      "short_name": "RPG, Tanda",
+      "logo_url": "",
+      "district": null
+    },
+    "course": {
+      "id": 63,
+      "name": "MD Social & Preventive Medicine",
+      "short_name": "SPM"
+    },
+    "quota": {
+      "id": 8056,
+      "name": "HP State Quota (In-Service)",
+      "short_name": "HP Govt Quota (In-Service)",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "HP State Quota"
+    },
+    "category": "ST-GDO",
+    "counselling": {
+      "id": 12,
+      "name": "Himachal Pradesh - PG Medical",
+      "short_name": "HP PG"
+    },
+    "cr_2026_2": {
+      "value": "819(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 819,
+      "counselling_rank": 819,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    },
+    "fee_id": 1033488,
+    "fee": "₹24,000*",
+    "stipend_year_1": "₹40,000*",
+    "bond_years": "2*",
+    "bond_penalty": "₹40,00,000*",
+    "beds": "828",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886220,
+    "state": "Himachal Pradesh",
+    "institute": {
+      "id": 96,
+      "name": "Dr Rajendra Prasad Government Medical College, Tanda",
+      "short_name": "RPG, Tanda",
+      "logo_url": "",
+      "district": null
+    },
+    "course": {
+      "id": 68,
+      "name": "MS ENT",
+      "short_name": "ENT"
+    },
+    "quota": {
+      "id": 56,
+      "name": "HP State Quota",
+      "short_name": "HP Govt Quota",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "HP State Quota"
+    },
+    "category": "EWS",
+    "counselling": {
+      "id": 12,
+      "name": "Himachal Pradesh - PG Medical",
+      "short_name": "HP PG"
+    },
+    "cr_2026_2": {
+      "value": "373(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 373,
+      "counselling_rank": 373,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    },
+    "fee_id": 830901,
+    "fee": "₹24,000*",
+    "stipend_year_1": "₹40,000*",
+    "bond_years": "2*",
+    "bond_penalty": "₹40,00,000*",
+    "beds": "828",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886221,
+    "state": "Himachal Pradesh",
+    "institute": {
+      "id": 96,
+      "name": "Dr Rajendra Prasad Government Medical College, Tanda",
+      "short_name": "RPG, Tanda",
+      "logo_url": "",
+      "district": null
+    },
+    "course": {
+      "id": 70,
+      "name": "MS Obstetrics & Gynaecology",
+      "short_name": "OBG"
+    },
+    "quota": {
+      "id": 56,
+      "name": "HP State Quota",
+      "short_name": "HP Govt Quota",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "HP State Quota"
+    },
+    "category": "SC",
+    "counselling": {
+      "id": 12,
+      "name": "Himachal Pradesh - PG Medical",
+      "short_name": "HP PG"
+    },
+    "cr_2026_2": {
+      "value": "364(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 364,
+      "counselling_rank": 364,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    },
+    "fee_id": 830901,
+    "fee": "₹24,000*",
+    "stipend_year_1": "₹40,000*",
+    "bond_years": "2*",
+    "bond_penalty": "₹40,00,000*",
+    "beds": "828",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886222,
+    "state": "Himachal Pradesh",
+    "institute": {
+      "id": 96,
+      "name": "Dr Rajendra Prasad Government Medical College, Tanda",
+      "short_name": "RPG, Tanda",
+      "logo_url": "",
+      "district": null
+    },
+    "course": {
+      "id": 71,
+      "name": "MS Ophthalmology",
+      "short_name": "OPHTHALMOLOGY"
+    },
+    "quota": {
+      "id": 8056,
+      "name": "HP State Quota (In-Service)",
+      "short_name": "HP Govt Quota (In-Service)",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "HP State Quota"
+    },
+    "category": "ST-GDO",
+    "counselling": {
+      "id": 12,
+      "name": "Himachal Pradesh - PG Medical",
+      "short_name": "HP PG"
+    },
+    "cr_2026_2": {
+      "value": "592(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 592,
+      "counselling_rank": 592,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    },
+    "fee_id": 1033488,
+    "fee": "₹24,000*",
+    "stipend_year_1": "₹40,000*",
+    "bond_years": "2*",
+    "bond_penalty": "₹40,00,000*",
+    "beds": "828",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886223,
+    "state": "Himachal Pradesh",
+    "institute": {
+      "id": 656,
+      "name": "Dr Radhakrishnan Government Medical College, Hamirpur, Himachal Pradesh-177001",
+      "short_name": "Dr Radhakrishnan GMC, Hamirpur",
+      "logo_url": "",
+      "district": null
+    },
+    "course": {
+      "id": 86,
+      "name": "DNB General Surgery",
+      "short_name": "DNBGENERAL SURGERY"
+    },
+    "quota": {
+      "id": 238,
+      "name": "HP DNB Inservice Seats",
+      "short_name": "HP DNB Serv",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "HP DNB Inservice Seats"
+    },
+    "category": "SC-GDO",
+    "counselling": {
+      "id": 12,
+      "name": "Himachal Pradesh - PG Medical",
+      "short_name": "HP PG"
+    },
+    "cr_2026_2": {
+      "value": "779(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 779,
+      "counselling_rank": 779,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    },
+    "fee_id": 830894,
+    "fee": "₹1,25,000",
+    "stipend_year_1": "₹40,000",
+    "bond_years": "2*",
+    "bond_penalty": "₹40,00,000*",
+    "beds": "300",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886224,
+    "state": "Himachal Pradesh",
+    "institute": {
+      "id": 656,
+      "name": "Dr Radhakrishnan Government Medical College, Hamirpur, Himachal Pradesh-177001",
+      "short_name": "Dr Radhakrishnan GMC, Hamirpur",
+      "logo_url": "",
+      "district": null
+    },
+    "course": {
+      "id": 97,
+      "name": "DNB Paediatrics",
+      "short_name": "DNBPAEDIATRICS"
+    },
+    "quota": {
+      "id": 238,
+      "name": "HP DNB Inservice Seats",
+      "short_name": "HP DNB Serv",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "HP DNB Inservice Seats"
+    },
+    "category": "SC-GDO",
+    "counselling": {
+      "id": 12,
+      "name": "Himachal Pradesh - PG Medical",
+      "short_name": "HP PG"
+    },
+    "cr_2026_2": {
+      "value": "637(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 637,
+      "counselling_rank": 637,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    },
+    "fee_id": 830894,
+    "fee": "₹1,25,000",
+    "stipend_year_1": "₹40,000",
+    "bond_years": "2*",
+    "bond_penalty": "₹40,00,000*",
+    "beds": "300",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886225,
+    "state": "Himachal Pradesh",
+    "institute": {
+      "id": 1333,
+      "name": "Shri Lal Bahadur Shastri Government Medical College, Mandi",
+      "short_name": "LalBahShastri Govt Med, Mandi",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 46,
+      "name": "MD General Medicine",
+      "short_name": "GENERAL MEDICINE"
+    },
+    "quota": {
+      "id": 56,
+      "name": "HP State Quota",
+      "short_name": "HP Govt Quota",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "HP State Quota"
+    },
+    "category": "GEN",
+    "counselling": {
+      "id": 12,
+      "name": "Himachal Pradesh - PG Medical",
+      "short_name": "HP PG"
+    },
+    "cr_2026_2": {
+      "value": "34(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 34,
+      "counselling_rank": 34,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    },
+    "fee_id": 830919,
+    "fee": "₹24,000*",
+    "stipend_year_1": "₹40,000*",
+    "bond_years": "2*",
+    "bond_penalty": "₹40,00,000*",
+    "beds": "500",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886226,
+    "state": "Himachal Pradesh",
+    "institute": {
+      "id": 1333,
+      "name": "Shri Lal Bahadur Shastri Government Medical College, Mandi",
+      "short_name": "LalBahShastri Govt Med, Mandi",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 60,
+      "name": "MD Psychiatry",
+      "short_name": "PSYCHIATRY"
+    },
+    "quota": {
+      "id": 8056,
+      "name": "HP State Quota (In-Service)",
+      "short_name": "HP Govt Quota (In-Service)",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "HP State Quota"
+    },
+    "category": "SC-GDO",
+    "counselling": {
+      "id": 12,
+      "name": "Himachal Pradesh - PG Medical",
+      "short_name": "HP PG"
+    },
+    "cr_2026_2": {
+      "value": "582(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 582,
+      "counselling_rank": 582,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    },
+    "fee_id": 830918,
+    "fee": "₹24,000*",
+    "stipend_year_1": "₹40,000*",
+    "bond_years": "2*",
+    "bond_penalty": "₹40,00,000*",
+    "beds": "500",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886227,
+    "state": "Himachal Pradesh",
+    "institute": {
+      "id": 1333,
+      "name": "Shri Lal Bahadur Shastri Government Medical College, Mandi",
+      "short_name": "LalBahShastri Govt Med, Mandi",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 61,
+      "name": "MD Radiation Oncology",
+      "short_name": "RADIATION ONCOLOGY"
+    },
+    "quota": {
+      "id": 8056,
+      "name": "HP State Quota (In-Service)",
+      "short_name": "HP Govt Quota (In-Service)",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "HP State Quota"
+    },
+    "category": "GEN-GDO",
+    "counselling": {
+      "id": 12,
+      "name": "Himachal Pradesh - PG Medical",
+      "short_name": "HP PG"
+    },
+    "cr_2026_2": {
+      "value": "506(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 506,
+      "counselling_rank": 506,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    },
+    "fee_id": 830918,
+    "fee": "₹24,000*",
+    "stipend_year_1": "₹40,000*",
+    "bond_years": "2*",
+    "bond_penalty": "₹40,00,000*",
+    "beds": "500",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886228,
+    "state": "Himachal Pradesh",
+    "institute": {
+      "id": 1333,
+      "name": "Shri Lal Bahadur Shastri Government Medical College, Mandi",
+      "short_name": "LalBahShastri Govt Med, Mandi",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 63,
+      "name": "MD Social & Preventive Medicine",
+      "short_name": "SPM"
+    },
+    "quota": {
+      "id": 8056,
+      "name": "HP State Quota (In-Service)",
+      "short_name": "HP Govt Quota (In-Service)",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "HP State Quota"
+    },
+    "category": "GEN-GDO",
+    "counselling": {
+      "id": 12,
+      "name": "Himachal Pradesh - PG Medical",
+      "short_name": "HP PG"
+    },
+    "cr_2026_2": {
+      "value": "679(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 679,
+      "counselling_rank": 679,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    },
+    "fee_id": 830918,
+    "fee": "₹24,000*",
+    "stipend_year_1": "₹40,000*",
+    "bond_years": "2*",
+    "bond_penalty": "₹40,00,000*",
+    "beds": "500",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886229,
+    "state": "Himachal Pradesh",
+    "institute": {
+      "id": 1333,
+      "name": "Shri Lal Bahadur Shastri Government Medical College, Mandi",
+      "short_name": "LalBahShastri Govt Med, Mandi",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 69,
+      "name": "MS General Surgery",
+      "short_name": "GENERAL SURGERY"
+    },
+    "quota": {
+      "id": 8056,
+      "name": "HP State Quota (In-Service)",
+      "short_name": "HP Govt Quota (In-Service)",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "HP State Quota"
+    },
+    "category": "SC-GDO",
+    "counselling": {
+      "id": 12,
+      "name": "Himachal Pradesh - PG Medical",
+      "short_name": "HP PG"
+    },
+    "cr_2026_2": {
+      "value": "605(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 605,
+      "counselling_rank": 605,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    },
+    "fee_id": 830918,
+    "fee": "₹24,000*",
+    "stipend_year_1": "₹40,000*",
+    "bond_years": "2*",
+    "bond_penalty": "₹40,00,000*",
+    "beds": "500",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886230,
+    "state": "Himachal Pradesh",
+    "institute": {
+      "id": 6119,
+      "name": "Dr Radhakrishnan Government Medical College, Hamirpur",
+      "short_name": "Govt Med Coll, Hamirpur",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 55,
+      "name": "MD Pathology",
+      "short_name": "PATHOLOGY"
+    },
+    "quota": {
+      "id": 56,
+      "name": "HP State Quota",
+      "short_name": "HP Govt Quota",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "HP State Quota"
+    },
+    "category": "SC",
+    "counselling": {
+      "id": 12,
+      "name": "Himachal Pradesh - PG Medical",
+      "short_name": "HP PG"
+    },
+    "cr_2026_2": {
+      "value": "500(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 500,
+      "counselling_rank": 500,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    },
+    "fee_id": 640626,
+    "fee": "₹24,000*",
+    "stipend_year_1": "₹40,000*",
+    "bond_years": "2*",
+    "bond_penalty": "₹40,00,000*",
+    "beds": "630",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886231,
+    "state": "Himachal Pradesh",
+    "institute": {
+      "id": 6119,
+      "name": "Dr Radhakrishnan Government Medical College, Hamirpur",
+      "short_name": "Govt Med Coll, Hamirpur",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 57,
+      "name": "MD Pharmacology",
+      "short_name": "PHARMACOLOGY"
+    },
+    "quota": {
+      "id": 56,
+      "name": "HP State Quota",
+      "short_name": "HP Govt Quota",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "HP State Quota"
+    },
+    "category": "GEN",
+    "counselling": {
+      "id": 12,
+      "name": "Himachal Pradesh - PG Medical",
+      "short_name": "HP PG"
+    },
+    "cr_2026_2": {
+      "value": "748(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 748,
+      "counselling_rank": 748,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    },
+    "fee_id": 640626,
+    "fee": "₹24,000*",
+    "stipend_year_1": "₹40,000*",
+    "bond_years": "2*",
+    "bond_penalty": "₹40,00,000*",
+    "beds": "630",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886232,
+    "state": "Himachal Pradesh",
+    "institute": {
+      "id": 6119,
+      "name": "Dr Radhakrishnan Government Medical College, Hamirpur",
+      "short_name": "Govt Med Coll, Hamirpur",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 61,
+      "name": "MD Radiation Oncology",
+      "short_name": "RADIATION ONCOLOGY"
+    },
+    "quota": {
+      "id": 8056,
+      "name": "HP State Quota (In-Service)",
+      "short_name": "HP Govt Quota (In-Service)",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "HP State Quota"
+    },
+    "category": "GEN-GDO",
+    "counselling": {
+      "id": 12,
+      "name": "Himachal Pradesh - PG Medical",
+      "short_name": "HP PG"
+    },
+    "cr_2026_2": {
+      "value": "504(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 504,
+      "counselling_rank": 504,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    },
+    "fee_id": 640626,
+    "fee": "₹24,000*",
+    "stipend_year_1": "₹40,000*",
+    "bond_years": "2*",
+    "bond_penalty": "₹40,00,000*",
+    "beds": "630",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886233,
+    "state": "Himachal Pradesh",
+    "institute": {
+      "id": 6119,
+      "name": "Dr Radhakrishnan Government Medical College, Hamirpur",
+      "short_name": "Govt Med Coll, Hamirpur",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 68,
+      "name": "MS ENT",
+      "short_name": "ENT"
+    },
+    "quota": {
+      "id": 8056,
+      "name": "HP State Quota (In-Service)",
+      "short_name": "HP Govt Quota (In-Service)",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "HP State Quota"
+    },
+    "category": "GEN-GDO",
+    "counselling": {
+      "id": 12,
+      "name": "Himachal Pradesh - PG Medical",
+      "short_name": "HP PG"
+    },
+    "cr_2026_2": {
+      "value": "552(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 552,
+      "counselling_rank": 552,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    },
+    "fee_id": 640626,
+    "fee": "₹24,000*",
+    "stipend_year_1": "₹40,000*",
+    "bond_years": "2*",
+    "bond_penalty": "₹40,00,000*",
+    "beds": "630",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886234,
+    "state": "Himachal Pradesh",
+    "institute": {
+      "id": 6119,
+      "name": "Dr Radhakrishnan Government Medical College, Hamirpur",
+      "short_name": "Govt Med Coll, Hamirpur",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 70,
+      "name": "MS Obstetrics & Gynaecology",
+      "short_name": "OBG"
+    },
+    "quota": {
+      "id": 56,
+      "name": "HP State Quota",
+      "short_name": "HP Govt Quota",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "HP State Quota"
+    },
+    "category": "EWS",
+    "counselling": {
+      "id": 12,
+      "name": "Himachal Pradesh - PG Medical",
+      "short_name": "HP PG"
+    },
+    "cr_2026_2": {
+      "value": "212(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 212,
+      "counselling_rank": 212,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    },
+    "fee_id": 640626,
+    "fee": "₹24,000*",
+    "stipend_year_1": "₹40,000*",
+    "bond_years": "2*",
+    "bond_penalty": "₹40,00,000*",
+    "beds": "630",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886235,
+    "state": "Himachal Pradesh",
+    "institute": {
+      "id": 6119,
+      "name": "Dr Radhakrishnan Government Medical College, Hamirpur",
+      "short_name": "Govt Med Coll, Hamirpur",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 70,
+      "name": "MS Obstetrics & Gynaecology",
+      "short_name": "OBG"
+    },
+    "quota": {
+      "id": 56,
+      "name": "HP State Quota",
+      "short_name": "HP Govt Quota",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "HP State Quota"
+    },
+    "category": "SC",
+    "counselling": {
+      "id": 12,
+      "name": "Himachal Pradesh - PG Medical",
+      "short_name": "HP PG"
+    },
+    "cr_2026_2": {
+      "value": "287(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 287,
+      "counselling_rank": 287,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    },
+    "fee_id": 640626,
+    "fee": "₹24,000*",
+    "stipend_year_1": "₹40,000*",
+    "bond_years": "2*",
+    "bond_penalty": "₹40,00,000*",
+    "beds": "630",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886236,
+    "state": "Himachal Pradesh",
+    "institute": {
+      "id": 6119,
+      "name": "Dr Radhakrishnan Government Medical College, Hamirpur",
+      "short_name": "Govt Med Coll, Hamirpur",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 72,
+      "name": "MS Orthopaedics",
+      "short_name": "ORTHOPAEDICS"
+    },
+    "quota": {
+      "id": 8056,
+      "name": "HP State Quota (In-Service)",
+      "short_name": "HP Govt Quota (In-Service)",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "HP State Quota"
+    },
+    "category": "GEN-GDO",
+    "counselling": {
+      "id": 12,
+      "name": "Himachal Pradesh - PG Medical",
+      "short_name": "HP PG"
+    },
+    "cr_2026_2": {
+      "value": "542(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 542,
+      "counselling_rank": 542,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    },
+    "fee_id": 640626,
+    "fee": "₹24,000*",
+    "stipend_year_1": "₹40,000*",
+    "bond_years": "2*",
+    "bond_penalty": "₹40,00,000*",
+    "beds": "630",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886237,
+    "state": "Himachal Pradesh",
+    "institute": {
+      "id": 6119,
+      "name": "Dr Radhakrishnan Government Medical College, Hamirpur",
+      "short_name": "Govt Med Coll, Hamirpur",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 72,
+      "name": "MS Orthopaedics",
+      "short_name": "ORTHOPAEDICS"
+    },
+    "quota": {
+      "id": 8056,
+      "name": "HP State Quota (In-Service)",
+      "short_name": "HP Govt Quota (In-Service)",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "HP State Quota"
+    },
+    "category": "ST-GDO",
+    "counselling": {
+      "id": 12,
+      "name": "Himachal Pradesh - PG Medical",
+      "short_name": "HP PG"
+    },
+    "cr_2026_2": {
+      "value": "670(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 670,
+      "counselling_rank": 670,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    },
+    "fee_id": 640626,
+    "fee": "₹24,000*",
+    "stipend_year_1": "₹40,000*",
+    "bond_years": "2*",
+    "bond_penalty": "₹40,00,000*",
+    "beds": "630",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886238,
+    "state": "Himachal Pradesh",
+    "institute": {
+      "id": 6120,
+      "name": "Pt Jawahar Lal Nehru Government Medical College, Chamba",
+      "short_name": "Govt Med Coll, Chamba",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 72,
+      "name": "MS Orthopaedics",
+      "short_name": "ORTHOPAEDICS"
+    },
+    "quota": {
+      "id": 8056,
+      "name": "HP State Quota (In-Service)",
+      "short_name": "HP Govt Quota (In-Service)",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "HP State Quota"
+    },
+    "category": "SC-GDO",
+    "counselling": {
+      "id": 12,
+      "name": "Himachal Pradesh - PG Medical",
+      "short_name": "HP PG"
+    },
+    "cr_2026_2": {
+      "value": "635(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 635,
+      "counselling_rank": 635,
+      "ai_rank": null,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    },
+    "fee_id": 830913,
+    "fee": "₹24,000*",
+    "stipend_year_1": "₹40,000*",
+    "bond_years": "2*",
+    "bond_penalty": "₹40,00,000*",
+    "beds": "380",
     "choice_list_count": 0
   }
 ]

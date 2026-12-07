@@ -79,7 +79,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "1390",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "7(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 7,
+      "counselling_rank": 7,
+      "ai_rank": 4386,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 494378,
@@ -210,7 +221,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "550",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "12(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 12,
+      "counselling_rank": 12,
+      "ai_rank": 5828,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 494623,
@@ -292,7 +314,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "785",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "16(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 16,
+      "counselling_rank": 16,
+      "ai_rank": 6233,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 521746,
@@ -483,7 +516,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "1390",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "8(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 8,
+      "counselling_rank": 8,
+      "ai_rank": 4780,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 522554,
@@ -636,7 +680,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "1390",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "51(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 51,
+      "counselling_rank": 51,
+      "ai_rank": 11603,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 494414,
@@ -685,7 +740,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "550",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "57(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 57,
+      "counselling_rank": 57,
+      "ai_rank": 12780,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 522583,
@@ -887,7 +953,18 @@
     "bond_years": "1",
     "bond_penalty": "₹10,00,000",
     "beds": "1103",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "117(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 117,
+      "counselling_rank": 117,
+      "ai_rank": 20000,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 498544,
@@ -980,7 +1057,18 @@
     "bond_years": "1",
     "bond_penalty": "₹25,00,000",
     "beds": "466",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "52(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 52,
+      "counselling_rank": 52,
+      "ai_rank": 11753,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 494577,
@@ -1040,7 +1128,18 @@
     "bond_years": "1",
     "bond_penalty": "₹10,00,000",
     "beds": "1103",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "53(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 53,
+      "counselling_rank": 53,
+      "ai_rank": 11932,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 522579,
@@ -1324,7 +1423,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "1390",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "94(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 94,
+      "counselling_rank": 94,
+      "ai_rank": 17640,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 521799,
@@ -1444,7 +1554,18 @@
     "bond_years": "1",
     "bond_penalty": "₹25,00,000",
     "beds": "466",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "29(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 29,
+      "counselling_rank": 29,
+      "ai_rank": 7465,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 522547,
@@ -1624,7 +1745,18 @@
     "bond_years": "1",
     "bond_penalty": "₹10,00,000",
     "beds": "1103",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "95(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 95,
+      "counselling_rank": 95,
+      "ai_rank": 17653,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 523367,
@@ -1913,7 +2045,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "550",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "90(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 90,
+      "counselling_rank": 90,
+      "ai_rank": 31913,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 494346,
@@ -2006,7 +2149,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "1390",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "142(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 142,
+      "counselling_rank": 142,
+      "ai_rank": 74287,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 494377,
@@ -2175,7 +2329,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "650",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "96(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 96,
+      "counselling_rank": 96,
+      "ai_rank": 17658,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 494352,
@@ -2246,7 +2411,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "1390",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "148(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 148,
+      "counselling_rank": 148,
+      "ai_rank": 23991,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 522460,
@@ -2699,7 +2875,18 @@
     "bond_years": "1",
     "bond_penalty": "₹25,00,000",
     "beds": "466",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "125(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 125,
+      "counselling_rank": 125,
+      "ai_rank": 21662,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 494672,
@@ -2748,7 +2935,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "550",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "106(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 106,
+      "counselling_rank": 106,
+      "ai_rank": 18594,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 498532,
@@ -2879,7 +3077,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "650",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "85(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 85,
+      "counselling_rank": 85,
+      "ai_rank": 65330,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 494767,
@@ -2972,7 +3181,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "785",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "91(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 91,
+      "counselling_rank": 91,
+      "ai_rank": 17268,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 521699,
@@ -3092,7 +3312,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "550",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "100(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 100,
+      "counselling_rank": 100,
+      "ai_rank": 18123,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 522581,
@@ -3152,7 +3383,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "430",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "143(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 143,
+      "counselling_rank": 143,
+      "ai_rank": 23555,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 494375,
@@ -3212,7 +3454,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "1390",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "37(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 37,
+      "counselling_rank": 37,
+      "ai_rank": 8858,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 521813,
@@ -3414,7 +3667,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "1390",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "171(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 171,
+      "counselling_rank": 171,
+      "ai_rank": 27571,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 494458,
@@ -3474,7 +3738,18 @@
     "bond_years": "1",
     "bond_penalty": "₹10,00,000",
     "beds": "1103",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "334(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 334,
+      "counselling_rank": 334,
+      "ai_rank": 45641,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 522449,
@@ -3594,7 +3869,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "550",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "180(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 180,
+      "counselling_rank": 180,
+      "ai_rank": 65296,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 494714,
@@ -3834,7 +4120,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "1390",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "251(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 251,
+      "counselling_rank": 251,
+      "ai_rank": 36312,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 494488,
@@ -3894,7 +4191,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "650",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "157(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 157,
+      "counselling_rank": 157,
+      "ai_rank": 25961,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 494425,
@@ -4140,7 +4448,18 @@
     "bond_years": "1",
     "bond_penalty": "₹10,00,000",
     "beds": "1103",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "501(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 501,
+      "counselling_rank": 501,
+      "ai_rank": 70082,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 521730,
@@ -4402,7 +4721,18 @@
     "bond_years": "1",
     "bond_penalty": "₹10,00,000",
     "beds": "1103",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "388(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 388,
+      "counselling_rank": 388,
+      "ai_rank": 52575,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 494350,
@@ -4626,7 +4956,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "1390",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "114(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 114,
+      "counselling_rank": 114,
+      "ai_rank": 19681,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 498550,
@@ -4708,7 +5049,18 @@
     "bond_years": "1",
     "bond_penalty": "₹25,00,000",
     "beds": "466",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "327(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 327,
+      "counselling_rank": 327,
+      "ai_rank": 45016,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 494424,
@@ -5527,7 +5879,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "1390",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "373(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 373,
+      "counselling_rank": 373,
+      "ai_rank": 50457,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 498557,
@@ -5598,7 +5961,18 @@
     "bond_years": "1",
     "bond_penalty": "₹25,00,000",
     "beds": "466",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "352(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 352,
+      "counselling_rank": 352,
+      "ai_rank": 47271,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 521808,
@@ -5751,7 +6125,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "550",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "235(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 235,
+      "counselling_rank": 235,
+      "ai_rank": 34169,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 494621,
@@ -5844,7 +6229,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "785",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "161(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 161,
+      "counselling_rank": 161,
+      "ai_rank": 77187,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 522539,
@@ -6095,7 +6491,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "550",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "279(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 279,
+      "counselling_rank": 279,
+      "ai_rank": 40991,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 494360,
@@ -6488,7 +6895,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "650",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "357(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 357,
+      "counselling_rank": 357,
+      "ai_rank": 47557,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 494361,
@@ -6799,7 +7217,18 @@
     "bond_years": "1",
     "bond_penalty": "₹10,00,000",
     "beds": "1103",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "367(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 367,
+      "counselling_rank": 367,
+      "ai_rank": 49599,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 521809,
@@ -6979,7 +7408,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "550",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "311(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 311,
+      "counselling_rank": 311,
+      "ai_rank": 43898,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 522455,
@@ -7448,7 +7888,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "650",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "479(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 479,
+      "counselling_rank": 479,
+      "ai_rank": 84081,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 494427,
@@ -7590,7 +8041,18 @@
     "bond_years": "1*",
     "bond_penalty": "₹25,00,000*",
     "beds": "750",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "424(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 424,
+      "counselling_rank": 424,
+      "ai_rank": 56995,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 498498,
@@ -8016,7 +8478,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "650",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "495(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 495,
+      "counselling_rank": 495,
+      "ai_rank": 68941,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 494467,
@@ -8147,7 +8620,18 @@
     "bond_years": "1",
     "bond_penalty": "₹25,00,000",
     "beds": "466",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "487(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 487,
+      "counselling_rank": 487,
+      "ai_rank": 67125,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 522563,
@@ -8589,7 +9073,18 @@
     "bond_years": "1",
     "bond_penalty": "₹25,00,000",
     "beds": "466",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "444(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 444,
+      "counselling_rank": 444,
+      "ai_rank": 60118,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 494654,
@@ -8900,7 +9395,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "650",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "467(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 467,
+      "counselling_rank": 467,
+      "ai_rank": 63897,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 522566,
@@ -8971,7 +9477,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "650",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "392(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 392,
+      "counselling_rank": 392,
+      "ai_rank": 53076,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 498503,
@@ -9801,7 +10318,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "550",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "455(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 455,
+      "counselling_rank": 455,
+      "ai_rank": 61639,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 494470,
@@ -9872,7 +10400,18 @@
     "bond_years": "1",
     "bond_penalty": "₹10,00,000",
     "beds": "1103",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "773(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 773,
+      "counselling_rank": 773,
+      "ai_rank": 142967,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 523378,
@@ -9981,7 +10520,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "785",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "520(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 520,
+      "counselling_rank": 520,
+      "ai_rank": 73774,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 494614,
@@ -10134,7 +10684,18 @@
     "bond_years": "1*",
     "bond_penalty": "₹25,00,000*",
     "beds": "750",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "355(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 355,
+      "counselling_rank": 355,
+      "ai_rank": 47402,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 523377,
@@ -10183,7 +10744,18 @@
     "bond_years": "1",
     "bond_penalty": "₹25,00,000",
     "beds": "466",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "522(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 522,
+      "counselling_rank": 522,
+      "ai_rank": 73874,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 523351,
@@ -10232,7 +10804,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "550",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "702(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 702,
+      "counselling_rank": 702,
+      "ai_rank": 114406,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 521822,
@@ -10472,7 +11055,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "650",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "499(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 499,
+      "counselling_rank": 499,
+      "ai_rank": 69995,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 494750,
@@ -11291,7 +11885,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "1390",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "528(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 528,
+      "counselling_rank": 528,
+      "ai_rank": 74454,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 505236,
@@ -11695,7 +12300,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "785",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "564(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 564,
+      "counselling_rank": 564,
+      "ai_rank": 81327,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 498483,
@@ -12137,7 +12753,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "550",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "554(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 554,
+      "counselling_rank": 554,
+      "ai_rank": 78791,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 523354,
@@ -12644,7 +13271,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "1390",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "630(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 630,
+      "counselling_rank": 630,
+      "ai_rank": 93056,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 522550,
@@ -13381,7 +14019,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "550",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "645(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 645,
+      "counselling_rank": 645,
+      "ai_rank": 100166,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 494523,
@@ -14112,7 +14761,18 @@
     "bond_years": "1",
     "bond_penalty": "₹10,00,000",
     "beds": "1103",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "743(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 743,
+      "counselling_rank": 743,
+      "ai_rank": 130199,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 494747,
@@ -14532,7 +15192,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "1390",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "791(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 791,
+      "counselling_rank": 791,
+      "ai_rank": 158082,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 494585,
@@ -15645,7 +16316,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "1390",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "511(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 511,
+      "counselling_rank": 511,
+      "ai_rank": 71407,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 494673,
@@ -16065,7 +16747,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "1390",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "659(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 659,
+      "counselling_rank": 659,
+      "ai_rank": 104062,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 523348,
@@ -18033,7 +18726,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "650",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "792(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 792,
+      "counselling_rank": 792,
+      "ai_rank": 158836,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 494761,
@@ -18529,7 +19233,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "1390",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "1(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 1,
+      "counselling_rank": 1,
+      "ai_rank": 2265,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 525625,
@@ -18938,7 +19653,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "650",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "18(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 18,
+      "counselling_rank": 18,
+      "ai_rank": 6306,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 525293,
@@ -19058,7 +19784,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "1390",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "48(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 48,
+      "counselling_rank": 48,
+      "ai_rank": 11484,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 525292,
@@ -19156,7 +19893,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "550",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "42(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 42,
+      "counselling_rank": 42,
+      "ai_rank": 9574,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 503335,
@@ -19903,7 +20651,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "650",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "133(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 133,
+      "counselling_rank": 133,
+      "ai_rank": 22441,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 498513,
@@ -19985,7 +20744,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "650",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "92(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 92,
+      "counselling_rank": 92,
+      "ai_rank": 17406,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 521726,
@@ -20252,7 +21022,18 @@
     "bond_years": "1",
     "bond_penalty": "₹25,00,000",
     "beds": "466",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "172(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 172,
+      "counselling_rank": 172,
+      "ai_rank": 27818,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 494376,
@@ -20514,7 +21295,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "785",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "139(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 139,
+      "counselling_rank": 139,
+      "ai_rank": 22862,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 521728,
@@ -20672,7 +21464,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "1390",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "138(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 138,
+      "counselling_rank": 138,
+      "ai_rank": 22858,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 494461,
@@ -21026,7 +21829,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "1390",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "175(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 175,
+      "counselling_rank": 175,
+      "ai_rank": 28437,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 503333,
@@ -21195,7 +22009,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "1390",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "332(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 332,
+      "counselling_rank": 332,
+      "ai_rank": 45330,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 494490,
@@ -21255,7 +22080,18 @@
     "bond_years": "1*",
     "bond_penalty": "₹25,00,000*",
     "beds": "750",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "566(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 566,
+      "counselling_rank": 566,
+      "ai_rank": 81697,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 521734,
@@ -21413,7 +22249,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "550",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "320(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 320,
+      "counselling_rank": 320,
+      "ai_rank": 44536,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 494403,
@@ -21484,7 +22331,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "1390",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "411(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 411,
+      "counselling_rank": 411,
+      "ai_rank": 55847,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 494642,
@@ -21544,7 +22402,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "1390",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "182(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 182,
+      "counselling_rank": 182,
+      "ai_rank": 29025,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 522580,
@@ -21724,7 +22593,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "650",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "513(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 513,
+      "counselling_rank": 513,
+      "ai_rank": 72236,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 522565,
@@ -21986,7 +22866,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "1390",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "473(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 473,
+      "counselling_rank": 473,
+      "ai_rank": 64299,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 521735,
@@ -22460,7 +23351,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "550",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "712(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 712,
+      "counselling_rank": 712,
+      "ai_rank": 118760,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 522541,
@@ -23522,7 +24424,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "1390",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "9(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 9,
+      "counselling_rank": 9,
+      "ai_rank": 5091,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 494396,
@@ -23991,7 +24904,18 @@
     "bond_years": "1",
     "bond_penalty": "₹25,00,000",
     "beds": "466",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "215(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 215,
+      "counselling_rank": 215,
+      "ai_rank": 32200,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 498533,
@@ -24051,7 +24975,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "785",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "82(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 82,
+      "counselling_rank": 82,
+      "ai_rank": 15834,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 494549,
@@ -24171,7 +25106,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "1390",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "72(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 72,
+      "counselling_rank": 72,
+      "ai_rank": 14699,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 494494,
@@ -24438,7 +25384,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "785",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "49(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 49,
+      "counselling_rank": 49,
+      "ai_rank": 11511,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 498511,
@@ -24896,7 +25853,18 @@
     "bond_years": "1*",
     "bond_penalty": "₹25,00,000*",
     "beds": "750",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "433(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 433,
+      "counselling_rank": 433,
+      "ai_rank": 57778,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 494676,
@@ -25114,7 +26082,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "550",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "241(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 241,
+      "counselling_rank": 241,
+      "ai_rank": 86752,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 503341,
@@ -25283,7 +26262,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "785",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "207(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 207,
+      "counselling_rank": 207,
+      "ai_rank": 31065,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 498494,
@@ -25403,7 +26393,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "650",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "200(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 200,
+      "counselling_rank": 200,
+      "ai_rank": 30211,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 494535,
@@ -25534,7 +26535,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "1390",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "122(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 122,
+      "counselling_rank": 122,
+      "ai_rank": 20972,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 498512,
@@ -25676,7 +26688,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "650",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "264(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 264,
+      "counselling_rank": 264,
+      "ai_rank": 38795,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 494487,
@@ -25818,7 +26841,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "550",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "204(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 204,
+      "counselling_rank": 204,
+      "ai_rank": 30562,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 498555,
@@ -26467,7 +27501,18 @@
     "bond_years": "1",
     "bond_penalty": "₹25,00,000",
     "beds": "466",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "420(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 420,
+      "counselling_rank": 420,
+      "ai_rank": 56487,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 494517,
@@ -27274,7 +28319,18 @@
     "bond_years": "1*",
     "bond_penalty": "₹25,00,000*",
     "beds": "750",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "525(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 525,
+      "counselling_rank": 525,
+      "ai_rank": 74148,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 494766,
@@ -27808,7 +28864,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "1390",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "711(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 711,
+      "counselling_rank": 711,
+      "ai_rank": 118639,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 494590,
@@ -27857,7 +28924,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "650",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "739(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 739,
+      "counselling_rank": 739,
+      "ai_rank": 128272,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 498553,
@@ -28609,7 +29687,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "550",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "724(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 724,
+      "counselling_rank": 724,
+      "ai_rank": 122322,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 494465,
@@ -29470,7 +30559,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "550",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "706(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 706,
+      "counselling_rank": 706,
+      "ai_rank": 116215,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 495466,
@@ -32367,7 +33467,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "1390",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "129(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 129,
+      "counselling_rank": 129,
+      "ai_rank": 21956,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 883205,
@@ -32481,7 +33592,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "1390",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "134(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 134,
+      "counselling_rank": 134,
+      "ai_rank": 22712,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 883208,
@@ -32595,7 +33717,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "1390",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "698(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 698,
+      "counselling_rank": 698,
+      "ai_rank": 113634,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 883211,
@@ -32861,7 +33994,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "1390",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "14(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 14,
+      "counselling_rank": 14,
+      "ai_rank": 5977,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 883218,
@@ -32899,7 +34043,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "1390",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "475(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 475,
+      "counselling_rank": 475,
+      "ai_rank": 64888,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 883219,
@@ -32975,7 +34130,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "550",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "766(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 766,
+      "counselling_rank": 766,
+      "ai_rank": 139731,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 883221,
@@ -33013,7 +34179,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "550",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "793(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 793,
+      "counselling_rank": 793,
+      "ai_rank": 159729,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 883222,
@@ -33089,7 +34266,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "550",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "779(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 779,
+      "counselling_rank": 779,
+      "ai_rank": 148912,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 883224,
@@ -33317,7 +34505,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "550",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "120(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 120,
+      "counselling_rank": 120,
+      "ai_rank": 20740,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 883230,
@@ -33545,7 +34744,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "650",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "671(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 671,
+      "counselling_rank": 671,
+      "ai_rank": 108542,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 883236,
@@ -33621,7 +34831,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "785",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "497(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 497,
+      "counselling_rank": 497,
+      "ai_rank": 104564,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 883238,
@@ -33659,7 +34880,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "785",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "470(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 470,
+      "counselling_rank": 470,
+      "ai_rank": 64179,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 883239,
@@ -33849,7 +35081,18 @@
     "bond_years": "1",
     "bond_penalty": "₹10,00,000",
     "beds": "1103",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "541(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 541,
+      "counselling_rank": 541,
+      "ai_rank": 76857,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 883244,
@@ -33963,7 +35206,18 @@
     "bond_years": "1",
     "bond_penalty": "₹10,00,000",
     "beds": "1103",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "407(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 407,
+      "counselling_rank": 407,
+      "ai_rank": 55005,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 883247,
@@ -34875,7 +36129,18 @@
     "bond_years": "1",
     "bond_penalty": "₹10,00,000",
     "beds": "1103",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "338(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 338,
+      "counselling_rank": 338,
+      "ai_rank": 45844,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 883271,
@@ -35103,7 +36368,18 @@
     "bond_years": "1",
     "bond_penalty": "₹10,00,000",
     "beds": "1103",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "584(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 584,
+      "counselling_rank": 584,
+      "ai_rank": 131071,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 883277,
@@ -35141,7 +36417,18 @@
     "bond_years": "1",
     "bond_penalty": "₹10,00,000",
     "beds": "1103",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "517(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 517,
+      "counselling_rank": 517,
+      "ai_rank": 73055,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 883278,
@@ -35331,7 +36618,18 @@
     "bond_years": "1",
     "bond_penalty": "₹10,00,000",
     "beds": "1103",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "406(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 406,
+      "counselling_rank": 406,
+      "ai_rank": 54908,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 883283,
@@ -35407,7 +36705,18 @@
     "bond_years": "1",
     "bond_penalty": "₹10,00,000",
     "beds": "1103",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "386(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 386,
+      "counselling_rank": 386,
+      "ai_rank": 52302,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 883285,
@@ -35711,7 +37020,18 @@
     "bond_years": "1",
     "bond_penalty": "₹10,00,000",
     "beds": "1103",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "548(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 548,
+      "counselling_rank": 548,
+      "ai_rank": 77877,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 883293,
@@ -35901,7 +37221,18 @@
     "bond_years": "1",
     "bond_penalty": "₹10,00,000",
     "beds": "1103",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "708(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 708,
+      "counselling_rank": 708,
+      "ai_rank": 116423,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 883298,
@@ -36205,7 +37536,18 @@
     "bond_years": "1",
     "bond_penalty": "₹10,00,000",
     "beds": "1103",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "309(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 309,
+      "counselling_rank": 309,
+      "ai_rank": 43814,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 883306,
@@ -36281,7 +37623,18 @@
     "bond_years": "1",
     "bond_penalty": "₹10,00,000",
     "beds": "1103",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "628(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 628,
+      "counselling_rank": 628,
+      "ai_rank": 92868,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 883308,
@@ -36357,7 +37710,18 @@
     "bond_years": "1",
     "bond_penalty": "₹10,00,000",
     "beds": "1103",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "73(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 73,
+      "counselling_rank": 73,
+      "ai_rank": 14724,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 883310,
@@ -36585,7 +37949,18 @@
     "bond_years": "1",
     "bond_penalty": "₹10,00,000",
     "beds": "1103",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "770(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 770,
+      "counselling_rank": 770,
+      "ai_rank": 141562,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 883316,
@@ -36851,7 +38226,18 @@
     "bond_years": "1*",
     "bond_penalty": "₹25,00,000*",
     "beds": "750",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "429(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 429,
+      "counselling_rank": 429,
+      "ai_rank": 57446,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 883323,
@@ -37269,7 +38655,18 @@
     "bond_years": "1*",
     "bond_penalty": "₹25,00,000*",
     "beds": "750",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "345(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 345,
+      "counselling_rank": 345,
+      "ai_rank": 46605,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 883334,
@@ -37307,7 +38704,18 @@
     "bond_years": "1*",
     "bond_penalty": "₹25,00,000*",
     "beds": "750",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "124(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 124,
+      "counselling_rank": 124,
+      "ai_rank": 21244,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 883335,
@@ -37345,7 +38753,18 @@
     "bond_years": "1*",
     "bond_penalty": "₹25,00,000*",
     "beds": "750",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "400(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 400,
+      "counselling_rank": 400,
+      "ai_rank": 53992,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 883336,
@@ -37535,7 +38954,18 @@
     "bond_years": "1*",
     "bond_penalty": "₹25,00,000*",
     "beds": "750",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "389(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 389,
+      "counselling_rank": 389,
+      "ai_rank": 52624,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 883341,
@@ -37611,7 +39041,18 @@
     "bond_years": "1*",
     "bond_penalty": "₹25,00,000*",
     "beds": "750",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "518(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 518,
+      "counselling_rank": 518,
+      "ai_rank": 73086,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 883343,
@@ -37801,7 +39242,18 @@
     "bond_years": "1*",
     "bond_penalty": "₹25,00,000*",
     "beds": "750",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "672(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 672,
+      "counselling_rank": 672,
+      "ai_rank": 108873,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 883348,
@@ -37991,7 +39443,18 @@
     "bond_years": "1*",
     "bond_penalty": "₹25,00,000*",
     "beds": "750",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "331(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 331,
+      "counselling_rank": 331,
+      "ai_rank": 45313,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 883353,
@@ -38751,7 +40214,18 @@
     "bond_years": "1*",
     "bond_penalty": "₹25,00,000*",
     "beds": "750",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "512(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 512,
+      "counselling_rank": 512,
+      "ai_rank": 71994,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 883373,
@@ -39055,7 +40529,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹50,00,000*",
     "beds": "650",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "387(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 387,
+      "counselling_rank": 387,
+      "ai_rank": 52304,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 883381,
@@ -39587,7 +41072,18 @@
     "bond_years": "1",
     "bond_penalty": "₹25,00,000",
     "beds": "466",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "54(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 54,
+      "counselling_rank": 54,
+      "ai_rank": 12354,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 883395,
@@ -39853,7 +41349,18 @@
     "bond_years": "1",
     "bond_penalty": "₹25,00,000",
     "beds": "466",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "558(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 558,
+      "counselling_rank": 558,
+      "ai_rank": 79543,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 883402,
@@ -40043,7 +41550,18 @@
     "bond_years": "1",
     "bond_penalty": "₹25,00,000",
     "beds": "466",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "126(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 126,
+      "counselling_rank": 126,
+      "ai_rank": 21751,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 883407,
@@ -40575,7 +42093,18 @@
     "bond_years": "1",
     "bond_penalty": "₹25,00,000",
     "beds": "466",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "510(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 510,
+      "counselling_rank": 510,
+      "ai_rank": 71341,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 883421,
@@ -41107,7 +42636,18 @@
     "bond_years": "1",
     "bond_penalty": "₹25,00,000",
     "beds": "466",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "326(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 326,
+      "counselling_rank": 326,
+      "ai_rank": 44879,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 883435,
@@ -41221,7 +42761,18 @@
     "bond_years": "1",
     "bond_penalty": "₹25,00,000",
     "beds": "466",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "278(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 278,
+      "counselling_rank": 278,
+      "ai_rank": 40888,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 883438,
@@ -41259,7 +42810,18 @@
     "bond_years": "1",
     "bond_penalty": "₹25,00,000",
     "beds": "466",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "774(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 774,
+      "counselling_rank": 774,
+      "ai_rank": 143093,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 883439,
@@ -41297,7 +42859,18 @@
     "bond_years": "1",
     "bond_penalty": "₹25,00,000",
     "beds": "466",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "335(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 335,
+      "counselling_rank": 335,
+      "ai_rank": 45651,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 883440,
@@ -41639,7 +43212,18 @@
     "bond_years": "1",
     "bond_penalty": "₹25,00,000",
     "beds": "466",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "758(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 758,
+      "counselling_rank": 758,
+      "ai_rank": 137481,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 883449,
@@ -42209,7 +43793,18 @@
     "bond_years": "1",
     "bond_penalty": "₹25,00,000",
     "beds": "466",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "255(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 255,
+      "counselling_rank": 255,
+      "ai_rank": 36926,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 883464,
@@ -42247,7 +43842,18 @@
     "bond_years": "1",
     "bond_penalty": "₹25,00,000",
     "beds": "466",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "650(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 650,
+      "counselling_rank": 650,
+      "ai_rank": 100848,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 883465,
@@ -42323,7 +43929,18 @@
     "bond_years": "1",
     "bond_penalty": "₹25,00,000",
     "beds": "466",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "86(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 86,
+      "counselling_rank": 86,
+      "ai_rank": 16738,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 883467,
@@ -42551,7 +44168,18 @@
     "bond_years": "1",
     "bond_penalty": "₹25,00,000",
     "beds": "466",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "715(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 715,
+      "counselling_rank": 715,
+      "ai_rank": 120679,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 883473,
@@ -42589,6 +44217,2310 @@
     "bond_years": "1",
     "bond_penalty": "₹25,00,000",
     "beds": "466",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886151,
+    "state": "Chhattisgarh",
+    "institute": {
+      "id": 46,
+      "name": "Pt JNM Medical College, Raipur",
+      "short_name": "Pt JNM Med Coll, Raipur",
+      "logo_url": "",
+      "district": null
+    },
+    "course": {
+      "id": 53,
+      "name": "MD Paediatrics",
+      "short_name": "PAEDIATRICS"
+    },
+    "quota": {
+      "id": 492,
+      "name": "Chhattisgarh MBBS or Inservice",
+      "short_name": "CG MBBS or Ins",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Chhattisgarh State Quota"
+    },
+    "category": "OBC-Female",
+    "counselling": {
+      "id": 8,
+      "name": "Chhattisgarh - PG Medical",
+      "short_name": "CHHTSGRH PG"
+    },
+    "cr_2026_2": {
+      "value": "55(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 55,
+      "counselling_rank": 55,
+      "ai_rank": 12442,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    },
+    "fee_id": 1143894,
+    "fee": "₹20,000*",
+    "stipend_year_1": "₹67,500*",
+    "bond_years": "2*",
+    "bond_penalty": "₹50,00,000*",
+    "beds": "1390",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886152,
+    "state": "Chhattisgarh",
+    "institute": {
+      "id": 47,
+      "name": "Chhattisgarh Institute of Medical Sciences, Bilaspur",
+      "short_name": "CIMS, Bilaspur",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 46,
+      "name": "MD General Medicine",
+      "short_name": "GENERAL MEDICINE"
+    },
+    "quota": {
+      "id": 492,
+      "name": "Chhattisgarh MBBS or Inservice",
+      "short_name": "CG MBBS or Ins",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Chhattisgarh State Quota"
+    },
+    "category": "OBC-Female",
+    "counselling": {
+      "id": 8,
+      "name": "Chhattisgarh - PG Medical",
+      "short_name": "CHHTSGRH PG"
+    },
+    "cr_2026_2": {
+      "value": "20(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 20,
+      "counselling_rank": 20,
+      "ai_rank": 6611,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    },
+    "fee_id": 1143923,
+    "fee": "₹20,000*",
+    "stipend_year_1": "₹67,500*",
+    "bond_years": "2*",
+    "bond_penalty": "₹50,00,000*",
+    "beds": "550",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886153,
+    "state": "Chhattisgarh",
+    "institute": {
+      "id": 47,
+      "name": "Chhattisgarh Institute of Medical Sciences, Bilaspur",
+      "short_name": "CIMS, Bilaspur",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 68,
+      "name": "MS ENT",
+      "short_name": "ENT"
+    },
+    "quota": {
+      "id": 492,
+      "name": "Chhattisgarh MBBS or Inservice",
+      "short_name": "CG MBBS or Ins",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Chhattisgarh State Quota"
+    },
+    "category": "ST-Female",
+    "counselling": {
+      "id": 8,
+      "name": "Chhattisgarh - PG Medical",
+      "short_name": "CHHTSGRH PG"
+    },
+    "cr_2026_2": {
+      "value": "529(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 529,
+      "counselling_rank": 529,
+      "ai_rank": 74467,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    },
+    "fee_id": 1143923,
+    "fee": "₹20,000*",
+    "stipend_year_1": "₹67,500*",
+    "bond_years": "2*",
+    "bond_penalty": "₹50,00,000*",
+    "beds": "550",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886154,
+    "state": "Chhattisgarh",
+    "institute": {
+      "id": 47,
+      "name": "Chhattisgarh Institute of Medical Sciences, Bilaspur",
+      "short_name": "CIMS, Bilaspur",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 70,
+      "name": "MS Obstetrics & Gynaecology",
+      "short_name": "OBG"
+    },
+    "quota": {
+      "id": 492,
+      "name": "Chhattisgarh MBBS or Inservice",
+      "short_name": "CG MBBS or Ins",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Chhattisgarh State Quota"
+    },
+    "category": "OBC-Female",
+    "counselling": {
+      "id": 8,
+      "name": "Chhattisgarh - PG Medical",
+      "short_name": "CHHTSGRH PG"
+    },
+    "cr_2026_2": {
+      "value": "58(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 58,
+      "counselling_rank": 58,
+      "ai_rank": 12927,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    },
+    "fee_id": 1143923,
+    "fee": "₹20,000*",
+    "stipend_year_1": "₹67,500*",
+    "bond_years": "2*",
+    "bond_penalty": "₹50,00,000*",
+    "beds": "550",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886155,
+    "state": "Chhattisgarh",
+    "institute": {
+      "id": 47,
+      "name": "Chhattisgarh Institute of Medical Sciences, Bilaspur",
+      "short_name": "CIMS, Bilaspur",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 70,
+      "name": "MS Obstetrics & Gynaecology",
+      "short_name": "OBG"
+    },
+    "quota": {
+      "id": 492,
+      "name": "Chhattisgarh MBBS or Inservice",
+      "short_name": "CG MBBS or Ins",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Chhattisgarh State Quota"
+    },
+    "category": "UR-Female",
+    "counselling": {
+      "id": 8,
+      "name": "Chhattisgarh - PG Medical",
+      "short_name": "CHHTSGRH PG"
+    },
+    "cr_2026_2": {
+      "value": "27(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 27,
+      "counselling_rank": 27,
+      "ai_rank": 7240,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    },
+    "fee_id": 1143923,
+    "fee": "₹20,000*",
+    "stipend_year_1": "₹67,500*",
+    "bond_years": "2*",
+    "bond_penalty": "₹50,00,000*",
+    "beds": "550",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886156,
+    "state": "Chhattisgarh",
+    "institute": {
+      "id": 48,
+      "name": "Shri Shankaracharya Institute of Medical Sciences, Bhilai",
+      "short_name": "SSIMS, Bhilai",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 42,
+      "name": "MD Dermatology, Venereology & Leprosy",
+      "short_name": "DERMATOLOGY"
+    },
+    "quota": {
+      "id": 492,
+      "name": "Chhattisgarh MBBS or Inservice",
+      "short_name": "CG MBBS or Ins",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Chhattisgarh State Quota"
+    },
+    "category": "ST-Female",
+    "counselling": {
+      "id": 8,
+      "name": "Chhattisgarh - PG Medical",
+      "short_name": "CHHTSGRH PG"
+    },
+    "cr_2026_2": {
+      "value": "783(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 783,
+      "counselling_rank": 783,
+      "ai_rank": 153274,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    },
+    "fee_id": 1144297,
+    "fee": "₹10,54,000*",
+    "stipend_year_1": "₹67,500",
+    "bond_years": "1",
+    "bond_penalty": "₹10,00,000",
+    "beds": "1103",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886157,
+    "state": "Chhattisgarh",
+    "institute": {
+      "id": 48,
+      "name": "Shri Shankaracharya Institute of Medical Sciences, Bhilai",
+      "short_name": "SSIMS, Bhilai",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 46,
+      "name": "MD General Medicine",
+      "short_name": "GENERAL MEDICINE"
+    },
+    "quota": {
+      "id": 493,
+      "name": "Chhattisgarh Domicile",
+      "short_name": "CG Domicile",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Chhattisgarh State Quota"
+    },
+    "category": "ST-Female",
+    "counselling": {
+      "id": 8,
+      "name": "Chhattisgarh - PG Medical",
+      "short_name": "CHHTSGRH PG"
+    },
+    "cr_2026_2": {
+      "value": "583(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 583,
+      "counselling_rank": 583,
+      "ai_rank": 135365,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    },
+    "fee_id": 1144307,
+    "fee": "₹10,54,000*",
+    "stipend_year_1": "₹67,500",
+    "bond_years": "1",
+    "bond_penalty": "₹10,00,000",
+    "beds": "1103",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886158,
+    "state": "Chhattisgarh",
+    "institute": {
+      "id": 48,
+      "name": "Shri Shankaracharya Institute of Medical Sciences, Bhilai",
+      "short_name": "SSIMS, Bhilai",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 53,
+      "name": "MD Paediatrics",
+      "short_name": "PAEDIATRICS"
+    },
+    "quota": {
+      "id": 492,
+      "name": "Chhattisgarh MBBS or Inservice",
+      "short_name": "CG MBBS or Ins",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Chhattisgarh State Quota"
+    },
+    "category": "OBC-Female",
+    "counselling": {
+      "id": 8,
+      "name": "Chhattisgarh - PG Medical",
+      "short_name": "CHHTSGRH PG"
+    },
+    "cr_2026_2": {
+      "value": "460(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 460,
+      "counselling_rank": 460,
+      "ai_rank": 63159,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    },
+    "fee_id": 1144297,
+    "fee": "₹10,54,000*",
+    "stipend_year_1": "₹67,500",
+    "bond_years": "1",
+    "bond_penalty": "₹10,00,000",
+    "beds": "1103",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886159,
+    "state": "Chhattisgarh",
+    "institute": {
+      "id": 48,
+      "name": "Shri Shankaracharya Institute of Medical Sciences, Bhilai",
+      "short_name": "SSIMS, Bhilai",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 53,
+      "name": "MD Paediatrics",
+      "short_name": "PAEDIATRICS"
+    },
+    "quota": {
+      "id": 492,
+      "name": "Chhattisgarh MBBS or Inservice",
+      "short_name": "CG MBBS or Ins",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Chhattisgarh State Quota"
+    },
+    "category": "UR",
+    "counselling": {
+      "id": 8,
+      "name": "Chhattisgarh - PG Medical",
+      "short_name": "CHHTSGRH PG"
+    },
+    "cr_2026_2": {
+      "value": "146(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 146,
+      "counselling_rank": 146,
+      "ai_rank": 23803,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    },
+    "fee_id": 1144297,
+    "fee": "₹10,54,000*",
+    "stipend_year_1": "₹67,500",
+    "bond_years": "1",
+    "bond_penalty": "₹10,00,000",
+    "beds": "1103",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886160,
+    "state": "Chhattisgarh",
+    "institute": {
+      "id": 48,
+      "name": "Shri Shankaracharya Institute of Medical Sciences, Bhilai",
+      "short_name": "SSIMS, Bhilai",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 60,
+      "name": "MD Psychiatry",
+      "short_name": "PSYCHIATRY"
+    },
+    "quota": {
+      "id": 492,
+      "name": "Chhattisgarh MBBS or Inservice",
+      "short_name": "CG MBBS or Ins",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Chhattisgarh State Quota"
+    },
+    "category": "UR-Female",
+    "counselling": {
+      "id": 8,
+      "name": "Chhattisgarh - PG Medical",
+      "short_name": "CHHTSGRH PG"
+    },
+    "cr_2026_2": {
+      "value": "504(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 504,
+      "counselling_rank": 504,
+      "ai_rank": 70850,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    },
+    "fee_id": 1144297,
+    "fee": "₹10,54,000*",
+    "stipend_year_1": "₹67,500",
+    "bond_years": "1",
+    "bond_penalty": "₹10,00,000",
+    "beds": "1103",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886161,
+    "state": "Chhattisgarh",
+    "institute": {
+      "id": 48,
+      "name": "Shri Shankaracharya Institute of Medical Sciences, Bhilai",
+      "short_name": "SSIMS, Bhilai",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 62,
+      "name": "MD Radio Diagnosis",
+      "short_name": "RADIO DIAGNOSIS"
+    },
+    "quota": {
+      "id": 493,
+      "name": "Chhattisgarh Domicile",
+      "short_name": "CG Domicile",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Chhattisgarh State Quota"
+    },
+    "category": "UR-Female",
+    "counselling": {
+      "id": 8,
+      "name": "Chhattisgarh - PG Medical",
+      "short_name": "CHHTSGRH PG"
+    },
+    "cr_2026_2": {
+      "value": "74(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 74,
+      "counselling_rank": 74,
+      "ai_rank": 14835,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    },
+    "fee_id": 1144307,
+    "fee": "₹10,54,000*",
+    "stipend_year_1": "₹67,500",
+    "bond_years": "1",
+    "bond_penalty": "₹10,00,000",
+    "beds": "1103",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886162,
+    "state": "Chhattisgarh",
+    "institute": {
+      "id": 48,
+      "name": "Shri Shankaracharya Institute of Medical Sciences, Bhilai",
+      "short_name": "SSIMS, Bhilai",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 67,
+      "name": "MD Tuberculosis & Respiratory Diseases",
+      "short_name": "TBRD"
+    },
+    "quota": {
+      "id": 492,
+      "name": "Chhattisgarh MBBS or Inservice",
+      "short_name": "CG MBBS or Ins",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Chhattisgarh State Quota"
+    },
+    "category": "SC-Female",
+    "counselling": {
+      "id": 8,
+      "name": "Chhattisgarh - PG Medical",
+      "short_name": "CHHTSGRH PG"
+    },
+    "cr_2026_2": {
+      "value": "765(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 765,
+      "counselling_rank": 765,
+      "ai_rank": 139487,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    },
+    "fee_id": 1144297,
+    "fee": "₹10,54,000*",
+    "stipend_year_1": "₹67,500",
+    "bond_years": "1",
+    "bond_penalty": "₹10,00,000",
+    "beds": "1103",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886163,
+    "state": "Chhattisgarh",
+    "institute": {
+      "id": 48,
+      "name": "Shri Shankaracharya Institute of Medical Sciences, Bhilai",
+      "short_name": "SSIMS, Bhilai",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 68,
+      "name": "MS ENT",
+      "short_name": "ENT"
+    },
+    "quota": {
+      "id": 492,
+      "name": "Chhattisgarh MBBS or Inservice",
+      "short_name": "CG MBBS or Ins",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Chhattisgarh State Quota"
+    },
+    "category": "OBC",
+    "counselling": {
+      "id": 8,
+      "name": "Chhattisgarh - PG Medical",
+      "short_name": "CHHTSGRH PG"
+    },
+    "cr_2026_2": {
+      "value": "688(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 688,
+      "counselling_rank": 688,
+      "ai_rank": 111761,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    },
+    "fee_id": 1144297,
+    "fee": "₹10,54,000*",
+    "stipend_year_1": "₹67,500",
+    "bond_years": "1",
+    "bond_penalty": "₹10,00,000",
+    "beds": "1103",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886164,
+    "state": "Chhattisgarh",
+    "institute": {
+      "id": 48,
+      "name": "Shri Shankaracharya Institute of Medical Sciences, Bhilai",
+      "short_name": "SSIMS, Bhilai",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 68,
+      "name": "MS ENT",
+      "short_name": "ENT"
+    },
+    "quota": {
+      "id": 492,
+      "name": "Chhattisgarh MBBS or Inservice",
+      "short_name": "CG MBBS or Ins",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Chhattisgarh State Quota"
+    },
+    "category": "UR-Female",
+    "counselling": {
+      "id": 8,
+      "name": "Chhattisgarh - PG Medical",
+      "short_name": "CHHTSGRH PG"
+    },
+    "cr_2026_2": {
+      "value": "489(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 489,
+      "counselling_rank": 489,
+      "ai_rank": 67460,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    },
+    "fee_id": 1144297,
+    "fee": "₹10,54,000*",
+    "stipend_year_1": "₹67,500",
+    "bond_years": "1",
+    "bond_penalty": "₹10,00,000",
+    "beds": "1103",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886165,
+    "state": "Chhattisgarh",
+    "institute": {
+      "id": 48,
+      "name": "Shri Shankaracharya Institute of Medical Sciences, Bhilai",
+      "short_name": "SSIMS, Bhilai",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 68,
+      "name": "MS ENT",
+      "short_name": "ENT"
+    },
+    "quota": {
+      "id": 493,
+      "name": "Chhattisgarh Domicile",
+      "short_name": "CG Domicile",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Chhattisgarh State Quota"
+    },
+    "category": "UR-Female",
+    "counselling": {
+      "id": 8,
+      "name": "Chhattisgarh - PG Medical",
+      "short_name": "CHHTSGRH PG"
+    },
+    "cr_2026_2": {
+      "value": "378(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 378,
+      "counselling_rank": 378,
+      "ai_rank": 50904,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    },
+    "fee_id": 1144307,
+    "fee": "₹10,54,000*",
+    "stipend_year_1": "₹67,500",
+    "bond_years": "1",
+    "bond_penalty": "₹10,00,000",
+    "beds": "1103",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886166,
+    "state": "Chhattisgarh",
+    "institute": {
+      "id": 48,
+      "name": "Shri Shankaracharya Institute of Medical Sciences, Bhilai",
+      "short_name": "SSIMS, Bhilai",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 69,
+      "name": "MS General Surgery",
+      "short_name": "GENERAL SURGERY"
+    },
+    "quota": {
+      "id": 493,
+      "name": "Chhattisgarh Domicile",
+      "short_name": "CG Domicile",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Chhattisgarh State Quota"
+    },
+    "category": "SC-Female",
+    "counselling": {
+      "id": 8,
+      "name": "Chhattisgarh - PG Medical",
+      "short_name": "CHHTSGRH PG"
+    },
+    "cr_2026_2": {
+      "value": "649(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 649,
+      "counselling_rank": 649,
+      "ai_rank": 100694,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    },
+    "fee_id": 1144307,
+    "fee": "₹10,54,000*",
+    "stipend_year_1": "₹67,500",
+    "bond_years": "1",
+    "bond_penalty": "₹10,00,000",
+    "beds": "1103",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886167,
+    "state": "Chhattisgarh",
+    "institute": {
+      "id": 48,
+      "name": "Shri Shankaracharya Institute of Medical Sciences, Bhilai",
+      "short_name": "SSIMS, Bhilai",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 69,
+      "name": "MS General Surgery",
+      "short_name": "GENERAL SURGERY"
+    },
+    "quota": {
+      "id": 493,
+      "name": "Chhattisgarh Domicile",
+      "short_name": "CG Domicile",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Chhattisgarh State Quota"
+    },
+    "category": "UR-Female",
+    "counselling": {
+      "id": 8,
+      "name": "Chhattisgarh - PG Medical",
+      "short_name": "CHHTSGRH PG"
+    },
+    "cr_2026_2": {
+      "value": "344(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 344,
+      "counselling_rank": 344,
+      "ai_rank": 46526,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    },
+    "fee_id": 1144307,
+    "fee": "₹10,54,000*",
+    "stipend_year_1": "₹67,500",
+    "bond_years": "1",
+    "bond_penalty": "₹10,00,000",
+    "beds": "1103",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886168,
+    "state": "Chhattisgarh",
+    "institute": {
+      "id": 48,
+      "name": "Shri Shankaracharya Institute of Medical Sciences, Bhilai",
+      "short_name": "SSIMS, Bhilai",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 71,
+      "name": "MS Ophthalmology",
+      "short_name": "OPHTHALMOLOGY"
+    },
+    "quota": {
+      "id": 492,
+      "name": "Chhattisgarh MBBS or Inservice",
+      "short_name": "CG MBBS or Ins",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Chhattisgarh State Quota"
+    },
+    "category": "UR-Female",
+    "counselling": {
+      "id": 8,
+      "name": "Chhattisgarh - PG Medical",
+      "short_name": "CHHTSGRH PG"
+    },
+    "cr_2026_2": {
+      "value": "421(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 421,
+      "counselling_rank": 421,
+      "ai_rank": 56576,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    },
+    "fee_id": 1144297,
+    "fee": "₹10,54,000*",
+    "stipend_year_1": "₹67,500",
+    "bond_years": "1",
+    "bond_penalty": "₹10,00,000",
+    "beds": "1103",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886169,
+    "state": "Chhattisgarh",
+    "institute": {
+      "id": 48,
+      "name": "Shri Shankaracharya Institute of Medical Sciences, Bhilai",
+      "short_name": "SSIMS, Bhilai",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 71,
+      "name": "MS Ophthalmology",
+      "short_name": "OPHTHALMOLOGY"
+    },
+    "quota": {
+      "id": 493,
+      "name": "Chhattisgarh Domicile",
+      "short_name": "CG Domicile",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Chhattisgarh State Quota"
+    },
+    "category": "UR-Female",
+    "counselling": {
+      "id": 8,
+      "name": "Chhattisgarh - PG Medical",
+      "short_name": "CHHTSGRH PG"
+    },
+    "cr_2026_2": {
+      "value": "379(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 379,
+      "counselling_rank": 379,
+      "ai_rank": 51077,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    },
+    "fee_id": 1144307,
+    "fee": "₹10,54,000*",
+    "stipend_year_1": "₹67,500",
+    "bond_years": "1",
+    "bond_penalty": "₹10,00,000",
+    "beds": "1103",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886170,
+    "state": "Chhattisgarh",
+    "institute": {
+      "id": 49,
+      "name": "Late Shri Baliram Kashyap Memorial NDMC Government Medical College, Jagdalpur",
+      "short_name": "BaliramKashyap NDMC, Jagdalpur",
+      "logo_url": "",
+      "district": null
+    },
+    "course": {
+      "id": 46,
+      "name": "MD General Medicine",
+      "short_name": "GENERAL MEDICINE"
+    },
+    "quota": {
+      "id": 492,
+      "name": "Chhattisgarh MBBS or Inservice",
+      "short_name": "CG MBBS or Ins",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Chhattisgarh State Quota"
+    },
+    "category": "ST-Female",
+    "counselling": {
+      "id": 8,
+      "name": "Chhattisgarh - PG Medical",
+      "short_name": "CHHTSGRH PG"
+    },
+    "cr_2026_2": {
+      "value": "333(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 333,
+      "counselling_rank": 333,
+      "ai_rank": 45484,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    },
+    "fee_id": 1144107,
+    "fee": "₹20,000*",
+    "stipend_year_1": "₹67,500*",
+    "bond_years": "2*",
+    "bond_penalty": "₹50,00,000*",
+    "beds": "650",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886171,
+    "state": "Chhattisgarh",
+    "institute": {
+      "id": 49,
+      "name": "Late Shri Baliram Kashyap Memorial NDMC Government Medical College, Jagdalpur",
+      "short_name": "BaliramKashyap NDMC, Jagdalpur",
+      "logo_url": "",
+      "district": null
+    },
+    "course": {
+      "id": 63,
+      "name": "MD Social & Preventive Medicine",
+      "short_name": "SPM"
+    },
+    "quota": {
+      "id": 492,
+      "name": "Chhattisgarh MBBS or Inservice",
+      "short_name": "CG MBBS or Ins",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Chhattisgarh State Quota"
+    },
+    "category": "UR-Female",
+    "counselling": {
+      "id": 8,
+      "name": "Chhattisgarh - PG Medical",
+      "short_name": "CHHTSGRH PG"
+    },
+    "cr_2026_2": {
+      "value": "727(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 727,
+      "counselling_rank": 727,
+      "ai_rank": 125424,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    },
+    "fee_id": 1144107,
+    "fee": "₹20,000*",
+    "stipend_year_1": "₹67,500*",
+    "bond_years": "2*",
+    "bond_penalty": "₹50,00,000*",
+    "beds": "650",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886172,
+    "state": "Chhattisgarh",
+    "institute": {
+      "id": 50,
+      "name": "Late Shri Lakhi Ram Agrawal Memorial Government Medical College, Raigarh",
+      "short_name": "Lakhi Ram Agrawal, Raigarh",
+      "logo_url": "",
+      "district": null
+    },
+    "course": {
+      "id": 32,
+      "name": "MD Anaesthesiology",
+      "short_name": "ANAESTHESIOLOGY"
+    },
+    "quota": {
+      "id": 492,
+      "name": "Chhattisgarh MBBS or Inservice",
+      "short_name": "CG MBBS or Ins",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Chhattisgarh State Quota"
+    },
+    "category": "OBC",
+    "counselling": {
+      "id": 8,
+      "name": "Chhattisgarh - PG Medical",
+      "short_name": "CHHTSGRH PG"
+    },
+    "cr_2026_2": {
+      "value": "217(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 217,
+      "counselling_rank": 217,
+      "ai_rank": 32413,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    },
+    "fee_id": 1144121,
+    "fee": "₹20,000*",
+    "stipend_year_1": "₹67,500*",
+    "bond_years": "2*",
+    "bond_penalty": "₹50,00,000*",
+    "beds": "650",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886173,
+    "state": "Chhattisgarh",
+    "institute": {
+      "id": 50,
+      "name": "Late Shri Lakhi Ram Agrawal Memorial Government Medical College, Raigarh",
+      "short_name": "Lakhi Ram Agrawal, Raigarh",
+      "logo_url": "",
+      "district": null
+    },
+    "course": {
+      "id": 46,
+      "name": "MD General Medicine",
+      "short_name": "GENERAL MEDICINE"
+    },
+    "quota": {
+      "id": 492,
+      "name": "Chhattisgarh MBBS or Inservice",
+      "short_name": "CG MBBS or Ins",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Chhattisgarh State Quota"
+    },
+    "category": "UR-Female",
+    "counselling": {
+      "id": 8,
+      "name": "Chhattisgarh - PG Medical",
+      "short_name": "CHHTSGRH PG"
+    },
+    "cr_2026_2": {
+      "value": "19(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 19,
+      "counselling_rank": 19,
+      "ai_rank": 6311,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    },
+    "fee_id": 1144121,
+    "fee": "₹20,000*",
+    "stipend_year_1": "₹67,500*",
+    "bond_years": "2*",
+    "bond_penalty": "₹50,00,000*",
+    "beds": "650",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886174,
+    "state": "Chhattisgarh",
+    "institute": {
+      "id": 50,
+      "name": "Late Shri Lakhi Ram Agrawal Memorial Government Medical College, Raigarh",
+      "short_name": "Lakhi Ram Agrawal, Raigarh",
+      "logo_url": "",
+      "district": null
+    },
+    "course": {
+      "id": 60,
+      "name": "MD Psychiatry",
+      "short_name": "PSYCHIATRY"
+    },
+    "quota": {
+      "id": 492,
+      "name": "Chhattisgarh MBBS or Inservice",
+      "short_name": "CG MBBS or Ins",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Chhattisgarh State Quota"
+    },
+    "category": "UR",
+    "counselling": {
+      "id": 8,
+      "name": "Chhattisgarh - PG Medical",
+      "short_name": "CHHTSGRH PG"
+    },
+    "cr_2026_2": {
+      "value": "192(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 192,
+      "counselling_rank": 192,
+      "ai_rank": 29452,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    },
+    "fee_id": 1144121,
+    "fee": "₹20,000*",
+    "stipend_year_1": "₹67,500*",
+    "bond_years": "2*",
+    "bond_penalty": "₹50,00,000*",
+    "beds": "650",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886175,
+    "state": "Chhattisgarh",
+    "institute": {
+      "id": 50,
+      "name": "Late Shri Lakhi Ram Agrawal Memorial Government Medical College, Raigarh",
+      "short_name": "Lakhi Ram Agrawal, Raigarh",
+      "logo_url": "",
+      "district": null
+    },
+    "course": {
+      "id": 68,
+      "name": "MS ENT",
+      "short_name": "ENT"
+    },
+    "quota": {
+      "id": 492,
+      "name": "Chhattisgarh MBBS or Inservice",
+      "short_name": "CG MBBS or Ins",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Chhattisgarh State Quota"
+    },
+    "category": "UR-Female",
+    "counselling": {
+      "id": 8,
+      "name": "Chhattisgarh - PG Medical",
+      "short_name": "CHHTSGRH PG"
+    },
+    "cr_2026_2": {
+      "value": "237(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 237,
+      "counselling_rank": 237,
+      "ai_rank": 34353,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    },
+    "fee_id": 1144121,
+    "fee": "₹20,000*",
+    "stipend_year_1": "₹67,500*",
+    "bond_years": "2*",
+    "bond_penalty": "₹50,00,000*",
+    "beds": "650",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886176,
+    "state": "Chhattisgarh",
+    "institute": {
+      "id": 50,
+      "name": "Late Shri Lakhi Ram Agrawal Memorial Government Medical College, Raigarh",
+      "short_name": "Lakhi Ram Agrawal, Raigarh",
+      "logo_url": "",
+      "district": null
+    },
+    "course": {
+      "id": 70,
+      "name": "MS Obstetrics & Gynaecology",
+      "short_name": "OBG"
+    },
+    "quota": {
+      "id": 492,
+      "name": "Chhattisgarh MBBS or Inservice",
+      "short_name": "CG MBBS or Ins",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Chhattisgarh State Quota"
+    },
+    "category": "ST",
+    "counselling": {
+      "id": 8,
+      "name": "Chhattisgarh - PG Medical",
+      "short_name": "CHHTSGRH PG"
+    },
+    "cr_2026_2": {
+      "value": "349(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 349,
+      "counselling_rank": 349,
+      "ai_rank": 47107,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    },
+    "fee_id": 1144121,
+    "fee": "₹20,000*",
+    "stipend_year_1": "₹67,500*",
+    "bond_years": "2*",
+    "bond_penalty": "₹50,00,000*",
+    "beds": "650",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886177,
+    "state": "Chhattisgarh",
+    "institute": {
+      "id": 1328,
+      "name": "Raipur Institute of Medical Sciences (RIMS), Raipur",
+      "short_name": "Raipur IMS, Raipur",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 42,
+      "name": "MD Dermatology, Venereology & Leprosy",
+      "short_name": "DERMATOLOGY"
+    },
+    "quota": {
+      "id": 492,
+      "name": "Chhattisgarh MBBS or Inservice",
+      "short_name": "CG MBBS or Ins",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Chhattisgarh State Quota"
+    },
+    "category": "UR-Female",
+    "counselling": {
+      "id": 8,
+      "name": "Chhattisgarh - PG Medical",
+      "short_name": "CHHTSGRH PG"
+    },
+    "cr_2026_2": {
+      "value": "230(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 230,
+      "counselling_rank": 230,
+      "ai_rank": 33744,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    },
+    "fee_id": 1144214,
+    "fee": "₹9,84,500*",
+    "stipend_year_1": "₹67,500",
+    "bond_years": "1*",
+    "bond_penalty": "₹25,00,000*",
+    "beds": "750",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886178,
+    "state": "Chhattisgarh",
+    "institute": {
+      "id": 1328,
+      "name": "Raipur Institute of Medical Sciences (RIMS), Raipur",
+      "short_name": "Raipur IMS, Raipur",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 60,
+      "name": "MD Psychiatry",
+      "short_name": "PSYCHIATRY"
+    },
+    "quota": {
+      "id": 493,
+      "name": "Chhattisgarh Domicile",
+      "short_name": "CG Domicile",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Chhattisgarh State Quota"
+    },
+    "category": "OBC-Female",
+    "counselling": {
+      "id": 8,
+      "name": "Chhattisgarh - PG Medical",
+      "short_name": "CHHTSGRH PG"
+    },
+    "cr_2026_2": {
+      "value": "740(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 740,
+      "counselling_rank": 740,
+      "ai_rank": 128353,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    },
+    "fee_id": 1144225,
+    "fee": "₹9,84,500*",
+    "stipend_year_1": "₹67,500",
+    "bond_years": "1*",
+    "bond_penalty": "₹25,00,000*",
+    "beds": "750",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886179,
+    "state": "Chhattisgarh",
+    "institute": {
+      "id": 1328,
+      "name": "Raipur Institute of Medical Sciences (RIMS), Raipur",
+      "short_name": "Raipur IMS, Raipur",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 62,
+      "name": "MD Radio Diagnosis",
+      "short_name": "RADIO DIAGNOSIS"
+    },
+    "quota": {
+      "id": 493,
+      "name": "Chhattisgarh Domicile",
+      "short_name": "CG Domicile",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Chhattisgarh State Quota"
+    },
+    "category": "ST-Female",
+    "counselling": {
+      "id": 8,
+      "name": "Chhattisgarh - PG Medical",
+      "short_name": "CHHTSGRH PG"
+    },
+    "cr_2026_2": {
+      "value": "621(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 621,
+      "counselling_rank": 621,
+      "ai_rank": 91658,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    },
+    "fee_id": 1144225,
+    "fee": "₹9,84,500*",
+    "stipend_year_1": "₹67,500",
+    "bond_years": "1*",
+    "bond_penalty": "₹25,00,000*",
+    "beds": "750",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886180,
+    "state": "Chhattisgarh",
+    "institute": {
+      "id": 1328,
+      "name": "Raipur Institute of Medical Sciences (RIMS), Raipur",
+      "short_name": "Raipur IMS, Raipur",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 68,
+      "name": "MS ENT",
+      "short_name": "ENT"
+    },
+    "quota": {
+      "id": 493,
+      "name": "Chhattisgarh Domicile",
+      "short_name": "CG Domicile",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Chhattisgarh State Quota"
+    },
+    "category": "UR-Female",
+    "counselling": {
+      "id": 8,
+      "name": "Chhattisgarh - PG Medical",
+      "short_name": "CHHTSGRH PG"
+    },
+    "cr_2026_2": {
+      "value": "555(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 555,
+      "counselling_rank": 555,
+      "ai_rank": 78881,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    },
+    "fee_id": 1144225,
+    "fee": "₹9,84,500*",
+    "stipend_year_1": "₹67,500",
+    "bond_years": "1*",
+    "bond_penalty": "₹25,00,000*",
+    "beds": "750",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886181,
+    "state": "Chhattisgarh",
+    "institute": {
+      "id": 1328,
+      "name": "Raipur Institute of Medical Sciences (RIMS), Raipur",
+      "short_name": "Raipur IMS, Raipur",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 70,
+      "name": "MS Obstetrics & Gynaecology",
+      "short_name": "OBG"
+    },
+    "quota": {
+      "id": 493,
+      "name": "Chhattisgarh Domicile",
+      "short_name": "CG Domicile",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Chhattisgarh State Quota"
+    },
+    "category": "SC-Female",
+    "counselling": {
+      "id": 8,
+      "name": "Chhattisgarh - PG Medical",
+      "short_name": "CHHTSGRH PG"
+    },
+    "cr_2026_2": {
+      "value": "760(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 760,
+      "counselling_rank": 760,
+      "ai_rank": 137851,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    },
+    "fee_id": 1144225,
+    "fee": "₹9,84,500*",
+    "stipend_year_1": "₹67,500",
+    "bond_years": "1*",
+    "bond_penalty": "₹25,00,000*",
+    "beds": "750",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886182,
+    "state": "Chhattisgarh",
+    "institute": {
+      "id": 1328,
+      "name": "Raipur Institute of Medical Sciences (RIMS), Raipur",
+      "short_name": "Raipur IMS, Raipur",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 71,
+      "name": "MS Ophthalmology",
+      "short_name": "OPHTHALMOLOGY"
+    },
+    "quota": {
+      "id": 492,
+      "name": "Chhattisgarh MBBS or Inservice",
+      "short_name": "CG MBBS or Ins",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Chhattisgarh State Quota"
+    },
+    "category": "UR-Female",
+    "counselling": {
+      "id": 8,
+      "name": "Chhattisgarh - PG Medical",
+      "short_name": "CHHTSGRH PG"
+    },
+    "cr_2026_2": {
+      "value": "539(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 539,
+      "counselling_rank": 539,
+      "ai_rank": 105135,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    },
+    "fee_id": 1144214,
+    "fee": "₹9,84,500*",
+    "stipend_year_1": "₹67,500",
+    "bond_years": "1*",
+    "bond_penalty": "₹25,00,000*",
+    "beds": "750",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886183,
+    "state": "Chhattisgarh",
+    "institute": {
+      "id": 1328,
+      "name": "Raipur Institute of Medical Sciences (RIMS), Raipur",
+      "short_name": "Raipur IMS, Raipur",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 71,
+      "name": "MS Ophthalmology",
+      "short_name": "OPHTHALMOLOGY"
+    },
+    "quota": {
+      "id": 493,
+      "name": "Chhattisgarh Domicile",
+      "short_name": "CG Domicile",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Chhattisgarh State Quota"
+    },
+    "category": "UR-Female",
+    "counselling": {
+      "id": 8,
+      "name": "Chhattisgarh - PG Medical",
+      "short_name": "CHHTSGRH PG"
+    },
+    "cr_2026_2": {
+      "value": "586(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 586,
+      "counselling_rank": 586,
+      "ai_rank": 85754,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    },
+    "fee_id": 1144225,
+    "fee": "₹9,84,500*",
+    "stipend_year_1": "₹67,500",
+    "bond_years": "1*",
+    "bond_penalty": "₹25,00,000*",
+    "beds": "750",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886184,
+    "state": "Chhattisgarh",
+    "institute": {
+      "id": 3025,
+      "name": "Rajmata Shrimati Devendra kumari Singhdeo Government Medical College, Surguja, Ambikapur (Government Medical College, Ambikapur)",
+      "short_name": "Govt Med Coll, Ambikapur",
+      "logo_url": "",
+      "district": null
+    },
+    "course": {
+      "id": 55,
+      "name": "MD Pathology",
+      "short_name": "PATHOLOGY"
+    },
+    "quota": {
+      "id": 492,
+      "name": "Chhattisgarh MBBS or Inservice",
+      "short_name": "CG MBBS or Ins",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Chhattisgarh State Quota"
+    },
+    "category": "UR-Female",
+    "counselling": {
+      "id": 8,
+      "name": "Chhattisgarh - PG Medical",
+      "short_name": "CHHTSGRH PG"
+    },
+    "cr_2026_2": {
+      "value": "426(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 426,
+      "counselling_rank": 426,
+      "ai_rank": 57164,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    },
+    "fee_id": 1143925,
+    "fee": "₹20,000*",
+    "stipend_year_1": "₹67,500*",
+    "bond_years": "2*",
+    "bond_penalty": "₹50,00,000*",
+    "beds": "785",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886185,
+    "state": "Chhattisgarh",
+    "institute": {
+      "id": 5341,
+      "name": "Shri Balaji Institute of Medical Science, Raipur",
+      "short_name": "Shri Balaji Inst of MS, Raipur",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 32,
+      "name": "MD Anaesthesiology",
+      "short_name": "ANAESTHESIOLOGY"
+    },
+    "quota": {
+      "id": 493,
+      "name": "Chhattisgarh Domicile",
+      "short_name": "CG Domicile",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Chhattisgarh State Quota"
+    },
+    "category": "UR-Female",
+    "counselling": {
+      "id": 8,
+      "name": "Chhattisgarh - PG Medical",
+      "short_name": "CHHTSGRH PG"
+    },
+    "cr_2026_2": {
+      "value": "341(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 341,
+      "counselling_rank": 341,
+      "ai_rank": 46005,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    },
+    "fee_id": 1144154,
+    "fee": "₹8,48,200*",
+    "stipend_year_1": "₹55,700*",
+    "bond_years": "1",
+    "bond_penalty": "₹25,00,000",
+    "beds": "466",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886186,
+    "state": "Chhattisgarh",
+    "institute": {
+      "id": 5341,
+      "name": "Shri Balaji Institute of Medical Science, Raipur",
+      "short_name": "Shri Balaji Inst of MS, Raipur",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 42,
+      "name": "MD Dermatology, Venereology & Leprosy",
+      "short_name": "DERMATOLOGY"
+    },
+    "quota": {
+      "id": 492,
+      "name": "Chhattisgarh MBBS or Inservice",
+      "short_name": "CG MBBS or Ins",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Chhattisgarh State Quota"
+    },
+    "category": "SC-Female",
+    "counselling": {
+      "id": 8,
+      "name": "Chhattisgarh - PG Medical",
+      "short_name": "CHHTSGRH PG"
+    },
+    "cr_2026_2": {
+      "value": "705(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 705,
+      "counselling_rank": 705,
+      "ai_rank": 115594,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    },
+    "fee_id": 1144138,
+    "fee": "₹10,54,000*",
+    "stipend_year_1": "₹55,700*",
+    "bond_years": "1",
+    "bond_penalty": "₹25,00,000",
+    "beds": "466",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886187,
+    "state": "Chhattisgarh",
+    "institute": {
+      "id": 5341,
+      "name": "Shri Balaji Institute of Medical Science, Raipur",
+      "short_name": "Shri Balaji Inst of MS, Raipur",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 42,
+      "name": "MD Dermatology, Venereology & Leprosy",
+      "short_name": "DERMATOLOGY"
+    },
+    "quota": {
+      "id": 493,
+      "name": "Chhattisgarh Domicile",
+      "short_name": "CG Domicile",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Chhattisgarh State Quota"
+    },
+    "category": "SC-Female",
+    "counselling": {
+      "id": 8,
+      "name": "Chhattisgarh - PG Medical",
+      "short_name": "CHHTSGRH PG"
+    },
+    "cr_2026_2": {
+      "value": "685(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 685,
+      "counselling_rank": 685,
+      "ai_rank": 110394,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    },
+    "fee_id": 1144154,
+    "fee": "₹8,48,200*",
+    "stipend_year_1": "₹55,700*",
+    "bond_years": "1",
+    "bond_penalty": "₹25,00,000",
+    "beds": "466",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886188,
+    "state": "Chhattisgarh",
+    "institute": {
+      "id": 5341,
+      "name": "Shri Balaji Institute of Medical Science, Raipur",
+      "short_name": "Shri Balaji Inst of MS, Raipur",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 42,
+      "name": "MD Dermatology, Venereology & Leprosy",
+      "short_name": "DERMATOLOGY"
+    },
+    "quota": {
+      "id": 493,
+      "name": "Chhattisgarh Domicile",
+      "short_name": "CG Domicile",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Chhattisgarh State Quota"
+    },
+    "category": "ST-Female",
+    "counselling": {
+      "id": 8,
+      "name": "Chhattisgarh - PG Medical",
+      "short_name": "CHHTSGRH PG"
+    },
+    "cr_2026_2": {
+      "value": "614(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 614,
+      "counselling_rank": 614,
+      "ai_rank": 90934,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    },
+    "fee_id": 1144154,
+    "fee": "₹8,48,200*",
+    "stipend_year_1": "₹55,700*",
+    "bond_years": "1",
+    "bond_penalty": "₹25,00,000",
+    "beds": "466",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886189,
+    "state": "Chhattisgarh",
+    "institute": {
+      "id": 5341,
+      "name": "Shri Balaji Institute of Medical Science, Raipur",
+      "short_name": "Shri Balaji Inst of MS, Raipur",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 53,
+      "name": "MD Paediatrics",
+      "short_name": "PAEDIATRICS"
+    },
+    "quota": {
+      "id": 492,
+      "name": "Chhattisgarh MBBS or Inservice",
+      "short_name": "CG MBBS or Ins",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Chhattisgarh State Quota"
+    },
+    "category": "UR-Female",
+    "counselling": {
+      "id": 8,
+      "name": "Chhattisgarh - PG Medical",
+      "short_name": "CHHTSGRH PG"
+    },
+    "cr_2026_2": {
+      "value": "249(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 249,
+      "counselling_rank": 249,
+      "ai_rank": 36004,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    },
+    "fee_id": 1144138,
+    "fee": "₹10,54,000*",
+    "stipend_year_1": "₹55,700*",
+    "bond_years": "1",
+    "bond_penalty": "₹25,00,000",
+    "beds": "466",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886190,
+    "state": "Chhattisgarh",
+    "institute": {
+      "id": 5341,
+      "name": "Shri Balaji Institute of Medical Science, Raipur",
+      "short_name": "Shri Balaji Inst of MS, Raipur",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 53,
+      "name": "MD Paediatrics",
+      "short_name": "PAEDIATRICS"
+    },
+    "quota": {
+      "id": 493,
+      "name": "Chhattisgarh Domicile",
+      "short_name": "CG Domicile",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Chhattisgarh State Quota"
+    },
+    "category": "UR-Female",
+    "counselling": {
+      "id": 8,
+      "name": "Chhattisgarh - PG Medical",
+      "short_name": "CHHTSGRH PG"
+    },
+    "cr_2026_2": {
+      "value": "135(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 135,
+      "counselling_rank": 135,
+      "ai_rank": 22718,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    },
+    "fee_id": 1144154,
+    "fee": "₹8,48,200*",
+    "stipend_year_1": "₹55,700*",
+    "bond_years": "1",
+    "bond_penalty": "₹25,00,000",
+    "beds": "466",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886191,
+    "state": "Chhattisgarh",
+    "institute": {
+      "id": 5341,
+      "name": "Shri Balaji Institute of Medical Science, Raipur",
+      "short_name": "Shri Balaji Inst of MS, Raipur",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 55,
+      "name": "MD Pathology",
+      "short_name": "PATHOLOGY"
+    },
+    "quota": {
+      "id": 493,
+      "name": "Chhattisgarh Domicile",
+      "short_name": "CG Domicile",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Chhattisgarh State Quota"
+    },
+    "category": "UR-Female",
+    "counselling": {
+      "id": 8,
+      "name": "Chhattisgarh - PG Medical",
+      "short_name": "CHHTSGRH PG"
+    },
+    "cr_2026_2": {
+      "value": "646(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 646,
+      "counselling_rank": 646,
+      "ai_rank": 100229,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    },
+    "fee_id": 1144154,
+    "fee": "₹8,48,200*",
+    "stipend_year_1": "₹55,700*",
+    "bond_years": "1",
+    "bond_penalty": "₹25,00,000",
+    "beds": "466",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886192,
+    "state": "Chhattisgarh",
+    "institute": {
+      "id": 5341,
+      "name": "Shri Balaji Institute of Medical Science, Raipur",
+      "short_name": "Shri Balaji Inst of MS, Raipur",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 62,
+      "name": "MD Radio Diagnosis",
+      "short_name": "RADIO DIAGNOSIS"
+    },
+    "quota": {
+      "id": 496,
+      "name": "Chhattisgarh Domicile - NRI",
+      "short_name": "CG Domicile-NRI",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Chhattisgarh NRI Seats"
+    },
+    "category": "UR-Female",
+    "counselling": {
+      "id": 8,
+      "name": "Chhattisgarh - PG Medical",
+      "short_name": "CHHTSGRH PG"
+    },
+    "cr_2026_2": {
+      "value": "593(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 593,
+      "counselling_rank": 593,
+      "ai_rank": 87476,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    },
+    "fee_id": 1144182,
+    "fee": "₹85,50,000*",
+    "stipend_year_1": "₹55,700*",
+    "bond_years": "1",
+    "bond_penalty": "₹25,00,000",
+    "beds": "466",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886193,
+    "state": "Chhattisgarh",
+    "institute": {
+      "id": 5341,
+      "name": "Shri Balaji Institute of Medical Science, Raipur",
+      "short_name": "Shri Balaji Inst of MS, Raipur",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 63,
+      "name": "MD Social & Preventive Medicine",
+      "short_name": "SPM"
+    },
+    "quota": {
+      "id": 493,
+      "name": "Chhattisgarh Domicile",
+      "short_name": "CG Domicile",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Chhattisgarh State Quota"
+    },
+    "category": "UR-Female",
+    "counselling": {
+      "id": 8,
+      "name": "Chhattisgarh - PG Medical",
+      "short_name": "CHHTSGRH PG"
+    },
+    "cr_2026_2": {
+      "value": "537(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 537,
+      "counselling_rank": 537,
+      "ai_rank": 76421,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    },
+    "fee_id": 1144154,
+    "fee": "₹8,48,200*",
+    "stipend_year_1": "₹55,700*",
+    "bond_years": "1",
+    "bond_penalty": "₹25,00,000",
+    "beds": "466",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886194,
+    "state": "Chhattisgarh",
+    "institute": {
+      "id": 5341,
+      "name": "Shri Balaji Institute of Medical Science, Raipur",
+      "short_name": "Shri Balaji Inst of MS, Raipur",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 67,
+      "name": "MD Tuberculosis & Respiratory Diseases",
+      "short_name": "TBRD"
+    },
+    "quota": {
+      "id": 492,
+      "name": "Chhattisgarh MBBS or Inservice",
+      "short_name": "CG MBBS or Ins",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Chhattisgarh State Quota"
+    },
+    "category": "UR-Female",
+    "counselling": {
+      "id": 8,
+      "name": "Chhattisgarh - PG Medical",
+      "short_name": "CHHTSGRH PG"
+    },
+    "cr_2026_2": {
+      "value": "314(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 314,
+      "counselling_rank": 314,
+      "ai_rank": 44206,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    },
+    "fee_id": 1144138,
+    "fee": "₹10,54,000*",
+    "stipend_year_1": "₹55,700*",
+    "bond_years": "1",
+    "bond_penalty": "₹25,00,000",
+    "beds": "466",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886195,
+    "state": "Chhattisgarh",
+    "institute": {
+      "id": 5341,
+      "name": "Shri Balaji Institute of Medical Science, Raipur",
+      "short_name": "Shri Balaji Inst of MS, Raipur",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 68,
+      "name": "MS ENT",
+      "short_name": "ENT"
+    },
+    "quota": {
+      "id": 492,
+      "name": "Chhattisgarh MBBS or Inservice",
+      "short_name": "CG MBBS or Ins",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Chhattisgarh State Quota"
+    },
+    "category": "OBC-Female",
+    "counselling": {
+      "id": 8,
+      "name": "Chhattisgarh - PG Medical",
+      "short_name": "CHHTSGRH PG"
+    },
+    "cr_2026_2": {
+      "value": "595(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 595,
+      "counselling_rank": 595,
+      "ai_rank": 87914,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    },
+    "fee_id": 1144138,
+    "fee": "₹10,54,000*",
+    "stipend_year_1": "₹55,700*",
+    "bond_years": "1",
+    "bond_penalty": "₹25,00,000",
+    "beds": "466",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886196,
+    "state": "Chhattisgarh",
+    "institute": {
+      "id": 5341,
+      "name": "Shri Balaji Institute of Medical Science, Raipur",
+      "short_name": "Shri Balaji Inst of MS, Raipur",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 70,
+      "name": "MS Obstetrics & Gynaecology",
+      "short_name": "OBG"
+    },
+    "quota": {
+      "id": 492,
+      "name": "Chhattisgarh MBBS or Inservice",
+      "short_name": "CG MBBS or Ins",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Chhattisgarh State Quota"
+    },
+    "category": "OBC-Female",
+    "counselling": {
+      "id": 8,
+      "name": "Chhattisgarh - PG Medical",
+      "short_name": "CHHTSGRH PG"
+    },
+    "cr_2026_2": {
+      "value": "368(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 368,
+      "counselling_rank": 368,
+      "ai_rank": 49664,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    },
+    "fee_id": 1144138,
+    "fee": "₹10,54,000*",
+    "stipend_year_1": "₹55,700*",
+    "bond_years": "1",
+    "bond_penalty": "₹25,00,000",
+    "beds": "466",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886197,
+    "state": "Chhattisgarh",
+    "institute": {
+      "id": 5341,
+      "name": "Shri Balaji Institute of Medical Science, Raipur",
+      "short_name": "Shri Balaji Inst of MS, Raipur",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 70,
+      "name": "MS Obstetrics & Gynaecology",
+      "short_name": "OBG"
+    },
+    "quota": {
+      "id": 493,
+      "name": "Chhattisgarh Domicile",
+      "short_name": "CG Domicile",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Chhattisgarh State Quota"
+    },
+    "category": "OBC-Female",
+    "counselling": {
+      "id": 8,
+      "name": "Chhattisgarh - PG Medical",
+      "short_name": "CHHTSGRH PG"
+    },
+    "cr_2026_2": {
+      "value": "451(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 451,
+      "counselling_rank": 451,
+      "ai_rank": 61125,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    },
+    "fee_id": 1144154,
+    "fee": "₹8,48,200*",
+    "stipend_year_1": "₹55,700*",
+    "bond_years": "1",
+    "bond_penalty": "₹25,00,000",
+    "beds": "466",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886198,
+    "state": "Chhattisgarh",
+    "institute": {
+      "id": 6112,
+      "name": "Government Medical College, Korba",
+      "short_name": "Government Med Coll, Korba",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 46,
+      "name": "MD General Medicine",
+      "short_name": "GENERAL MEDICINE"
+    },
+    "quota": {
+      "id": 492,
+      "name": "Chhattisgarh MBBS or Inservice",
+      "short_name": "CG MBBS or Ins",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Chhattisgarh State Quota"
+    },
+    "category": "UR",
+    "counselling": {
+      "id": 8,
+      "name": "Chhattisgarh - PG Medical",
+      "short_name": "CHHTSGRH PG"
+    },
+    "cr_2026_2": {
+      "value": "26(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 26,
+      "counselling_rank": 26,
+      "ai_rank": 7104,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    },
+    "fee_id": 1144106,
+    "fee": "₹20,000*",
+    "stipend_year_1": "₹67,500*",
+    "bond_years": "2*",
+    "bond_penalty": "₹50,00,000*",
+    "beds": "430",
     "choice_list_count": 0
   }
 ]

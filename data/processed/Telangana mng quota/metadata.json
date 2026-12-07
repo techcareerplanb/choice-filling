@@ -1,11 +1,12 @@
 {
   "datasetVersion": "1.0.0",
   "source": "Telangana mng quota.json",
-  "retrievedAt": "2026-11-23T11:39:37.601Z",
-  "recordCount": 750,
+  "retrievedAt": "2026-12-07T07:18:45.571Z",
+  "recordCount": 957,
   "historicalYears": [
     2024,
-    2025
+    2025,
+    2026
   ],
   "availableRounds": [
     1,
@@ -16,5 +17,5 @@
     5,
     6
   ],
-  "generatedAt": "2026-11-23T11:39:37.602Z"
+  "generatedAt": "2026-12-07T07:18:45.572Z"
 }

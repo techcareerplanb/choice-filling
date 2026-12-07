@@ -111,7 +111,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹10,00,000*",
     "beds": "625",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "1501(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 1501,
+      "counselling_rank": 1501,
+      "ai_rank": 1501,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 382406,
@@ -225,7 +236,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "2080",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "3703(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 3703,
+      "counselling_rank": 3703,
+      "ai_rank": 3703,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 429176,
@@ -376,7 +398,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "2080",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "7118(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 7118,
+      "counselling_rank": 7118,
+      "ai_rank": 7118,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 382440,
@@ -549,7 +582,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "2080",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "6212(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 6212,
+      "counselling_rank": 6212,
+      "ai_rank": 6212,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 429160,
@@ -917,7 +961,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "705",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "11673(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 11673,
+      "counselling_rank": 11673,
+      "ai_rank": 11673,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 382450,
@@ -987,7 +1042,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "2080",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "7547(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 7547,
+      "counselling_rank": 7547,
+      "ai_rank": 7547,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 382461,
@@ -1079,7 +1145,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "2080",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "7791(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 7791,
+      "counselling_rank": 7791,
+      "ai_rank": 7791,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 429236,
@@ -1182,7 +1259,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "705",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "12012(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 12012,
+      "counselling_rank": 12012,
+      "ai_rank": 12012,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 429164,
@@ -1528,7 +1616,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "705",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "8344(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 8344,
+      "counselling_rank": 8344,
+      "ai_rank": 8344,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 404179,
@@ -1598,7 +1697,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "2080",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "13912(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 13912,
+      "counselling_rank": 13912,
+      "ai_rank": 13912,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 521278,
@@ -2040,7 +2150,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "2080",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "15160(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 15160,
+      "counselling_rank": 15160,
+      "ai_rank": 15160,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 442283,
@@ -2121,7 +2242,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "705",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "18037(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 18037,
+      "counselling_rank": 18037,
+      "ai_rank": 18037,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 501134,
@@ -2423,7 +2555,18 @@
     "bond_years": "0",
     "bond_penalty": "₹0",
     "beds": "775",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "17987(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 17987,
+      "counselling_rank": 17987,
+      "ai_rank": 17987,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 516714,
@@ -2618,7 +2761,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "2080",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "17369(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 17369,
+      "counselling_rank": 17369,
+      "ai_rank": 17369,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 382411,
@@ -2721,7 +2875,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "2080",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "22232(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 22232,
+      "counselling_rank": 22232,
+      "ai_rank": 22232,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 442324,
@@ -2824,7 +2989,18 @@
     "bond_years": "0",
     "bond_penalty": "₹0",
     "beds": "744",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "21791(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 21791,
+      "counselling_rank": 21791,
+      "ai_rank": 21791,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 404169,
@@ -2916,7 +3092,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "2080",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "11924(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 11924,
+      "counselling_rank": 11924,
+      "ai_rank": 11924,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 382593,
@@ -3019,7 +3206,18 @@
     "bond_years": "0",
     "bond_penalty": "₹0",
     "beds": "680",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "13583(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 13583,
+      "counselling_rank": 13583,
+      "ai_rank": 13583,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 442334,
@@ -3181,7 +3379,18 @@
     "bond_years": "0",
     "bond_penalty": "₹0",
     "beds": "775",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "30292(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 30292,
+      "counselling_rank": 30292,
+      "ai_rank": 30292,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 429189,
@@ -3693,7 +3902,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "705",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "14456(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 14456,
+      "counselling_rank": 14456,
+      "ai_rank": 14456,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 429197,
@@ -3774,7 +3994,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "2080",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "36413(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 36413,
+      "counselling_rank": 36413,
+      "ai_rank": 36413,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 521283,
@@ -4050,7 +4281,18 @@
     "bond_years": "0",
     "bond_penalty": "₹0",
     "beds": "744",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "38018(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 38018,
+      "counselling_rank": 38018,
+      "ai_rank": 38018,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 516722,
@@ -4282,7 +4524,18 @@
     "bond_years": "0",
     "bond_penalty": "₹0",
     "beds": "744",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "40078(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 40078,
+      "counselling_rank": 40078,
+      "ai_rank": 40078,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 382601,
@@ -4374,7 +4627,18 @@
     "bond_years": "0",
     "bond_penalty": "₹0",
     "beds": "680",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "34581(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 34581,
+      "counselling_rank": 34581,
+      "ai_rank": 34581,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 429186,
@@ -4455,7 +4719,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "2080",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "74756(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 74756,
+      "counselling_rank": 74756,
+      "ai_rank": 74756,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 429172,
@@ -4606,7 +4881,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "2080",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "11833(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 11833,
+      "counselling_rank": 11833,
+      "ai_rank": 11833,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 442347,
@@ -5066,7 +5352,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "705",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "19677(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 19677,
+      "counselling_rank": 19677,
+      "ai_rank": 19677,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 429148,
@@ -5331,7 +5628,18 @@
     "bond_years": "0",
     "bond_penalty": "₹0",
     "beds": "775",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "35040(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 35040,
+      "counselling_rank": 35040,
+      "ai_rank": 35040,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 429217,
@@ -5471,7 +5779,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "2080",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "64608(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 64608,
+      "counselling_rank": 64608,
+      "ai_rank": 64608,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 429270,
@@ -5644,7 +5963,18 @@
     "bond_years": "Info Not Available",
     "bond_penalty": "Info not available",
     "beds": "720",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "71340(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 71340,
+      "counselling_rank": 71340,
+      "ai_rank": 71340,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 516653,
@@ -5725,7 +6055,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "2080",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "38694(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 38694,
+      "counselling_rank": 38694,
+      "ai_rank": 38694,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 521282,
@@ -5913,7 +6254,18 @@
     "bond_years": "1",
     "bond_penalty": "₹10,00,000",
     "beds": "-",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "58957(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 58957,
+      "counselling_rank": 58957,
+      "ai_rank": 58957,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 404205,
@@ -6108,7 +6460,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "705",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "43264(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 43264,
+      "counselling_rank": 43264,
+      "ai_rank": 43264,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 516688,
@@ -6259,7 +6622,18 @@
     "bond_years": "Info Not Available",
     "bond_penalty": "Info not available",
     "beds": "720",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "48242(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 48242,
+      "counselling_rank": 48242,
+      "ai_rank": 48242,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 382378,
@@ -6399,7 +6773,18 @@
     "bond_years": "0",
     "bond_penalty": "₹0",
     "beds": "744",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "67263(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 67263,
+      "counselling_rank": 67263,
+      "ai_rank": 67263,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 521281,
@@ -6782,7 +7167,18 @@
     "bond_years": "0",
     "bond_penalty": "₹0",
     "beds": "680",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "31877(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 31877,
+      "counselling_rank": 31877,
+      "ai_rank": 31877,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 442369,
@@ -6874,7 +7270,18 @@
     "bond_years": "0",
     "bond_penalty": "₹0",
     "beds": "744",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "52458(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 52458,
+      "counselling_rank": 52458,
+      "ai_rank": 52458,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 516671,
@@ -6944,7 +7351,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "705",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "46019(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 46019,
+      "counselling_rank": 46019,
+      "ai_rank": 46019,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 516745,
@@ -7176,7 +7594,18 @@
     "bond_years": "Info Not Available",
     "bond_penalty": "Info not available",
     "beds": "720",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "88272(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 88272,
+      "counselling_rank": 88272,
+      "ai_rank": 88272,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 516707,
@@ -7246,7 +7675,18 @@
     "bond_years": "0",
     "bond_penalty": "₹0",
     "beds": "775",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "42025(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 42025,
+      "counselling_rank": 42025,
+      "ai_rank": 42025,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 429279,
@@ -7430,7 +7870,18 @@
     "bond_years": "0",
     "bond_penalty": "₹0",
     "beds": "744",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "52806(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 52806,
+      "counselling_rank": 52806,
+      "ai_rank": 52806,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 442336,
@@ -7721,7 +8172,18 @@
     "bond_years": "Info Not Available",
     "bond_penalty": "Info not available",
     "beds": "720",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "58795(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 58795,
+      "counselling_rank": 58795,
+      "ai_rank": 58795,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 429319,
@@ -8358,7 +8820,18 @@
     "bond_years": "0",
     "bond_penalty": "₹0",
     "beds": "775",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "55494(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 55494,
+      "counselling_rank": 55494,
+      "ai_rank": 55494,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 382598,
@@ -8461,7 +8934,18 @@
     "bond_years": "0",
     "bond_penalty": "₹0",
     "beds": "680",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "54161(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 54161,
+      "counselling_rank": 54161,
+      "ai_rank": 54161,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 382493,
@@ -8564,7 +9048,18 @@
     "bond_years": "Info Not Available",
     "bond_penalty": "Info not available",
     "beds": "720",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "63540(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 63540,
+      "counselling_rank": 63540,
+      "ai_rank": 63540,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 523802,
@@ -8704,7 +9199,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "2080",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "50397(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 50397,
+      "counselling_rank": 50397,
+      "ai_rank": 50397,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 429340,
@@ -8866,7 +9372,18 @@
     "bond_years": "0",
     "bond_penalty": "₹0",
     "beds": "775",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "47405(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 47405,
+      "counselling_rank": 47405,
+      "ai_rank": 47405,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 429152,
@@ -8947,7 +9464,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "2080",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "43387(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 43387,
+      "counselling_rank": 43387,
+      "ai_rank": 43387,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 442353,
@@ -9234,7 +9762,18 @@
     "bond_years": "Info Not Available",
     "bond_penalty": "Info not available",
     "beds": "720",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "70254(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 70254,
+      "counselling_rank": 70254,
+      "ai_rank": 70254,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 429192,
@@ -9396,7 +9935,18 @@
     "bond_years": "Info Not Available",
     "bond_penalty": "Info not available",
     "beds": "720",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "51559(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 51559,
+      "counselling_rank": 51559,
+      "ai_rank": 51559,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 523812,
@@ -9444,7 +9994,18 @@
     "bond_years": "0",
     "bond_penalty": "₹0",
     "beds": "744",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "71050(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 71050,
+      "counselling_rank": 71050,
+      "ai_rank": 71050,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 382409,
@@ -9536,7 +10097,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "2080",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "40314(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 40314,
+      "counselling_rank": 40314,
+      "ai_rank": 40314,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 501142,
@@ -9742,7 +10314,18 @@
     "bond_years": "Info Not Available",
     "bond_penalty": "Info not available",
     "beds": "720",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "101680(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 101680,
+      "counselling_rank": 101680,
+      "ai_rank": 101680,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 516731,
@@ -10033,7 +10616,18 @@
     "bond_years": "1",
     "bond_penalty": "₹10,00,000",
     "beds": "-",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "52140(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 52140,
+      "counselling_rank": 52140,
+      "ai_rank": 52140,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 516679,
@@ -10431,7 +11025,18 @@
     "bond_years": "1",
     "bond_penalty": "₹10,00,000",
     "beds": "-",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "59196(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 59196,
+      "counselling_rank": 59196,
+      "ai_rank": 59196,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 516676,
@@ -10862,7 +11467,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "705",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "50495(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 50495,
+      "counselling_rank": 50495,
+      "ai_rank": 50495,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 521294,
@@ -10921,7 +11537,18 @@
     "bond_years": "1",
     "bond_penalty": "₹10,00,000",
     "beds": "-",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "108808(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 108808,
+      "counselling_rank": 108808,
+      "ai_rank": 108808,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 382555,
@@ -11083,7 +11710,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "705",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "51026(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 51026,
+      "counselling_rank": 51026,
+      "ai_rank": 51026,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 521305,
@@ -11153,7 +11791,18 @@
     "bond_years": "1",
     "bond_penalty": "₹10,00,000",
     "beds": "-",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "74406(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 74406,
+      "counselling_rank": 74406,
+      "ai_rank": 74406,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 429205,
@@ -11256,7 +11905,18 @@
     "bond_years": "Info Not Available",
     "bond_penalty": "Info not available",
     "beds": "720",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "116559(2)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 116559,
+      "counselling_rank": 116559,
+      "ai_rank": 116559,
+      "allotments_count": 2,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 442384,
@@ -12114,7 +12774,18 @@
     "bond_years": "0",
     "bond_penalty": "₹0",
     "beds": "744",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "79802(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 79802,
+      "counselling_rank": 79802,
+      "ai_rank": 79802,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 516708,
@@ -12276,7 +12947,18 @@
     "bond_years": "0",
     "bond_penalty": "₹0",
     "beds": "744",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "89792(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 89792,
+      "counselling_rank": 89792,
+      "ai_rank": 89792,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 450189,
@@ -12508,7 +13190,18 @@
     "bond_years": "Info Not Available",
     "bond_penalty": "Info not available",
     "beds": "320",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "75859(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 75859,
+      "counselling_rank": 75859,
+      "ai_rank": 75859,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 429222,
@@ -12567,7 +13260,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "705",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "44736(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 44736,
+      "counselling_rank": 44736,
+      "ai_rank": 44736,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 382602,
@@ -12659,7 +13363,18 @@
     "bond_years": "0",
     "bond_penalty": "₹0",
     "beds": "680",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "53976(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 53976,
+      "counselling_rank": 53976,
+      "ai_rank": 53976,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 382383,
@@ -12865,7 +13580,18 @@
     "bond_years": "Info Not Available",
     "bond_penalty": "Info not available",
     "beds": "320",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "76509(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 76509,
+      "counselling_rank": 76509,
+      "ai_rank": 76509,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 442316,
@@ -12968,7 +13694,18 @@
     "bond_years": "Info Not Available",
     "bond_penalty": "Info not available",
     "beds": "320",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "67464(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 67464,
+      "counselling_rank": 67464,
+      "ai_rank": 67464,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 404193,
@@ -13049,7 +13786,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "500",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "70049(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 70049,
+      "counselling_rank": 70049,
+      "ai_rank": 70049,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 516686,
@@ -13377,7 +14125,18 @@
     "bond_years": "0",
     "bond_penalty": "₹0",
     "beds": "680",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "57063(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 57063,
+      "counselling_rank": 57063,
+      "ai_rank": 57063,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 382595,
@@ -13491,7 +14250,18 @@
     "bond_years": "0",
     "bond_penalty": "₹0",
     "beds": "680",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "74742(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 74742,
+      "counselling_rank": 74742,
+      "ai_rank": 74742,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 382557,
@@ -13631,7 +14401,18 @@
     "bond_years": "0",
     "bond_penalty": "₹0",
     "beds": "744",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "61965(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 61965,
+      "counselling_rank": 61965,
+      "ai_rank": 61965,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 429309,
@@ -13841,7 +14622,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "506",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "58635(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 58635,
+      "counselling_rank": 58635,
+      "ai_rank": 58635,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 501092,
@@ -14165,7 +14957,18 @@
     "bond_years": "1",
     "bond_penalty": "₹10,00,000",
     "beds": "-",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "61387(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 61387,
+      "counselling_rank": 61387,
+      "ai_rank": 61387,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 382549,
@@ -14338,7 +15141,18 @@
     "bond_years": "0",
     "bond_penalty": "₹0",
     "beds": "744",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "73320(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 73320,
+      "counselling_rank": 73320,
+      "ai_rank": 73320,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 442340,
@@ -14408,7 +15222,18 @@
     "bond_years": "0",
     "bond_penalty": "₹0",
     "beds": "744",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "56323(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 56323,
+      "counselling_rank": 56323,
+      "ai_rank": 56323,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 501135,
@@ -14478,7 +15303,18 @@
     "bond_years": "0",
     "bond_penalty": "₹0",
     "beds": "744",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "58086(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 58086,
+      "counselling_rank": 58086,
+      "ai_rank": 58086,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 516725,
@@ -14721,7 +15557,18 @@
     "bond_years": "Info Not Available",
     "bond_penalty": "Info not available",
     "beds": "720",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "110377(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 110377,
+      "counselling_rank": 110377,
+      "ai_rank": 110377,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 404191,
@@ -14975,7 +15822,18 @@
     "bond_years": "0",
     "bond_penalty": "₹0",
     "beds": "744",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "87176(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 87176,
+      "counselling_rank": 87176,
+      "ai_rank": 87176,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 442327,
@@ -15251,7 +16109,18 @@
     "bond_years": "Info Not Available",
     "bond_penalty": "Info not available",
     "beds": "720",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "84437(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 84437,
+      "counselling_rank": 84437,
+      "ai_rank": 84437,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 442363,
@@ -16076,7 +16945,18 @@
     "bond_years": "0",
     "bond_penalty": "₹0",
     "beds": "744",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "116655(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 116655,
+      "counselling_rank": 116655,
+      "ai_rank": 116655,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 382487,
@@ -16168,7 +17048,18 @@
     "bond_years": "Info Not Available",
     "bond_penalty": "Info not available",
     "beds": "720",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "103122(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 103122,
+      "counselling_rank": 103122,
+      "ai_rank": 103122,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 442322,
@@ -17026,7 +17917,18 @@
     "bond_years": "1",
     "bond_penalty": "₹10,00,000",
     "beds": "-",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "84799(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 84799,
+      "counselling_rank": 84799,
+      "ai_rank": 84799,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 523753,
@@ -17155,7 +18057,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "300",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "129238(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 129238,
+      "counselling_rank": 129238,
+      "ai_rank": 129238,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 382418,
@@ -17247,7 +18160,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "2080",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "84120(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 84120,
+      "counselling_rank": 84120,
+      "ai_rank": 84120,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 521307,
@@ -17306,7 +18230,18 @@
     "bond_years": "1",
     "bond_penalty": "₹10,00,000",
     "beds": "-",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "108716(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 108716,
+      "counselling_rank": 108716,
+      "ai_rank": 108716,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 429274,
@@ -17619,7 +18554,18 @@
     "bond_years": "Info Not Available",
     "bond_penalty": "Info not available",
     "beds": "720",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "106555(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 106555,
+      "counselling_rank": 106555,
+      "ai_rank": 106555,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 382488,
@@ -17733,7 +18679,18 @@
     "bond_years": "Info Not Available",
     "bond_penalty": "Info not available",
     "beds": "720",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "114153(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 114153,
+      "counselling_rank": 114153,
+      "ai_rank": 114153,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 505137,
@@ -17965,7 +18922,18 @@
     "bond_years": "0",
     "bond_penalty": "₹0",
     "beds": "744",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "75866(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 75866,
+      "counselling_rank": 75866,
+      "ai_rank": 75866,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 523806,
@@ -18676,7 +19644,18 @@
     "bond_years": "Info Not Available",
     "bond_penalty": "Info not available",
     "beds": "720",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "109974(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 109974,
+      "counselling_rank": 109974,
+      "ai_rank": 109974,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 382529,
@@ -18919,7 +19898,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "705",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "82428(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 82428,
+      "counselling_rank": 82428,
+      "ai_rank": 82428,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 521308,
@@ -18989,7 +19979,18 @@
     "bond_years": "1",
     "bond_penalty": "₹10,00,000",
     "beds": "-",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "119252(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 119252,
+      "counselling_rank": 119252,
+      "ai_rank": 119252,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 429224,
@@ -19210,7 +20211,18 @@
     "bond_years": "0",
     "bond_penalty": "₹0",
     "beds": "744",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "114621(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 114621,
+      "counselling_rank": 114621,
+      "ai_rank": 114621,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 382594,
@@ -19269,7 +20281,18 @@
     "bond_years": "0",
     "bond_penalty": "₹0",
     "beds": "680",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "75791(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 75791,
+      "counselling_rank": 75791,
+      "ai_rank": 75791,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 516644,
@@ -19652,7 +20675,18 @@
     "bond_years": "1",
     "bond_penalty": "₹10,00,000",
     "beds": "-",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "113752(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 113752,
+      "counselling_rank": 113752,
+      "ai_rank": 113752,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 501057,
@@ -20087,7 +21121,18 @@
     "bond_years": "Info Not Available",
     "bond_penalty": "Info not available",
     "beds": "720",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "104715(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 104715,
+      "counselling_rank": 104715,
+      "ai_rank": 104715,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 382495,
@@ -20190,7 +21235,18 @@
     "bond_years": "Info Not Available",
     "bond_penalty": "Info not available",
     "beds": "720",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "102623(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 102623,
+      "counselling_rank": 102623,
+      "ai_rank": 102623,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 382584,
@@ -20293,7 +21349,18 @@
     "bond_years": "0",
     "bond_penalty": "₹0",
     "beds": "680",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "80346(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 80346,
+      "counselling_rank": 80346,
+      "ai_rank": 80346,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 521289,
@@ -20352,7 +21419,18 @@
     "bond_years": "1",
     "bond_penalty": "₹10,00,000",
     "beds": "-",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "116601(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 116601,
+      "counselling_rank": 116601,
+      "ai_rank": 116601,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 429327,
@@ -20846,7 +21924,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "Info Not Available",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "116165(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 116165,
+      "counselling_rank": 116165,
+      "ai_rank": 116165,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 525157,
@@ -20953,7 +22042,18 @@
     "bond_years": "1",
     "bond_penalty": "₹10,00,000",
     "beds": "-",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "115235(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 115235,
+      "counselling_rank": 115235,
+      "ai_rank": 115235,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 442287,
@@ -21078,7 +22178,18 @@
     "bond_years": "Info Not Available",
     "bond_penalty": "Info not available",
     "beds": "320",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "105598(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 105598,
+      "counselling_rank": 105598,
+      "ai_rank": 105598,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 523792,
@@ -21185,7 +22296,18 @@
     "bond_years": "1",
     "bond_penalty": "₹10,00,000",
     "beds": "-",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "140032(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 140032,
+      "counselling_rank": 140032,
+      "ai_rank": 140032,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 442261,
@@ -22301,7 +23423,18 @@
     "bond_years": "0",
     "bond_penalty": "₹0",
     "beds": "744",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "101603(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 101603,
+      "counselling_rank": 101603,
+      "ai_rank": 101603,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 382596,
@@ -23528,7 +24661,18 @@
     "bond_years": "0",
     "bond_penalty": "₹0",
     "beds": "680",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "100127(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 100127,
+      "counselling_rank": 100127,
+      "ai_rank": 100127,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 429291,
@@ -23727,7 +24871,18 @@
     "bond_years": "0",
     "bond_penalty": "₹0",
     "beds": "775",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "96836(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 96836,
+      "counselling_rank": 96836,
+      "ai_rank": 96836,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 516666,
@@ -24704,7 +25859,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "300",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "132287(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 132287,
+      "counselling_rank": 132287,
+      "ai_rank": 132287,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 450162,
@@ -24833,7 +25999,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "705",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "108248(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 108248,
+      "counselling_rank": 108248,
+      "ai_rank": 108248,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 404219,
@@ -25087,7 +26264,18 @@
     "bond_years": "0",
     "bond_penalty": "₹0",
     "beds": "775",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "93406(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 93406,
+      "counselling_rank": 93406,
+      "ai_rank": 93406,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 525159,
@@ -25817,7 +27005,18 @@
     "bond_years": "Info Not Available",
     "bond_penalty": "Info not available",
     "beds": "320",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "126038(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 126038,
+      "counselling_rank": 126038,
+      "ai_rank": 126038,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 525167,
@@ -26986,7 +28185,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "705",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "127803(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 127803,
+      "counselling_rank": 127803,
+      "ai_rank": 127803,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 521296,
@@ -27170,7 +28380,18 @@
     "bond_years": "Info Not Available",
     "bond_penalty": "Info not available",
     "beds": "720",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "131033(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 131033,
+      "counselling_rank": 131033,
+      "ai_rank": 131033,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 382568,
@@ -28003,7 +29224,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "2080",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "120860(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 120860,
+      "counselling_rank": 120860,
+      "ai_rank": 120860,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 516660,
@@ -28158,7 +29390,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "2080",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "111558(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 111558,
+      "counselling_rank": 111558,
+      "ai_rank": 111558,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 521306,
@@ -28523,7 +29766,18 @@
     "bond_years": "Info Not Available",
     "bond_penalty": "Info not available",
     "beds": "720",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "119998(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 119998,
+      "counselling_rank": 119998,
+      "ai_rank": 119998,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 523745,
@@ -29585,7 +30839,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "2080",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "1170(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 1170,
+      "counselling_rank": 1170,
+      "ai_rank": 1170,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 382600,
@@ -29644,7 +30909,18 @@
     "bond_years": "0",
     "bond_penalty": "₹0",
     "beds": "680",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "32365(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 32365,
+      "counselling_rank": 32365,
+      "ai_rank": 32365,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 382396,
@@ -29725,7 +31001,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "2080",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "2625(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 2625,
+      "counselling_rank": 2625,
+      "ai_rank": 2625,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 516718,
@@ -29784,7 +31071,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹10,00,000*",
     "beds": "625",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "4879(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 4879,
+      "counselling_rank": 4879,
+      "ai_rank": 4879,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 404151,
@@ -30149,7 +31447,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "2080",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "5856(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 5856,
+      "counselling_rank": 5856,
+      "ai_rank": 5856,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 525309,
@@ -30735,7 +32044,18 @@
     "bond_years": "0",
     "bond_penalty": "₹0",
     "beds": "775",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "8037(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 8037,
+      "counselling_rank": 8037,
+      "ai_rank": 8037,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 525311,
@@ -31063,7 +32383,18 @@
     "bond_years": "0",
     "bond_penalty": "₹0",
     "beds": "775",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "27523(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 27523,
+      "counselling_rank": 27523,
+      "ai_rank": 27523,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 516709,
@@ -31653,7 +32984,18 @@
     "bond_years": "0",
     "bond_penalty": "₹0",
     "beds": "680",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "141308(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 141308,
+      "counselling_rank": 141308,
+      "ai_rank": 141308,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 505151,
@@ -31771,7 +33113,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "2080",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "22988(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 22988,
+      "counselling_rank": 22988,
+      "ai_rank": 22988,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 382454,
@@ -31911,7 +33264,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "2080",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "24429(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 24429,
+      "counselling_rank": 24429,
+      "ai_rank": 24429,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 521279,
@@ -32066,7 +33430,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "2080",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "20172(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 20172,
+      "counselling_rank": 20172,
+      "ai_rank": 20172,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 404162,
@@ -32125,7 +33500,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "2080",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "20241(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 20241,
+      "counselling_rank": 20241,
+      "ai_rank": 20241,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 446245,
@@ -32276,7 +33662,18 @@
     "bond_years": "0",
     "bond_penalty": "₹0",
     "beds": "744",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "51023(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 51023,
+      "counselling_rank": 51023,
+      "ai_rank": 51023,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 516720,
@@ -32626,7 +34023,18 @@
     "bond_years": "0",
     "bond_penalty": "₹0",
     "beds": "775",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "41896(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 41896,
+      "counselling_rank": 41896,
+      "ai_rank": 41896,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 516655,
@@ -32969,7 +34377,18 @@
     "bond_years": "Info Not Available",
     "bond_penalty": "Info not available",
     "beds": "720",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "72129(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 72129,
+      "counselling_rank": 72129,
+      "ai_rank": 72129,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 501049,
@@ -33039,7 +34458,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "2080",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "49309(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 49309,
+      "counselling_rank": 49309,
+      "ai_rank": 49309,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 521277,
@@ -33087,7 +34517,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "200",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "108319(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 108319,
+      "counselling_rank": 108319,
+      "ai_rank": 108319,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 521293,
@@ -33135,7 +34576,18 @@
     "bond_years": "1",
     "bond_penalty": "₹10,00,000",
     "beds": "-",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "66311(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 66311,
+      "counselling_rank": 66311,
+      "ai_rank": 66311,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 516723,
@@ -33360,7 +34812,18 @@
     "bond_years": "1",
     "bond_penalty": "₹10,00,000",
     "beds": "-",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "80344(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 80344,
+      "counselling_rank": 80344,
+      "ai_rank": 80344,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 429310,
@@ -33515,7 +34978,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "2080",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "98841(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 98841,
+      "counselling_rank": 98841,
+      "ai_rank": 98841,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 501072,
@@ -33906,7 +35380,18 @@
     "bond_years": "1",
     "bond_penalty": "₹10,00,000",
     "beds": "-",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "113359(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 113359,
+      "counselling_rank": 113359,
+      "ai_rank": 113359,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 516697,
@@ -34109,7 +35594,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "556",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "45527(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 45527,
+      "counselling_rank": 45527,
+      "ai_rank": 45527,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 521284,
@@ -34330,7 +35826,18 @@
     "bond_years": "Info Not Available",
     "bond_penalty": "Info not available",
     "beds": "320",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "85632(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 85632,
+      "counselling_rank": 85632,
+      "ai_rank": 85632,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 521275,
@@ -35119,7 +36626,18 @@
     "bond_years": "Info Not Available",
     "bond_penalty": "Info not available",
     "beds": "320",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "139898(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 139898,
+      "counselling_rank": 139898,
+      "ai_rank": 139898,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 382431,
@@ -35307,7 +36825,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "2080",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "74489(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 74489,
+      "counselling_rank": 74489,
+      "ai_rank": 74489,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 516675,
@@ -36188,7 +37717,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "506",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "49057(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 49057,
+      "counselling_rank": 49057,
+      "ai_rank": 49057,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 516652,
@@ -36642,7 +38182,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "506",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "66266(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 66266,
+      "counselling_rank": 66266,
+      "ai_rank": 66266,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 516742,
@@ -37247,7 +38798,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "2080",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "672(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 672,
+      "counselling_rank": 672,
+      "ai_rank": 672,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 501115,
@@ -37376,7 +38938,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹10,00,000*",
     "beds": "625",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "934(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 934,
+      "counselling_rank": 934,
+      "ai_rank": 934,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 404152,
@@ -37962,7 +39535,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹10,00,000*",
     "beds": "625",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "3711(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 3711,
+      "counselling_rank": 3711,
+      "ai_rank": 3711,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 382624,
@@ -38257,7 +39841,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "2080",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "10568(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 10568,
+      "counselling_rank": 10568,
+      "ai_rank": 10568,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 442278,
@@ -38434,7 +40029,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹10,00,000*",
     "beds": "625",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "13749(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 13749,
+      "counselling_rank": 13749,
+      "ai_rank": 13749,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 501113,
@@ -38563,7 +40169,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "705",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "12184(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 12184,
+      "counselling_rank": 12184,
+      "ai_rank": 12184,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 382554,
@@ -39061,7 +40678,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "705",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "25036(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 25036,
+      "counselling_rank": 25036,
+      "ai_rank": 25036,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 442297,
@@ -39334,7 +40962,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹10,00,000*",
     "beds": "625",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "18729(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 18729,
+      "counselling_rank": 18729,
+      "ai_rank": 18729,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 446233,
@@ -39655,7 +41294,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "705",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "19348(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 19348,
+      "counselling_rank": 19348,
+      "ai_rank": 19348,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 505141,
@@ -40378,7 +42028,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹10,00,000*",
     "beds": "625",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "28409(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 28409,
+      "counselling_rank": 28409,
+      "ai_rank": 28409,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 505158,
@@ -40898,7 +42559,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "705",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "32888(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 32888,
+      "counselling_rank": 32888,
+      "ai_rank": 32888,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 382430,
@@ -41385,7 +43057,18 @@
     "bond_years": "0",
     "bond_penalty": "₹0",
     "beds": "775",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "53716(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 53716,
+      "counselling_rank": 53716,
+      "ai_rank": 53716,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 429290,
@@ -45160,7 +46843,18 @@
     "bond_years": "0",
     "bond_penalty": "₹0",
     "beds": "744",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "90121(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 90121,
+      "counselling_rank": 90121,
+      "ai_rank": 90121,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 501109,
@@ -45857,7 +47551,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "506",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "73840(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 73840,
+      "counselling_rank": 73840,
+      "ai_rank": 73840,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 501123,
@@ -47159,7 +48864,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "300",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "109063(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 109063,
+      "counselling_rank": 109063,
+      "ai_rank": 109063,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 501091,
@@ -47528,7 +49244,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹10,00,000*",
     "beds": "625",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "101069(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 101069,
+      "counselling_rank": 101069,
+      "ai_rank": 101069,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 382538,
@@ -47856,7 +49583,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹10,00,000*",
     "beds": "625",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "80845(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 80845,
+      "counselling_rank": 80845,
+      "ai_rank": 80845,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 429165,
@@ -48749,7 +50487,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "506",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "71812(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 71812,
+      "counselling_rank": 71812,
+      "ai_rank": 71812,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 501137,
@@ -49627,7 +51376,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "705",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "131761(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 131761,
+      "counselling_rank": 131761,
+      "ai_rank": 131761,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 382587,
@@ -51570,7 +53330,18 @@
     "bond_years": "0",
     "bond_penalty": "₹0",
     "beds": "775",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "75878(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 75878,
+      "counselling_rank": 75878,
+      "ai_rank": 75878,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 882812,
@@ -51607,7 +53378,18 @@
     "bond_years": "0",
     "bond_penalty": "₹0",
     "beds": "775",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "12623(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 12623,
+      "counselling_rank": 12623,
+      "ai_rank": 12623,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 882813,
@@ -51681,7 +53463,18 @@
     "bond_years": "0",
     "bond_penalty": "₹0",
     "beds": "775",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "136359(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 136359,
+      "counselling_rank": 136359,
+      "ai_rank": 136359,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 882815,
@@ -52125,7 +53918,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "506",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "32870(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 32870,
+      "counselling_rank": 32870,
+      "ai_rank": 32870,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 882827,
@@ -52162,7 +53966,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "506",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "133471(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 133471,
+      "counselling_rank": 133471,
+      "ai_rank": 133471,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 882828,
@@ -52347,7 +54162,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "506",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "93417(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 93417,
+      "counselling_rank": 93417,
+      "ai_rank": 93417,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 882833,
@@ -52384,7 +54210,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "506",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "141248(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 141248,
+      "counselling_rank": 141248,
+      "ai_rank": 141248,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 882834,
@@ -52458,7 +54295,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "200",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "158982(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 158982,
+      "counselling_rank": 158982,
+      "ai_rank": 158982,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 882836,
@@ -52532,7 +54380,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "Info Not Available",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "122440(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 122440,
+      "counselling_rank": 122440,
+      "ai_rank": 122440,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 882838,
@@ -52643,7 +54502,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "Info Not Available",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "129749(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 129749,
+      "counselling_rank": 129749,
+      "ai_rank": 129749,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 882841,
@@ -52754,7 +54624,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹10,00,000*",
     "beds": "625",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "4363(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 4363,
+      "counselling_rank": 4363,
+      "ai_rank": 4363,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 882844,
@@ -52791,7 +54672,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹10,00,000*",
     "beds": "625",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "10006(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 10006,
+      "counselling_rank": 10006,
+      "ai_rank": 10006,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 882845,
@@ -52828,7 +54720,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹10,00,000*",
     "beds": "625",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "57437(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 57437,
+      "counselling_rank": 57437,
+      "ai_rank": 57437,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 882846,
@@ -52902,7 +54805,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹10,00,000*",
     "beds": "625",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "136343(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 136343,
+      "counselling_rank": 136343,
+      "ai_rank": 136343,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 882848,
@@ -52939,7 +54853,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹10,00,000*",
     "beds": "625",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "62957(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 62957,
+      "counselling_rank": 62957,
+      "ai_rank": 62957,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 882849,
@@ -52976,7 +54901,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹10,00,000*",
     "beds": "625",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "8531(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 8531,
+      "counselling_rank": 8531,
+      "ai_rank": 8531,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 882850,
@@ -53087,7 +55023,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹10,00,000*",
     "beds": "625",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "8420(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 8420,
+      "counselling_rank": 8420,
+      "ai_rank": 8420,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 882853,
@@ -53161,7 +55108,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹10,00,000*",
     "beds": "625",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "73681(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 73681,
+      "counselling_rank": 73681,
+      "ai_rank": 73681,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 882855,
@@ -53198,7 +55156,18 @@
     "bond_years": "2*",
     "bond_penalty": "₹10,00,000*",
     "beds": "625",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "22186(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 22186,
+      "counselling_rank": 22186,
+      "ai_rank": 22186,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 882856,
@@ -53235,7 +55204,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "300",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "127782(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 127782,
+      "counselling_rank": 127782,
+      "ai_rank": 127782,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 882857,
@@ -53272,7 +55252,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "Info Not Available",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "153739(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 153739,
+      "counselling_rank": 153739,
+      "ai_rank": 153739,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 882858,
@@ -53420,7 +55411,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "556",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "78336(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 78336,
+      "counselling_rank": 78336,
+      "ai_rank": 78336,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 882862,
@@ -53568,7 +55570,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "556",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "14324(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 14324,
+      "counselling_rank": 14324,
+      "ai_rank": 14324,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 882866,
@@ -54160,7 +56173,18 @@
     "bond_years": "1",
     "bond_penalty": "₹10,00,000",
     "beds": "-",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "126067(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 126067,
+      "counselling_rank": 126067,
+      "ai_rank": 126067,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 882882,
@@ -55381,7 +57405,18 @@
     "bond_years": "0",
     "bond_penalty": "₹0",
     "beds": "680",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "80044(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 80044,
+      "counselling_rank": 80044,
+      "ai_rank": 80044,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 882915,
@@ -55529,7 +57564,18 @@
     "bond_years": "0",
     "bond_penalty": "₹0",
     "beds": "680",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "27370(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 27370,
+      "counselling_rank": 27370,
+      "ai_rank": 27370,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 882919,
@@ -55566,7 +57612,18 @@
     "bond_years": "0",
     "bond_penalty": "₹0",
     "beds": "680",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "26365(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 26365,
+      "counselling_rank": 26365,
+      "ai_rank": 26365,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 882920,
@@ -55788,7 +57845,18 @@
     "bond_years": "0",
     "bond_penalty": "₹0",
     "beds": "680",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "113439(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 113439,
+      "counselling_rank": 113439,
+      "ai_rank": 113439,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 882926,
@@ -55973,7 +58041,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "2080",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "24691(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 24691,
+      "counselling_rank": 24691,
+      "ai_rank": 24691,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 882931,
@@ -56047,7 +58126,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "2080",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "143560(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 143560,
+      "counselling_rank": 143560,
+      "ai_rank": 143560,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 882933,
@@ -56269,7 +58359,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "2080",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "17095(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 17095,
+      "counselling_rank": 17095,
+      "ai_rank": 17095,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 882939,
@@ -56306,7 +58407,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "2080",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "132633(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 132633,
+      "counselling_rank": 132633,
+      "ai_rank": 132633,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 882940,
@@ -56343,7 +58455,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "2080",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "29479(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 29479,
+      "counselling_rank": 29479,
+      "ai_rank": 29479,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 882941,
@@ -56454,7 +58577,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "2080",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "145715(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 145715,
+      "counselling_rank": 145715,
+      "ai_rank": 145715,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    }
   },
   {
     "id": 882944,
@@ -56491,7 +58625,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "2080",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "104206(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 104206,
+      "counselling_rank": 104206,
+      "ai_rank": 104206,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 882945,
@@ -56639,7 +58784,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "2080",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "37424(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 37424,
+      "counselling_rank": 37424,
+      "ai_rank": 37424,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 882949,
@@ -56676,7 +58832,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "2080",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "61967(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 61967,
+      "counselling_rank": 61967,
+      "ai_rank": 61967,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 882950,
@@ -56713,7 +58880,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "2080",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "20200(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 20200,
+      "counselling_rank": 20200,
+      "ai_rank": 20200,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 882951,
@@ -56750,7 +58928,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "2080",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "24680(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 24680,
+      "counselling_rank": 24680,
+      "ai_rank": 24680,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 882952,
@@ -56787,7 +58976,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "2080",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "22672(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 22672,
+      "counselling_rank": 22672,
+      "ai_rank": 22672,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 882953,
@@ -57231,7 +59431,18 @@
     "bond_years": "Info Not Available",
     "bond_penalty": "Info not available",
     "beds": "720",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "102742(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 102742,
+      "counselling_rank": 102742,
+      "ai_rank": 102742,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 882965,
@@ -57490,7 +59701,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "500",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "129960(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 129960,
+      "counselling_rank": 129960,
+      "ai_rank": 129960,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 882972,
@@ -57601,7 +59823,18 @@
     "bond_years": "0*",
     "bond_penalty": "₹0*",
     "beds": "500",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "45225(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 45225,
+      "counselling_rank": 45225,
+      "ai_rank": 45225,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 882975,
@@ -57934,7 +60167,18 @@
     "bond_years": "0",
     "bond_penalty": "₹0",
     "beds": "744",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "30939(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 30939,
+      "counselling_rank": 30939,
+      "ai_rank": 30939,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 882984,
@@ -57971,7 +60215,18 @@
     "bond_years": "0",
     "bond_penalty": "₹0",
     "beds": "744",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "49071(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 49071,
+      "counselling_rank": 49071,
+      "ai_rank": 49071,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 882985,
@@ -58008,7 +60263,18 @@
     "bond_years": "0",
     "bond_penalty": "₹0",
     "beds": "744",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "105924(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 105924,
+      "counselling_rank": 105924,
+      "ai_rank": 105924,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 882986,
@@ -58156,7 +60422,18 @@
     "bond_years": "0",
     "bond_penalty": "₹0",
     "beds": "744",
-    "choice_list_count": 0
+    "choice_list_count": 0,
+    "cr_2026_2": {
+      "value": "153903(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 153903,
+      "counselling_rank": 153903,
+      "ai_rank": 153903,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    }
   },
   {
     "id": 882990,
@@ -58408,6 +60685,438 @@
       "id": 11,
       "name": "Haryana - PG Medical",
       "short_name": "Haryana PG"
+    },
+    "fee_id": 993292,
+    "fee": "₹14,02,000*",
+    "stipend_year_1": "₹56,100",
+    "bond_years": "0",
+    "bond_penalty": "₹0",
+    "beds": "744",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886199,
+    "state": "Haryana",
+    "institute": {
+      "id": 88,
+      "name": "Pt BD Sharma Postgraduate Institute of Medical Sciences, Rohtak",
+      "short_name": "Pt BD Sharma, Rohtak",
+      "logo_url": "",
+      "district": null
+    },
+    "course": {
+      "id": 64,
+      "name": "MD Sports Medicine",
+      "short_name": "SPORTS MEDICINE"
+    },
+    "quota": {
+      "id": 53,
+      "name": "Haryana State Quota",
+      "short_name": "HAR Govt-All",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Haryana State Quota"
+    },
+    "category": "UR Service",
+    "counselling": {
+      "id": 11,
+      "name": "Haryana - PG Medical",
+      "short_name": "Haryana PG"
+    },
+    "cr_2026_2": {
+      "value": "101542(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 101542,
+      "counselling_rank": 101542,
+      "ai_rank": 101542,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    },
+    "fee_id": 791249,
+    "fee": "₹1,25,000*",
+    "stipend_year_1": "₹1,04,346*",
+    "bond_years": "0*",
+    "bond_penalty": "₹0*",
+    "beds": "2080",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886200,
+    "state": "Haryana",
+    "institute": {
+      "id": 92,
+      "name": "Maharaja Agrasen Medical College, Agroha",
+      "short_name": "Maharaja Agrasen, Agroha",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 32,
+      "name": "MD Anaesthesiology",
+      "short_name": "ANAESTHESIOLOGY"
+    },
+    "quota": {
+      "id": 54,
+      "name": "Haryana Private Seats - State Quota",
+      "short_name": "HAR Priv-Govt Quota",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Haryana Private Seats"
+    },
+    "category": "SC",
+    "counselling": {
+      "id": 11,
+      "name": "Haryana - PG Medical",
+      "short_name": "Haryana PG"
+    },
+    "cr_2026_2": {
+      "value": "42707(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 42707,
+      "counselling_rank": 42707,
+      "ai_rank": 42707,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    },
+    "fee_id": 1021457,
+    "fee": "₹1,00,000*",
+    "stipend_year_1": "₹95,594",
+    "bond_years": "0*",
+    "bond_penalty": "₹0*",
+    "beds": "705",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886201,
+    "state": "Haryana",
+    "institute": {
+      "id": 92,
+      "name": "Maharaja Agrasen Medical College, Agroha",
+      "short_name": "Maharaja Agrasen, Agroha",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 45,
+      "name": "MD Forensic Medicine",
+      "short_name": "FORENSIC MEDICINE"
+    },
+    "quota": {
+      "id": 54,
+      "name": "Haryana Private Seats - State Quota",
+      "short_name": "HAR Priv-Govt Quota",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Haryana Private Seats"
+    },
+    "category": "BCA",
+    "counselling": {
+      "id": 11,
+      "name": "Haryana - PG Medical",
+      "short_name": "Haryana PG"
+    },
+    "cr_2026_2": {
+      "value": "86917(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 86917,
+      "counselling_rank": 86917,
+      "ai_rank": 86917,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    },
+    "fee_id": 1021457,
+    "fee": "₹1,00,000*",
+    "stipend_year_1": "₹95,594",
+    "bond_years": "0*",
+    "bond_penalty": "₹0*",
+    "beds": "705",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886202,
+    "state": "Haryana",
+    "institute": {
+      "id": 92,
+      "name": "Maharaja Agrasen Medical College, Agroha",
+      "short_name": "Maharaja Agrasen, Agroha",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 72,
+      "name": "MS Orthopaedics",
+      "short_name": "ORTHOPAEDICS"
+    },
+    "quota": {
+      "id": 54,
+      "name": "Haryana Private Seats - State Quota",
+      "short_name": "HAR Priv-Govt Quota",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Haryana Private Seats"
+    },
+    "category": "BCB",
+    "counselling": {
+      "id": 11,
+      "name": "Haryana - PG Medical",
+      "short_name": "Haryana PG"
+    },
+    "cr_2026_2": {
+      "value": "12853(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 12853,
+      "counselling_rank": 12853,
+      "ai_rank": 12853,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    },
+    "fee_id": 1021457,
+    "fee": "₹1,00,000*",
+    "stipend_year_1": "₹95,594",
+    "bond_years": "0*",
+    "bond_penalty": "₹0*",
+    "beds": "705",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886203,
+    "state": "Haryana",
+    "institute": {
+      "id": 1330,
+      "name": "Kalpana Chawla Government Medical College, Karnal",
+      "short_name": "Kalpana Chawala Govt MC,Karnal",
+      "logo_url": "",
+      "district": null
+    },
+    "course": {
+      "id": 71,
+      "name": "MS Ophthalmology",
+      "short_name": "OPHTHALMOLOGY"
+    },
+    "quota": {
+      "id": 53,
+      "name": "Haryana State Quota",
+      "short_name": "HAR Govt-All",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Haryana State Quota"
+    },
+    "category": "BCA",
+    "counselling": {
+      "id": 11,
+      "name": "Haryana - PG Medical",
+      "short_name": "Haryana PG"
+    },
+    "cr_2026_2": {
+      "value": "22506(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 22506,
+      "counselling_rank": 22506,
+      "ai_rank": 22506,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    },
+    "fee_id": 950604,
+    "fee": "₹1,25,000*",
+    "stipend_year_1": "₹1,04,346*",
+    "bond_years": "0*",
+    "bond_penalty": "₹0*",
+    "beds": "556",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886204,
+    "state": "Haryana",
+    "institute": {
+      "id": 1332,
+      "name": "NC Medical College & Hospital, Panipat",
+      "short_name": "NC Med Coll, Panipat",
+      "logo_url": "",
+      "district": null
+    },
+    "course": {
+      "id": 46,
+      "name": "MD General Medicine",
+      "short_name": "GENERAL MEDICINE"
+    },
+    "quota": {
+      "id": 172,
+      "name": "Haryana Private Seats - Institutional Preference",
+      "short_name": "Haryana Priv IP",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Haryana Private Seats"
+    },
+    "category": "IP-UR",
+    "counselling": {
+      "id": 11,
+      "name": "Haryana - PG Medical",
+      "short_name": "Haryana PG"
+    },
+    "cr_2026_2": {
+      "value": "18379(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 18379,
+      "counselling_rank": 18379,
+      "ai_rank": 18379,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    },
+    "fee_id": 993348,
+    "fee": "₹14,02,000*",
+    "stipend_year_1": "₹56,100",
+    "bond_years": "0",
+    "bond_penalty": "₹0",
+    "beds": "680",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886205,
+    "state": "Haryana",
+    "institute": {
+      "id": 1332,
+      "name": "NC Medical College & Hospital, Panipat",
+      "short_name": "NC Med Coll, Panipat",
+      "logo_url": "",
+      "district": null
+    },
+    "course": {
+      "id": 53,
+      "name": "MD Paediatrics",
+      "short_name": "PAEDIATRICS"
+    },
+    "quota": {
+      "id": 172,
+      "name": "Haryana Private Seats - Institutional Preference",
+      "short_name": "Haryana Priv IP",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Haryana Private Seats"
+    },
+    "category": "IP-UR Service",
+    "counselling": {
+      "id": 11,
+      "name": "Haryana - PG Medical",
+      "short_name": "Haryana PG"
+    },
+    "cr_2026_2": {
+      "value": "125530(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 125530,
+      "counselling_rank": 125530,
+      "ai_rank": 125530,
+      "allotments_count": 1,
+      "inservice_candidate": true,
+      "candidate_flag": "inservice_candidate"
+    },
+    "fee_id": 993348,
+    "fee": "₹14,02,000*",
+    "stipend_year_1": "₹56,100",
+    "bond_years": "0",
+    "bond_penalty": "₹0",
+    "beds": "680",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886206,
+    "state": "Haryana",
+    "institute": {
+      "id": 3436,
+      "name": "World College of Medical Sciences & Research, Jhajjar",
+      "short_name": "World College of MS&RC, Jhajjar",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 42,
+      "name": "MD Dermatology, Venereology & Leprosy",
+      "short_name": "DERMATOLOGY"
+    },
+    "quota": {
+      "id": 172,
+      "name": "Haryana Private Seats - Institutional Preference",
+      "short_name": "Haryana Priv IP",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Haryana Private Seats"
+    },
+    "category": "IP-UR",
+    "counselling": {
+      "id": 11,
+      "name": "Haryana - PG Medical",
+      "short_name": "Haryana PG"
+    },
+    "cr_2026_2": {
+      "value": "52472(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 52472,
+      "counselling_rank": 52472,
+      "ai_rank": 52472,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
+    },
+    "fee_id": 993292,
+    "fee": "₹14,02,000*",
+    "stipend_year_1": "₹56,100",
+    "bond_years": "0",
+    "bond_penalty": "₹0",
+    "beds": "744",
+    "choice_list_count": 0
+  },
+  {
+    "id": 886207,
+    "state": "Haryana",
+    "institute": {
+      "id": 3436,
+      "name": "World College of Medical Sciences & Research, Jhajjar",
+      "short_name": "World College of MS&RC, Jhajjar",
+      "logo_url": null,
+      "district": null
+    },
+    "course": {
+      "id": 53,
+      "name": "MD Paediatrics",
+      "short_name": "PAEDIATRICS"
+    },
+    "quota": {
+      "id": 172,
+      "name": "Haryana Private Seats - Institutional Preference",
+      "short_name": "Haryana Priv IP",
+      "tooltip_content": null,
+      "tooltip_content_html": null,
+      "master_quota": "Haryana Private Seats"
+    },
+    "category": "IP-UR",
+    "counselling": {
+      "id": 11,
+      "name": "Haryana - PG Medical",
+      "short_name": "Haryana PG"
+    },
+    "cr_2026_2": {
+      "value": "49447(1)",
+      "session": "2026",
+      "round": "2",
+      "closing_rank": 49447,
+      "counselling_rank": 49447,
+      "ai_rank": 49447,
+      "allotments_count": 1,
+      "inservice_candidate": false,
+      "candidate_flag": null
     },
     "fee_id": 993292,
     "fee": "₹14,02,000*",

@@ -1,8 +1,8 @@
 {
   "datasetVersion": "1.0.0",
   "source": "Karnataka.json",
-  "retrievedAt": "2026-11-23T11:39:37.055Z",
-  "recordCount": 5103,
+  "retrievedAt": "2026-12-07T07:18:45.048Z",
+  "recordCount": 5383,
   "historicalYears": [
     2024,
     2025,
@@ -19,5 +19,5 @@
     4.5,
     5
   ],
-  "generatedAt": "2026-11-23T11:39:37.056Z"
+  "generatedAt": "2026-12-07T07:18:45.049Z"
 }
