@@ -65,6 +65,12 @@ export async function renderResults(container, params = {}) {
     if (params.includeInservice) {
         criteria.includeInservice = params.includeInservice;
     }
+    if (params.year && params.year !== 'all') {
+        criteria.year = params.year;
+    }
+    if (params.round && params.round !== 'all') {
+        criteria.round = params.round;
+    }
     
     // 1. Determine available colleges based on state filter
     let availableColleges = window.APP_META.institutes;

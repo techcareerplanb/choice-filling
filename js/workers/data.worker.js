@@ -70,13 +70,19 @@ self.onmessage = async (e) => {
                     const optId = candidateIds[i];
                     const hydrated = dataStore.getHydratedOption(optId);
                     
+                    const hasYearFilter = Boolean(criteria.year && criteria.year !== 'all');
+                    const hasRoundFilter = Boolean(criteria.round && criteria.round !== 'all');
+                    const requestedYear = hasYearFilter ? parseInt(criteria.year, 10) : null;
+                    const requestedRound = hasRoundFilter ? Number(criteria.round) : null;
+
                     // Inject Seat Matrix Data for filtering
                     hydrated.seatData = SeatMatrixProvider.getSeats({
                         instituteId: hydrated.institute.id,
                         courseId: hydrated.course.id,
                         quotaId: hydrated.quota.id,
                         categoryId: hydrated.category.id,
-                        year: new Date().getFullYear()
+                        year: requestedYear || new Date().getFullYear(),
+                        allowFallback: !hasYearFilter
                     });
                     
                     // A. Hard Filter (Budget, Stipend, Bond, Seats)
@@ -95,13 +101,13 @@ self.onmessage = async (e) => {
 
                     // B. Analyze Cutoffs
                     let filteredCutoffs = hydrated.cutoffs.filter(c => {
-                        const yearMatch = !criteria.year || c.year === criteria.year;
-                        const roundMatch = !criteria.round || c.round === criteria.round;
+                        const yearMatch = !hasYearFilter || c.year === requestedYear;
+                        const roundMatch = !hasRoundFilter || c.round === requestedRound;
                         const isService = c.candidateFlag === 'inservice_candidate' || c.inserviceCandidate === true;
                         const inserviceMatch = criteria.includeInservice === 'true' || !isService;
                         return yearMatch && roundMatch && inserviceMatch;
                     });
-                    if (filteredCutoffs.length === 0 && hydrated.cutoffs.length > 0) {
+                    if (filteredCutoffs.length === 0 && (hasYearFilter || hasRoundFilter || hydrated.cutoffs.length > 0)) {
                         continue;
                     }
                     const analyzed = analyzeCutoffs(filteredCutoffs);
@@ -167,12 +173,14 @@ self.onmessage = async (e) => {
                 }).sort((a, b) => a.courseName.localeCompare(b.courseName));
                 
                 // Integrate Official Seat Matrix Provider
+                const hasPayloadYear = Boolean(payload.year && payload.year !== 'all');
                 opt.seatData = SeatMatrixProvider.getSeats({
                     instituteId: opt.institute.id,
                     courseId: opt.course.id,
                     quotaId: opt.quota.id,
                     categoryId: opt.category.id,
-                    year: new Date().getFullYear()
+                    year: hasPayloadYear ? parseInt(payload.year, 10) : new Date().getFullYear(),
+                    allowFallback: !hasPayloadYear
                 });
                 
                 // Integrate Official Domicile Eligibility Provider

@@ -21,7 +21,7 @@ export class SeatMatrixProvider {
     /**
      * Retrieves seat matrix data for a specific option.
      */
-    static getSeats({ instituteId, courseId, quotaId, categoryId, year }) {
+    static getSeats({ instituteId, courseId, quotaId, categoryId, year, allowFallback = true }) {
         if (!this.isInitialized) {
             return {
                 status: 'UNAVAILABLE',
@@ -33,8 +33,8 @@ export class SeatMatrixProvider {
         const key = `${instituteId}_${courseId}_${quotaId}_${year}`;
         let record = this.dataIndex.get(key);
 
-        // Fallback: If not found for requested year, check 2026, then 2025
-        if (!record) {
+        // Fallback: If not found for requested year and fallback is allowed, check 2026, then 2025
+        if (!record && allowFallback) {
             const fallbackYear = (year === 2026) ? 2025 : 2026;
             record = this.dataIndex.get(`${instituteId}_${courseId}_${quotaId}_${fallbackYear}`);
         }

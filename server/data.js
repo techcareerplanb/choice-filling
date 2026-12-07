@@ -130,12 +130,14 @@ function getFilteredAndSortedResults(counselling, query) {
         const hydrated = dataStore.getHydratedOption(optId);
         
         // Inject seat data
+        const seatYear = (query.year && query.year !== 'all') ? parseInt(query.year, 10) : 2026;
         hydrated.seatData = SeatMatrixProvider.getSeats({
             instituteId: hydrated.institute.id,
             courseId: hydrated.course.id,
             quotaId: hydrated.quota.id,
             categoryId: hydrated.category.id,
-            year: query.year ? parseInt(query.year, 10) : 2026
+            year: seatYear,
+            allowFallback: !(query.year && query.year !== 'all')
         });
         
         if (!filterOption(hydrated, extraCriteria)) {
@@ -150,17 +152,22 @@ function getFilteredAndSortedResults(counselling, query) {
             continue;
         }
         
+        const hasYearFilter = Boolean(extraCriteria.year && extraCriteria.year !== 'all');
+        const hasRoundFilter = Boolean(extraCriteria.round && extraCriteria.round !== 'all');
+        const requestedYear = hasYearFilter ? parseInt(extraCriteria.year, 10) : null;
+        const requestedRound = hasRoundFilter ? Number(extraCriteria.round) : null;
+
         let filteredCutoffs = hydrated.cutoffs;
         // Always run cutoff filter to exclude in-service by default unless requested
         filteredCutoffs = hydrated.cutoffs.filter(c => {
-            const yMatch = !extraCriteria.year || extraCriteria.year === 'all' || c.year === parseInt(extraCriteria.year, 10);
-            const rMatch = !extraCriteria.round || extraCriteria.round === 'all' || c.round === Number(extraCriteria.round);
+            const yMatch = !hasYearFilter || c.year === requestedYear;
+            const rMatch = !hasRoundFilter || c.round === requestedRound;
             const isService = c.candidateFlag === 'inservice_candidate' || c.inserviceCandidate === true;
             const inserviceMatch = extraCriteria.includeInservice === 'true' || !isService;
             return yMatch && rMatch && inserviceMatch;
         });
         
-        if (filteredCutoffs.length === 0 && hydrated.cutoffs.length > 0) {
+        if (filteredCutoffs.length === 0 && (hasYearFilter || hasRoundFilter || hydrated.cutoffs.length > 0)) {
             continue;
         }
         
@@ -342,12 +349,14 @@ export function getOption(counselling, id, reqYear, reqRound, rank, includeInser
     }
     
     // Inject seat matrix
+    const hasExplicitYear = Boolean(reqYear && reqYear !== 'all');
     opt.seatData = SeatMatrixProvider.getSeats({
         instituteId: opt.institute.id,
         courseId: opt.course.id,
         quotaId: opt.quota.id,
         categoryId: opt.category.id,
-        year: 2026
+        year: hasExplicitYear ? parseInt(reqYear, 10) : 2026,
+        allowFallback: !hasExplicitYear
     });
 
     return opt;

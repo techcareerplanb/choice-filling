@@ -194,7 +194,7 @@ export async function renderCollege(container, optionId, params = {}) {
                     
                     <div style="background:var(--bg-surface-hover); border-radius:8px; padding:1.5rem; border:1px solid var(--border-color);">
                         <h4 style="margin:0 0 0.5rem 0; font-size:1rem; display:flex; align-items:center; gap:0.5rem;">
-                            <span style="font-size:1.25rem;">🪑</span> Official Seat Matrix (2025)
+                            <span style="font-size:1.25rem;">🪑</span> Official Seat Matrix${opt.seatData?.year ? ` (${opt.seatData.year})` : (params.year && params.year !== 'all' ? ` (${params.year})` : '')}
                         </h4>
                         ${opt.seatData && opt.seatData.status === 'AVAILABLE' ? `
                             <div style="font-size:1.125rem; font-weight:600; color:var(--text);">${opt.seatData.totalSeats} Total Seats</div>

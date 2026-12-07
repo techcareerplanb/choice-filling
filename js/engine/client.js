@@ -13,18 +13,25 @@ export class EngineClient {
     
     async init(progressCallback) {
         if (progressCallback) progressCallback('Connecting to server...');
-        
-        const cachedMeta = await getCacheItem('filterMetadata', getApiPrefix());
+        const cacheKey = getApiPrefix();
+
+        try {
+            const res = await fetch(getApiPrefix() + '/api/filter-metadata'.replace('/api', ''));
+            if (res.ok) {
+                const data = await res.json();
+                await setCacheItem('filterMetadata', cacheKey, data);
+                return data;
+            }
+        } catch (err) {
+            console.warn('Metadata network fetch failed, falling back to cache:', err);
+        }
+
+        const cachedMeta = await getCacheItem('filterMetadata', cacheKey);
         if (cachedMeta) {
             return cachedMeta;
         }
 
-        const res = await fetch(getApiPrefix() + '/api/filter-metadata'.replace('/api', ''));
-        if (!res.ok) throw new Error('Failed to load filter metadata');
-        const data = await res.json();
-        
-        await setCacheItem('filterMetadata', getApiPrefix(), data);
-        return data;
+        throw new Error('Failed to load filter metadata');
     }
     
     async search(ranks, criteria, cursor = null, sortBy = 'fit', forceRefresh = false) {
